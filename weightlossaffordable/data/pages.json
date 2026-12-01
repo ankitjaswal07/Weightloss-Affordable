@@ -1,0 +1,519 @@
+[
+  {
+    "id": 1,
+    "slug": "weight-loss",
+    "title": "Medical Weight Loss Programs",
+    "nav_label": "Weight Loss",
+    "show_in_nav": true,
+    "status": "published",
+    "template": "category-hub",
+    "hero_eyebrow": "GLP-1 & Metabolic Care",
+    "hero_headline": "Lose weight with a physician-built GLP-1 plan made for you",
+    "hero_subheadline": "Access Semaglutide, Tirzepatide, Wegovy®, Wegovy® Pills, Zepbound®, Ozempic®, and Metformin online. Same-day doctor consultations and 24–48 hour shipping through Heally.",
+    "hero_image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab604_big-girl-img.avif",
+    "hero_primary_cta_text": "Start Weight Loss Intake",
+    "hero_primary_treatment_slug": "semaglutide",
+    "treatment_category": "weight-loss",
+    "featured_treatment_slugs": [
+      "semaglutide",
+      "tirzepatide",
+      "wegovy-pills",
+      "zepbound",
+      "wegovy",
+      "foundayo"
+    ],
+    "highlights": [
+      {
+        "body": "Published SURMOUNT-1 trial average at 15 mg over 72 weeks alongside diet and physical activity.",
+        "stat": "20.9%",
+        "title": "Average weight loss on Tirzepatide"
+      },
+      {
+        "body": "First 15-minute Heally physician consultation is $0. No insurance hoops, no hidden membership.",
+        "stat": "$149/mo",
+        "title": "Transparent self-pay pricing"
+      },
+      {
+        "body": "Prescribed medications ship free in discreet, temperature-controlled packaging across all 50 states.",
+        "stat": "24–48h",
+        "title": "Cold-chain pharmacy delivery"
+      }
+    ],
+    "content_sections": [
+      {
+        "body": "Choose between once-weekly pens (Wegovy®, Zepbound®, Ozempic®, Mounjaro®) or daily oral GLP-1 tablets (Wegovy® Pills and Foundayo). Your Heally physician reviews your labs, medical history, and lifestyle to tailor your titration schedule.",
+        "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab5b0_image-2.webp",
+        "layout": "split-right",
+        "bullets": [
+          "Weekly Semaglutide & Wegovy® from $149–$199/mo",
+          "Dual GIP/GLP-1 Tirzepatide & Zepbound® from $299/mo",
+          "Needle-free daily Wegovy® Pills & Foundayo from $149/mo"
+        ],
+        "eyebrow": "Oral or Weekly Injectable",
+        "heading": "Needles optional — clinical efficacy either way"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "Generally adults with a BMI of 30+, or 27+ with at least one weight-related condition such as high blood pressure, insulin resistance, or dyslipidemia. A licensed Heally physician confirms medical eligibility during your free video visit.",
+        "q": "Who qualifies for online GLP-1 weight loss medication?"
+      },
+      {
+        "a": "Yes. If you hit a plateau or experience side effects, your Heally clinician can adjust your dose or transition you safely between GLP-1 protocols.",
+        "q": "Can I switch between Semaglutide and Tirzepatide?"
+      },
+      {
+        "a": "Yes — FSA and HSA cards are accepted across Heally's self-pay weight loss programs, alongside Sezzle payment plans.",
+        "q": "Are FSA and HSA cards accepted?"
+      }
+    ],
+    "seo_title": "Online GLP-1 Weight Loss Prescriptions — Semaglutide & Tirzepatide",
+    "seo_description": "Compare 11 medical weight loss treatments prescribed online via Heally. Semaglutide from $149/mo, Tirzepatide from $299/mo, free doctor visit.",
+    "sort_order": 1,
+    "created_at": "2026-11-28T00:55:59.359Z",
+    "updated_at": "2026-11-28T00:55:59.359Z"
+  },
+  {
+    "id": 2,
+    "slug": "healthy-aging",
+    "title": "Longevity & Cellular Energy",
+    "nav_label": "Healthy Aging",
+    "show_in_nav": true,
+    "status": "published",
+    "template": "category-hub",
+    "hero_eyebrow": "NAD+ & Healthspan Protocols",
+    "hero_headline": "It's more than cellular energy — it's long-term vitality",
+    "hero_subheadline": "Replenish declining NAD+ levels, support mitochondrial ATP output, and optimize recovery with physician-supervised NAD+ injections, nasal sprays, Glutathione, Sermorelin, and Rapamycin.",
+    "hero_image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab5af_nad_old-lady.webp",
+    "hero_primary_cta_text": "Explore Longevity Care",
+    "hero_primary_treatment_slug": "nad-injection",
+    "treatment_category": "longevity",
+    "featured_treatment_slugs": [
+      "nad-injection",
+      "nad-nasal-spray",
+      "sermorelin",
+      "glutathione-injection",
+      "rapamycin",
+      "methylene-blue"
+    ],
+    "highlights": [
+      {
+        "body": "Direct subcutaneous or intranasal NAD+ bypasses gut breakdown to replenish cellular coenzymes.",
+        "stat": "~50%",
+        "title": "Natural NAD+ decline by midlife"
+      },
+      {
+        "body": "Pair any longevity protocol with doctor-reviewed bloodwork so biological progress is measured.",
+        "stat": "100+",
+        "title": "Biomarkers tracked at baseline"
+      },
+      {
+        "body": "Protocols start at $75/mo for USP Methylene Blue and $165/mo for NAD+ Injection or Nasal Spray.",
+        "stat": "$75/mo",
+        "title": "Accessible longevity care"
+      }
+    ],
+    "content_sections": [
+      {
+        "body": "Every longevity protocol at Heally begins with a licensed physician reviewing your medical history, current medications, and baseline labs — with complete transparency around FDA-approved versus compounded or off-label options.",
+        "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab600_nad_tile.avif",
+        "layout": "split-left",
+        "bullets": [
+          "Subcutaneous NAD+ & Glutathione shipped cold to your door",
+          "Intermittent low-dose Rapamycin with lipid & metabolic monitoring",
+          "Nightly Sermorelin timed to your natural growth-hormone pulse"
+        ],
+        "eyebrow": "Clinical Oversight",
+        "heading": "Longevity medicine grounded in labs, not hype"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "Subcutaneous NAD+ injections are favored for systemic cellular energy and recovery (2–3x weekly), while the nasal spray offers needle-free daily cognitive and mental clarity support.",
+        "q": "Should I choose NAD+ Injections or NAD+ Nasal Spray?"
+      },
+      {
+        "a": "Compounded preparations such as injectable NAD+ and Glutathione are prepared by state-licensed compounding pharmacies and are not FDA-approved. Your Heally physician explains FDA status clearly before prescribing.",
+        "q": "Are compounded longevity treatments FDA-approved?"
+      }
+    ],
+    "seo_title": "NAD+ Injections, Sermorelin & Longevity Protocols Online",
+    "seo_description": "Physician-supervised NAD+ injections, NAD+ nasal spray, Rapamycin, Glutathione, and Sermorelin delivered to your door via Heally.",
+    "sort_order": 2,
+    "created_at": "2026-11-28T00:55:59.359Z",
+    "updated_at": "2026-11-28T00:55:59.359Z"
+  },
+  {
+    "id": 3,
+    "slug": "peptides",
+    "title": "Recovery & Performance Peptides",
+    "nav_label": "Peptides",
+    "show_in_nav": true,
+    "status": "published",
+    "template": "category-hub",
+    "hero_eyebrow": "Targeted Peptide Therapy",
+    "hero_headline": "Soft-tissue recovery, deep sleep, and metabolic resilience",
+    "hero_subheadline": "Explore physician-evaluated peptide protocols including BPC-157, the Wolverine Stack, Repair & Recovery Stack, MOTS-c, DSIP, and Epithalon — dispensed by licensed US compounding pharmacies.",
+    "hero_image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab761_main-card-alt-2.webp",
+    "hero_primary_cta_text": "Start Peptide Consultation",
+    "hero_primary_treatment_slug": "bpc-157",
+    "treatment_category": "peptides",
+    "featured_treatment_slugs": [
+      "bpc-157",
+      "wolverine-stack",
+      "repair-recovery-stack",
+      "motsc",
+      "dsip",
+      "epithalon"
+    ],
+    "highlights": [
+      {
+        "body": "Every peptide plan includes clear dosing windows and planned off-cycles overseen by your provider.",
+        "stat": "8–12 wks",
+        "title": "Structured cycling + washouts"
+      },
+      {
+        "body": "Combine BPC-157, TB-500, and KPV in one physician-managed plan instead of guesswork.",
+        "stat": "3-in-1",
+        "title": "Coordinated recovery stacks"
+      },
+      {
+        "body": "Prescribed only after medical evaluation and fulfilled through state-regulated US pharmacies.",
+        "stat": "50 States",
+        "title": "Pharmacy-verified purity"
+      }
+    ],
+    "content_sections": [],
+    "faqs": [
+      {
+        "a": "BPC-157 is a single 15-amino-acid peptide studied for tendon and gut mucosal support, whereas the Wolverine Stack pairs BPC-157 with TB-500 for broader soft-tissue and training recovery.",
+        "q": "What is the difference between BPC-157 and the Wolverine Stack?"
+      },
+      {
+        "a": "No. Most recovery peptides including BPC-157, TB-500, and MOTS-c are prohibited under WADA anti-doping rules.",
+        "q": "Can athletes subject to WADA testing use peptide protocols?"
+      }
+    ],
+    "seo_title": "BPC-157, Wolverine Stack & Peptide Therapy Online",
+    "seo_description": "Explore doctor-supervised peptide protocols online through Heally: BPC-157, Wolverine Stack, Repair & Recovery Stack, MOTS-c, DSIP, and Epithalon.",
+    "sort_order": 3,
+    "created_at": "2026-11-28T00:55:59.359Z",
+    "updated_at": "2026-11-28T00:55:59.359Z"
+  },
+  {
+    "id": 4,
+    "slug": "hormones",
+    "title": "Hormone & Sexual Health",
+    "nav_label": "Hormones",
+    "show_in_nav": true,
+    "status": "published",
+    "template": "category-hub",
+    "hero_eyebrow": "Men's & Women's Endocrine Care",
+    "hero_headline": "Lab-guided hormone balance and intimacy care for men and women",
+    "hero_subheadline": "From TRT and fertility-preserving Enclomiphene for men to Perimenopause, PCOS, and sexual wellness programs for women — managed by one physician who looks at your whole chart.",
+    "hero_image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab5cf_Rectangle%2034624402.webp",
+    "hero_primary_cta_text": "Book Free Hormone Visit",
+    "hero_primary_treatment_slug": "trt-therapy",
+    "treatment_category": "mens-health",
+    "featured_treatment_slugs": [
+      "trt-therapy",
+      "enclomiphene",
+      "perimenopause-treatment",
+      "pcos-treatment",
+      "three-in-one-sexual-treatment",
+      "sexual-enhancement",
+      "oxytocin-treatment",
+      "male-fertility-test"
+    ],
+    "highlights": [
+      {
+        "body": "Morning hormone draws and optional 4-point DUTCH testing ensure we treat root causes, not guesses.",
+        "stat": "Labs First",
+        "title": "Diagnostic precision before dosing"
+      },
+      {
+        "body": "Perimenopause, PCOS, and 3-in-1 sexual wellness programs start at $99/mo with free consultations.",
+        "stat": "$99/mo",
+        "title": "Accessible monthly protocols"
+      },
+      {
+        "body": "15-minute secure video consultations and plain, unbranded shipping direct to your home.",
+        "stat": "100%",
+        "title": "Private & discreet delivery"
+      }
+    ],
+    "content_sections": [],
+    "faqs": [
+      {
+        "a": "Exogenous TRT replaces testosterone directly but suppresses sperm production, whereas oral Enclomiphene stimulates your own pituitary-testicular production to preserve fertility. Your Heally physician reviews labs and family goals with you.",
+        "q": "How do I decide between TRT and Enclomiphene?"
+      },
+      {
+        "a": "Yes. Heally clinicians prescribe FDA-approved transdermal estradiol, progesterone protection, and non-hormonal options tailored to your symptoms and history.",
+        "q": "Does perimenopause care include FDA-approved hormone therapy?"
+      }
+    ],
+    "seo_title": "Online TRT, Enclomiphene, Perimenopause & PCOS Care",
+    "seo_description": "Personalized hormone optimization and sexual wellness prescribed online via Heally. TRT, Enclomiphene, Perimenopause, PCOS, and 3-in-1 protocols.",
+    "sort_order": 4,
+    "created_at": "2026-11-28T00:55:59.359Z",
+    "updated_at": "2026-11-28T00:55:59.359Z"
+  },
+  {
+    "id": 5,
+    "slug": "lab-testing",
+    "title": "At-Home Lab Testing & Biomarkers",
+    "nav_label": "Lab Testing",
+    "show_in_nav": false,
+    "status": "published",
+    "template": "category-hub",
+    "hero_eyebrow": "CLIA-Certified Diagnostics",
+    "hero_headline": "Know your baseline before you change a single variable",
+    "hero_subheadline": "Test up to 100 blood biomarkers, map your 24-hour cortisol and hormone metabolites with the DUTCH panel, or sequence your gut microbiome — every panel includes a Heally physician review.",
+    "hero_image": "/images/lab-kit.jpg",
+    "hero_primary_cta_text": "Order Baseline Labs",
+    "hero_primary_treatment_slug": "all-lab-tests",
+    "treatment_category": "lab-testing",
+    "featured_treatment_slugs": [
+      "all-lab-tests",
+      "dutch-test",
+      "gut-biome",
+      "male-fertility-test",
+      "cgm-prescription"
+    ],
+    "highlights": [
+      {
+        "body": "Go far beyond a routine physical with ApoB, fasting insulin, A1c, full thyroid, and micronutrients.",
+        "stat": "100",
+        "title": "Metabolic, cardiac & hormone markers"
+      },
+      {
+        "body": "No raw PDFs left to interpret alone — a licensed physician walks through your results with you.",
+        "stat": "3–5 days",
+        "title": "Rapid results + MD action plan"
+      },
+      {
+        "body": "Convenient at-home collection or local draw centers with prepaid return mailers included.",
+        "stat": "CLIA",
+        "title": "Certified US diagnostic labs"
+      }
+    ],
+    "content_sections": [],
+    "faqs": [
+      {
+        "a": "No. Panels are flat self-pay starting at $175 including physician interpretation, and HSA/FSA cards are accepted.",
+        "q": "Do I need insurance to order comprehensive bloodwork?"
+      }
+    ],
+    "seo_title": "100-Biomarker Bloodwork, DUTCH Hormone & Gut Biome Tests",
+    "seo_description": "Order doctor-reviewed at-home lab testing online through Heally: 100-biomarker panels, DUTCH hormone testing, and comprehensive gut microbiome analysis.",
+    "sort_order": 5,
+    "created_at": "2026-11-28T00:55:59.359Z",
+    "updated_at": "2026-11-28T00:55:59.359Z"
+  },
+  {
+    "id": 6,
+    "slug": "how-it-works",
+    "title": "How Online Care Works",
+    "nav_label": "How It Works",
+    "show_in_nav": true,
+    "status": "published",
+    "template": "how-it-works",
+    "hero_eyebrow": "Simple 3-Step Telehealth",
+    "hero_headline": "From online intake to doorstep delivery in 24–48 hours",
+    "hero_subheadline": "Discover your personalized protocol on WeightLossAffordable.com, then meet a board-certified physician on Heally — our licensed 50-state telehealth partner — in a free 15-minute video visit.",
+    "hero_image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab5b5_image_1.avif",
+    "hero_primary_cta_text": "Start Your Free Visit",
+    "hero_primary_treatment_slug": null,
+    "treatment_category": "all",
+    "featured_treatment_slugs": [
+      "semaglutide",
+      "tirzepatide",
+      "nad-injection",
+      "trt-therapy"
+    ],
+    "highlights": [
+      {
+        "body": "Check your BMI, compare transparent pricing across 36 treatments, and share your health goals.",
+        "stat": "Step 01",
+        "title": "5-minute online health profile"
+      },
+      {
+        "body": "Meet a state-licensed clinician who reviews your history, labs, and prescribes when medically appropriate.",
+        "stat": "Step 02",
+        "title": "Free 15-min Heally MD video visit"
+      },
+      {
+        "body": "Your prescription ships free from a US-licensed pharmacy with ongoing refills and 24/7 messaging.",
+        "stat": "Step 03",
+        "title": "24–48h discreet pharmacy shipping"
+      }
+    ],
+    "content_sections": [
+      {
+        "body": "Healthcare requires real licensed doctors and regulated pharmacies. WeightLossAffordable.com gives you instant research tools, calculators, and transparent pricing comparisons — and connects you directly to Heally's nationwide network of board-certified physicians and licensed US pharmacies to fulfill your care safely.",
+        "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab5ca_image-3.webp",
+        "layout": "split-right",
+        "bullets": [
+          "First physician video consultation is $0 (free)",
+          "Licensed clinicians across all 50 US states",
+          "One Heally account for weight, hormones, peptides, and labs"
+        ],
+        "eyebrow": "Seamless Partner Handoff",
+        "heading": "Why we partner with Heally for clinical care & prescriptions"
+      }
+    ],
+    "faqs": [
+      {
+        "a": "Yes. Scheduling your initial 15-minute telehealth consultation with a Heally provider costs $0. You only pay the flat monthly medication rate if treatment is prescribed and you choose to proceed.",
+        "q": "Is the first Heally doctor consultation really free?"
+      },
+      {
+        "a": "Once approved by your Heally clinician, prescriptions are sent immediately to a US-licensed pharmacy and typically ship within 24 to 48 hours.",
+        "q": "How fast will my prescription arrive?"
+      }
+    ],
+    "seo_title": "How It Works — Online Doctor Consultation & 24–48h Delivery",
+    "seo_description": "Learn how our 3-step online care works with Heally: 5-minute intake, free 15-minute licensed physician video visit, and free 24–48h shipping.",
+    "sort_order": 6,
+    "created_at": "2026-11-28T00:55:59.359Z",
+    "updated_at": "2026-11-28T00:55:59.359Z"
+  },
+  {
+    "id": 7,
+    "slug": "pricing",
+    "title": "Transparent Self-Pay Pricing",
+    "nav_label": "Pricing",
+    "show_in_nav": true,
+    "status": "published",
+    "template": "pricing-matrix",
+    "hero_eyebrow": "Same Price at Every Dose",
+    "hero_headline": "Every treatment price up front — zero memberships or hidden fees",
+    "hero_subheadline": "Compare monthly and 3-month self-pay rates across all 36 Heally treatments. Every plan includes your initial physician consultation and free expedited shipping, with HSA/FSA eligibility.",
+    "hero_image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab5b0_image-2.webp",
+    "hero_primary_cta_text": "Check Eligibility ($0 Visit)",
+    "hero_primary_treatment_slug": null,
+    "treatment_category": "all",
+    "featured_treatment_slugs": [
+      "semaglutide",
+      "tirzepatide",
+      "wegovy-pills",
+      "nad-injection",
+      "trt-therapy",
+      "metformin"
+    ],
+    "highlights": [
+      {
+        "body": "Speak with a licensed Heally doctor at no cost before committing to any prescription plan.",
+        "stat": "$0",
+        "title": "Initial physician video visit"
+      },
+      {
+        "body": "Use pre-tax health savings funds or flexible Sezzle installments at checkout.",
+        "stat": "~28%",
+        "title": "HSA & FSA pre-tax savings"
+      },
+      {
+        "body": "No recurring club dues or lock-in contracts — pause, adjust, or cancel anytime.",
+        "stat": "$0",
+        "title": "Membership or cancellation fees"
+      }
+    ],
+    "content_sections": [],
+    "faqs": [
+      {
+        "a": "Self-pay programs are structured for predictable monthly budgeting without surprise clinic membership fees.",
+        "q": "Does the monthly price go up when my dose increases?"
+      },
+      {
+        "a": "Major credit/debit cards, HSA and FSA cards, and buy-now-pay-later plans through Sezzle.",
+        "q": "What payment methods does Heally accept?"
+      }
+    ],
+    "seo_title": "Transparent Pricing — Semaglutide $149/mo, Tirzepatide $299/mo",
+    "seo_description": "Complete self-pay price list for all 36 Heally treatments: GLP-1 weight loss, NAD+ longevity, peptides, hormone therapy, and lab panels.",
+    "sort_order": 7,
+    "created_at": "2026-11-28T00:55:59.359Z",
+    "updated_at": "2026-11-28T00:55:59.359Z"
+  },
+  {
+    "id": 8,
+    "slug": "calculators",
+    "title": "Metabolic & GLP-1 Health Calculators",
+    "nav_label": "Calculators",
+    "show_in_nav": false,
+    "status": "published",
+    "template": "calculators-suite",
+    "hero_eyebrow": "6 Interactive Clinical Tools",
+    "hero_headline": "Calculate your BMI, TDEE, protein target, and projected GLP-1 weight loss",
+    "hero_subheadline": "Use our live metabolic calculators to understand your calorie burn, lean-muscle protein needs on GLP-1 therapy, and projected weight trajectory before your free Heally visit.",
+    "hero_image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab604_big-girl-img.avif",
+    "hero_primary_cta_text": "Review Numbers with a Doctor",
+    "hero_primary_treatment_slug": null,
+    "treatment_category": "weight-loss",
+    "featured_treatment_slugs": [
+      "tirzepatide",
+      "semaglutide",
+      "wegovy-pills",
+      "cgm-prescription"
+    ],
+    "highlights": [],
+    "content_sections": [],
+    "faqs": [
+      {
+        "a": "Because appetite drops substantially on Semaglutide and Tirzepatide, hitting roughly 0.8–1.0g of protein per pound of goal body weight helps ensure weight lost comes primarily from fat mass rather than lean muscle.",
+        "q": "Why does protein intake matter so much on GLP-1 medication?"
+      }
+    ],
+    "seo_title": "BMI, BMR, TDEE, Calorie & GLP-1 Weight Loss Calculators",
+    "seo_description": "Interactive BMI, BMR, TDEE, calorie deficit, protein, and daily carb calculators paired with personalized GLP-1 weight loss projections.",
+    "sort_order": 8,
+    "created_at": "2026-11-28T00:55:59.359Z",
+    "updated_at": "2026-11-28T00:55:59.359Z"
+  },
+  {
+    "id": 9,
+    "slug": "medical-experts",
+    "title": "Medical Advisory & Pharmacy Standards",
+    "nav_label": "Medical Team",
+    "show_in_nav": false,
+    "status": "published",
+    "template": "medical-team",
+    "hero_eyebrow": "Board-Certified Clinical Care",
+    "hero_headline": "Trusted by leading physicians and state-regulated US pharmacies",
+    "hero_subheadline": "Every treatment plan is evaluated and prescribed by an independent, state-licensed clinician on Heally — never an automated bot — and dispensed by accredited US pharmacies.",
+    "hero_image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab625_doctor_chen.webp",
+    "hero_primary_cta_text": "Meet a Physician Online",
+    "hero_primary_treatment_slug": null,
+    "treatment_category": "all",
+    "featured_treatment_slugs": [
+      "semaglutide",
+      "tirzepatide",
+      "nad-injection"
+    ],
+    "highlights": [
+      {
+        "body": "Matched automatically to a clinician holding an active medical license in your state of residence.",
+        "stat": "50 States",
+        "title": "Nationwide licensed physicians"
+      },
+      {
+        "body": "Brand-name FDA-approved pens and USP-grade compounded preparations from state-licensed pharmacies.",
+        "stat": "FDA & USP",
+        "title": "Strict pharmacy sourcing"
+      },
+      {
+        "body": "Ongoing dosing support, lab reviews, and side-effect guidance throughout your journey.",
+        "stat": "4.7 / 5",
+        "title": "250,000+ patients served"
+      }
+    ],
+    "content_sections": [],
+    "faqs": [],
+    "seo_title": "Our Medical Experts & US Pharmacy Standards",
+    "seo_description": "Meet the clinical leadership and explore the 50-state telehealth and pharmacy safety standards behind every Heally treatment plan.",
+    "sort_order": 9,
+    "created_at": "2026-11-28T00:55:59.359Z",
+    "updated_at": "2026-11-28T00:55:59.359Z"
+  }
+]

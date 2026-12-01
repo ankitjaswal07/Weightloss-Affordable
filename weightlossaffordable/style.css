@@ -1,0 +1,14 @@
+/*
+Theme Name: Weight Loss Affordable
+Theme URI: https://weightlossaffordable.com
+Author: WeightLossAffordable
+Description: Fully dynamic WordPress theme for telehealth weight loss, longevity, peptides, hormones and labwork. Treatments are a custom post type with structured meta fields, six reusable page templates, a live treatment finder, interactive health calculators, consultation intake that hands off to the Heally third-party provider, and a theme options panel. Built to match the Eden visual system.
+Version: 1.1.0
+Requires at least: 6.4
+Tested up to: 6.8
+Requires PHP: 8.0
+License: GPLv2 or later
+Text Domain: weight-loss-affordable
+*/
+
+@import url("assets/css/theme.css");
