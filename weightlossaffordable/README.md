@@ -146,7 +146,7 @@ weightlossaffordable/
 ├── assets/images/                bundled artwork
 ├── languages/es.json             Spanish UI dictionary for the built-in switcher
 ├── data/                         demo treatments.json and pages.json
-└── CHANGES.md                    v1.1.0 requirements → changes map
+└── CHANGES.md                    v1.2.0 requirements → changes map
 ```
 
 ## Verify after install

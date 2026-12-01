@@ -13,6 +13,62 @@ if (!defined('ABSPATH')) {
 }
 
 /**
+ * Default copy for every editable page-hero/layout string. Single source of
+ * truth: the editor prefills from here and the front end falls back to it,
+ * so no field is ever blank and no page ever shows a missing label.
+ *
+ * @return array<string,string>
+ */
+function wla_page_field_defaults(): array
+{
+    return [
+        'hero_eyebrow'        => __('Personalized online care', 'weight-loss-affordable'),
+        'hero_cta_text'       => __('Get started', 'weight-loss-affordable'),
+        'hero_cta2_text'      => __("See if you're eligible", 'weight-loss-affordable'),
+        'hero_check1'         => __('First provider visit $0', 'weight-loss-affordable'),
+        'hero_check2'         => __('All 50 US states', 'weight-loss-affordable'),
+        'hero_check3'         => __('FSA & HSA eligible', 'weight-loss-affordable'),
+        'hero_featured_label' => __('Featured protocol', 'weight-loss-affordable'),
+        'hero_featured_cta'   => __('View guide', 'weight-loss-affordable'),
+        'faq_heading'         => __('Frequently asked questions', 'weight-loss-affordable'),
+        'featured_heading'    => __('Featured treatments', 'weight-loss-affordable'),
+        'grid_eyebrow'        => __('Dynamic treatment grid', 'weight-loss-affordable'),
+        'grid_cta'            => __('Browse all treatments', 'weight-loss-affordable'),
+        'howto_eyebrow'       => __('How online care works', 'weight-loss-affordable'),
+        'howto_heading'       => __('Three steps. About 15 minutes of your time.', 'weight-loss-affordable'),
+        'howto_heading2'      => __('Most requested treatments to start with', 'weight-loss-affordable'),
+        'howto_cta'           => __('All treatments', 'weight-loss-affordable'),
+        'howto_step1_title'   => __('Five-minute online health profile', 'weight-loss-affordable'),
+        'howto_step1_body'    => __('Check your BMI, compare transparent pricing across every treatment, and share your health goals.', 'weight-loss-affordable'),
+        'howto_step2_title'   => __('Free 15-minute provider video visit', 'weight-loss-affordable'),
+        'howto_step2_body'    => __('Meet a state-licensed clinician who reviews your history and labs, and prescribes when medically appropriate.', 'weight-loss-affordable'),
+        'howto_step3_title'   => __('24–48h discreet pharmacy shipping', 'weight-loss-affordable'),
+        'howto_step3_body'    => __('Your prescription ships free from a US-licensed pharmacy, with ongoing refills and 24/7 messaging.', 'weight-loss-affordable'),
+        'price_title'         => 'Live price matrix (%d published treatments)',
+        'price_note'          => 'Prices update automatically from the treatment post type.',
+        'price_btn_3m'        => '3-month · save ~12%',
+        'price_btn_monthly'   => 'Monthly',
+        'price_btn_fsa'       => 'Simulate HSA/FSA savings',
+    ];
+}
+
+/**
+ * Stored page field with the shared default as fallback.
+ *
+ * @param int    $post_id Page ID.
+ * @param string $key     Field key (without the _wla_ prefix).
+ * @return string
+ */
+function wla_page_text(int $post_id, string $key): string
+{
+    $value = (string) get_post_meta($post_id, '_wla_' . $key, true);
+    if ($value !== '') {
+        return $value;
+    }
+    return wla_page_field_defaults()[$key] ?? '';
+}
+
+/**
  * Collect every field a layout needs from a page.
  */
 function wla_page_data(int $post_id): array
@@ -27,11 +83,13 @@ function wla_page_data(int $post_id): array
     return [
         'id'         => $post_id,
         'title'      => get_the_title($post_id),
-        'eyebrow'    => (string) get_post_meta($post_id, '_wla_hero_eyebrow', true) ?: __('Personalized online care', 'weight-loss-affordable'),
+        'eyebrow'    => wla_page_text($post_id, 'hero_eyebrow'),
         'headline'   => (string) get_post_meta($post_id, '_wla_hero_headline', true) ?: get_the_title($post_id),
         'sub'        => (string) get_post_meta($post_id, '_wla_hero_subheadline', true),
         'image'      => wla_img($hero_image) ?: wla_eden('woman'),
-        'cta'        => (string) get_post_meta($post_id, '_wla_hero_cta_text', true) ?: __('Get started', 'weight-loss-affordable'),
+        'cta'        => wla_page_text($post_id, 'hero_cta_text'),
+        'cta_link'   => (string) get_post_meta($post_id, '_wla_hero_cta_link', true),
+        'cta2'       => wla_page_text($post_id, 'hero_cta2_text'),
         'cta_slug'   => $hero_slug ?: ($pinned[0] ?? ''),
         'category'   => (string) get_post_meta($post_id, '_wla_treatment_category', true) ?: 'all',
         'pinned'     => $pinned,

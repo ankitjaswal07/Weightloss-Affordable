@@ -20,10 +20,10 @@ $items = wla_page_treatments($page);
     <div class="wrap">
         <div class="reveal" style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap">
             <div>
-                <span class="eyebrow eyebrow--white"><?php esc_html_e('Dynamic treatment grid', 'weight-loss-affordable'); ?></span>
+                <span class="eyebrow eyebrow--white"><?php echo esc_html(wla_page_text($page['id'], 'grid_eyebrow')); ?></span>
                 <h2 class="h-section" style="margin-top:16px"><?php echo esc_html(sprintf(_n('%d treatment available online', '%d treatments available online', count($items), 'weight-loss-affordable'), count($items))); ?></h2>
             </div>
-            <a class="btn btn-outline btn-sm" href="<?php echo esc_url(get_post_type_archive_link('treatment')); ?>"><?php esc_html_e('Browse all treatments', 'weight-loss-affordable'); ?> →</a>
+            <a class="btn btn-outline btn-sm" href="<?php echo esc_url(get_post_type_archive_link('treatment')); ?>"><?php echo esc_html(wla_page_text($page['id'], 'grid_cta')); ?> →</a>
         </div>
         <div class="grid-cards is-4">
             <?php foreach ($items as $t) :

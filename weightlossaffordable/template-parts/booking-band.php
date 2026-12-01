@@ -16,41 +16,57 @@ $slug  = $t ? $t['slug'] : '';
 
 // Homepage section overrides only apply to the generic band (no treatment
 // context); treatment pages keep their personalised copy.
-$bk_heading = $t ? sprintf(__('Start %s today', 'weight-loss-affordable'), $t['name']) : wla_hf('booking', 'heading', __('Get started in about 15 minutes', 'weight-loss-affordable'));
-$bk_sub     = $t ? __('Your consultation, prescription and medication are handled end to end by our third-party clinical partner. Same-day provider visits, free and discreet shipping, and no insurance required.', 'weight-loss-affordable') : wla_hf('booking', 'sub', __('Your consultation, prescription and medication are handled end to end by our third-party clinical partner. Same-day provider visits, free and discreet shipping, and no insurance required.', 'weight-loss-affordable'));
-$bk_cta     = $t ? sprintf(__('Order %s', 'weight-loss-affordable'), $t['name']) : wla_hf('booking', 'cta_primary', __('Find your treatment', 'weight-loss-affordable'));
+if (wla_on_home() && !$t && !wla_home_visible('booking')) {
+    return;
+}
+$bk_heading  = $t ? sprintf(__('Start %s today', 'weight-loss-affordable'), $t['name']) : wla_home_field('booking', 'heading');
+$bk_sub      = $t ? __('Your consultation, prescription and medication are handled end to end by our third-party clinical partner. Same-day provider visits, free and discreet shipping, and no insurance required.', 'weight-loss-affordable') : wla_home_field('booking', 'sub');
+$bk_cta      = $t ? sprintf(__('Order %s', 'weight-loss-affordable'), $t['name']) : wla_home_field('booking', 'cta_primary');
+$bk_eyebrow  = wla_home_field('booking', 'eyebrow');
+$bk_cta2     = wla_home_field('booking', 'cta_secondary');
+$bk_cta2_url = wla_home_field('booking', 'cta_link');
+$bk_checks   = [
+    wla_home_field('booking', 'check_1'),
+    wla_home_field('booking', 'check_2'),
+    wla_home_field('booking', 'check_3'),
+    wla_home_field('booking', 'check_4'),
+];
+$bk_handoff_before = wla_home_field('booking', 'handoff_before');
+$bk_handoff_after  = wla_home_field('booking', 'handoff_after');
+$bk_price_eyebrow  = wla_home_field('booking', 'price_eyebrow');
+$bk_price_note     = $t ? $t['price_note'] : wla_home_field('booking', 'price_note');
+$bk_bullets = [
+    wla_home_field('booking', 'bullet_1'),
+    wla_home_field('booking', 'bullet_2'),
+    wla_home_field('booking', 'bullet_3'),
+    wla_home_field('booking', 'bullet_4'),
+    wla_home_field('booking', 'bullet_5'),
+];
 ?>
 <section class="book-band" id="book">
     <div class="wrap book-band__grid">
         <div>
-            <span class="eyebrow eyebrow--lime"><?php esc_html_e('Last step', 'weight-loss-affordable'); ?></span>
+            <span class="eyebrow eyebrow--lime"><?php echo esc_html($bk_eyebrow); ?></span>
             <h2><?php echo esc_html($bk_heading); ?></h2>
             <p class="lead"><?php echo esc_html($bk_sub); ?></p>
             <ul class="checklist" style="margin-top:28px">
-                <li><?php echo wla_icon('video'); ?> <?php esc_html_e('15-minute secure video visit', 'weight-loss-affordable'); ?></li>
-                <li><?php echo wla_icon('shield'); ?> <?php esc_html_e('Independent licensed providers', 'weight-loss-affordable'); ?></li>
-                <li><?php echo wla_icon('truck'); ?> <?php esc_html_e('Free expedited, discreet shipping', 'weight-loss-affordable'); ?></li>
-                <li><?php echo wla_icon('clock'); ?> <?php esc_html_e('Same-day visits & prescriptions', 'weight-loss-affordable'); ?></li>
+                <?php $bk_icons = ['video', 'shield', 'truck', 'clock']; foreach ($bk_checks as $i => $bk_check) : ?>
+                    <li><?php echo wla_icon($bk_icons[$i] ?? 'check'); ?> <?php echo esc_html($bk_check); ?></li>
+                <?php endforeach; ?>
             </ul>
             <div class="btn-row" style="margin-top:34px">
                 <?php wla_open_button($bk_cta, 'btn btn-lime', $slug, 'order'); ?>
-                <a class="btn btn-ghost-light" href="<?php echo esc_url(wla_heally_url(null, 'order')); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e('Go to Heally', 'weight-loss-affordable'); ?> <?php echo wla_icon('arrow_up'); ?></a>
+                <a class="btn btn-ghost-light" href="<?php echo esc_url($bk_cta2_url); ?>" target="_blank" rel="noopener noreferrer"><?php echo esc_html($bk_cta2); ?> <?php echo wla_icon('arrow_up'); ?></a>
             </div>
-            <p class="handoff"><?php esc_html_e('Prefer to talk first? Call', 'weight-loss-affordable'); ?> <a href="<?php echo esc_url(wla_phone_href()); ?>"><?php echo esc_html(wla_phone()); ?></a> — <?php esc_html_e('speaking with a care expert costs nothing.', 'weight-loss-affordable'); ?></p>
+            <p class="handoff"><?php echo esc_html($bk_handoff_before); ?> <a href="<?php echo esc_url(wla_phone_href()); ?>"><?php echo esc_html(wla_phone()); ?></a> — <?php echo esc_html($bk_handoff_after); ?></p>
         </div>
 
         <div class="price-glass">
-            <span class="eyebrow eyebrow--lime"><?php esc_html_e('Same price at every dose', 'weight-loss-affordable'); ?></span>
+            <span class="eyebrow eyebrow--lime"><?php echo esc_html($bk_price_eyebrow); ?></span>
             <p class="big" style="margin-top:18px"><?php echo esc_html($price); ?><small>/mo</small></p>
-            <p class="fine" style="color:rgba(245,245,247,.6);margin-top:8px"><?php echo esc_html($t ? $t['price_note'] : __('starting price · consultation included', 'weight-loss-affordable')); ?></p>
+            <p class="fine" style="color:rgba(245,245,247,.6);margin-top:8px"><?php echo esc_html($bk_price_note); ?></p>
             <ul class="checklist" style="margin-top:24px;gap:12px">
-                <?php foreach ([
-                    __('Provider visit, prescription and free shipping included', 'weight-loss-affordable'),
-                    __('FDA-approved and compounded options, clearly labeled', 'weight-loss-affordable'),
-                    __('FSA & HSA eligible · Sezzle payment plans available', 'weight-loss-affordable'),
-                    __('24/7 provider messaging and regular check-ins', 'weight-loss-affordable'),
-                    __('Cancel any time — no membership or contract', 'weight-loss-affordable'),
-                ] as $line) : ?>
+                <?php foreach ($bk_bullets as $line) : ?>
                     <li style="font-size:14px;color:rgba(245,245,247,.9)"><img src="<?php echo esc_url(wla_eden('check')); ?>" alt=""><span><?php echo esc_html($line); ?></span></li>
                 <?php endforeach; ?>
             </ul>

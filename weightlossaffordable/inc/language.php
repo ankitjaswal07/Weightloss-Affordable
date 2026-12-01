@@ -1,12 +1,14 @@
 <?php
 /**
- * English ↔ Spanish language switching.
+ * Language: EN / ES.
  *
- * Uses a third-party translation plugin when one is active (Weglot, WPML,
- * Polylang or TranslatePress) and renders its native switcher. When no plugin
- * is active, a lightweight built-in switcher translates every theme UI string
- * through a JSON dictionary (languages/es.json), sets <html lang>, emits
- * hreflang alternates and localises SEO metadata.
+ * Built-in switcher renders in the header (unless a third-party plugin
+ * registers its own). Language resolution order:
+ *
+ *   1. Third-party translators (WPML → Polylang → TranslatePress)
+ *   2. `?lang=` URL parameter (shareable links; writes the cookie)
+ *   3. `wla_lang` cookie
+ *   4. Site default (en)
  *
  * @package WeightLossAffordable
  */
@@ -15,275 +17,186 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-/** Supported locales: language code => [locale, native label]. */
-function wla_languages(): array
-{
-    return [
-        'en' => ['locale' => 'en_US', 'label' => 'English', 'short' => 'EN'],
-        'es' => ['locale' => 'es_ES', 'label' => 'Español', 'short' => 'ES'],
-    ];
-}
-
-/** Which third-party switcher, if any, is in charge. */
-function wla_language_provider(): string
-{
-    if (defined('WEGLOT_VERSION') || function_exists('weglot_get_languages')) {
-        return 'weglot';
-    }
-    if (defined('ICL_SITEPRESS_VERSION') || function_exists('icl_get_languages')) {
-        return 'wpml';
-    }
-    if (function_exists('pll_the_languages') || function_exists('pll_current_language')) {
-        return 'polylang';
-    }
-    if (function_exists('trp_get_languages') || class_exists('TRP_Translate_Press')) {
-        return 'translatepress';
-    }
-    return 'theme';
+/**
+ * Available languages (code => native label).
+ *
+ * @return array<string,string>
+ */
+function wla_languages(): array {
+    return apply_filters('wla_languages', ['en' => 'EN', 'es' => 'ES']);
 }
 
 /**
- * Current language code for the built-in switcher ('en' when a plugin owns it).
+ * Resolve the active language.
+ *
+ * Third-party plugins win when they report a language; then `?lang=`,
+ * then the cookie; finally English.
+ *
+ * @return string Two-letter code.
  */
-function wla_current_lang(): string
-{
-    $provider = wla_language_provider();
-    if ($provider === 'polylang' && function_exists('pll_current_language')) {
-        $code = (string) pll_current_language('slug');
-        return in_array($code, ['en', 'es'], true) ? $code : 'en';
-    }
-    if ($provider === 'wpml' && function_exists('icl_get_current_language')) {
-        $code = substr((string) icl_get_current_language(), 0, 2);
-        return $code === 'es' ? 'es' : 'en';
-    }
-    if ($provider === 'theme') {
-        $code = is_string($_COOKIE['wla_lang'] ?? null) ? (string) $_COOKIE['wla_lang'] : '';
-        if (!isset(wla_languages()[$code])) {
-            $code = 'en';
+function wla_current_lang(): string {
+    /* WPML */
+    if (defined('ICL_LANGUAGE_CODE')) {
+        $code = substr((string) ICL_LANGUAGE_CODE, 0, 2);
+        if (isset(wla_languages()[$code])) {
+            return $code;
         }
-        return $code;
     }
+
+    /* Polylang */
+    if (function_exists('pll_current_language')) {
+        $code = (string) pll_current_language();
+        if ($code !== '' && isset(wla_languages()[$code])) {
+            return $code;
+        }
+    }
+
+    /* TranslatePress */
+    if (function_exists('trp_get_current_language')) {
+        $trp  = trp_get_current_language();
+        $code = is_array($trp) ? (string) ($trp['language'] ?? '') : (string) $trp;
+        if ($code !== '' && isset(wla_languages()[$code])) {
+            return $code;
+        }
+    }
+
+    /* URL parameter: ?lang=es (shareable; persists to the cookie). */
+    if (isset($_GET['lang'])) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+        $code = strtolower(sanitize_key(wp_unslash($_GET['lang']))); // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+        if (isset(wla_languages()[$code])) {
+            if (!headers_sent()) {
+                setcookie('wla_lang', $code, time() + MONTH_IN_SECONDS, '/');
+            }
+            return $code;
+        }
+    }
+
+    /* Cookie */
+    if (isset($_COOKIE['wla_lang'])) {
+        $code = strtolower(sanitize_key(wp_unslash($_COOKIE['wla_lang'])));
+        if (isset(wla_languages()[$code])) {
+            return $code;
+        }
+    }
+
     return 'en';
 }
 
-/** Spanish is active for this request? */
-function wla_is_spanish(): bool
-{
-    return wla_current_lang() === 'es';
+/**
+ * Convenience getter used by templates.
+ *
+ * @return string
+ */
+function wla_lang(): string {
+    return wla_current_lang();
 }
 
 /**
- * Switch the built-in language: set cookie + transient, redirect back cleanly.
+ * Whether the Spanish locale is active.
+ *
+ * @return bool
  */
-add_action('init', static function (): void {
-    if (wla_language_provider() !== 'theme') {
-        return;
-    }
-    $requested = isset($_GET['wla_lang']) ? sanitize_key(wp_unslash((string) $_GET['wla_lang'])) : '';
-    if ($requested === '' || !isset(wla_languages()[$requested])) {
-        return;
-    }
-    setcookie('wla_lang', $requested, [
-        'expires'  => time() + YEAR_IN_SECONDS,
-        'path'     => '/',
-        'secure'   => is_ssl(),
-        'httponly' => false,
-        'samesite' => 'Lax',
-    ]);
-    $_COOKIE['wla_lang'] = $requested;
-
-    $clean = remove_query_arg('wla_lang', wp_unslash((string) ($_SERVER['REQUEST_URI'] ?? '/')));
-    wp_safe_redirect(home_url($clean));
-    exit;
-}, 1);
+function wla_is_spanish(): bool {
+    return 'es' === wla_current_lang();
+}
 
 /**
- * Locale for core strings/dates when Spanish is active.
+ * Translate a string through the built-in dictionary.
+ *
+ * Accepts the WP gettext callback signature —
+ * `($translation, $text, $domain)` — because it is hooked to
+ * `gettext`, `gettext_with_context`, `ngettext`, and
+ * `ngettext_with_context`. The previous implementation swapped the
+ * arguments ($domain in $text's position), so the Spanish dictionary
+ * never fired.
+ *
+ * @param string $translation    Translated text (or original).
+ * @param string $text           Original English text.
+ * @param string $domain         Text domain.
+ * @param string $context        Optional context (gettext_with_context).
+ * @return string
  */
-add_filter('locale', static function (string $locale): string {
-    if (wla_language_provider() === 'theme' && wla_is_spanish()) {
-        return 'es_ES';
-    }
-    return $locale;
-});
-
-/**
- * Translate theme UI strings from languages/es.json (msgid => es string).
- */
-add_filter('gettext', static function (string $translation, string $domain, string $message): string {
-    if ($domain !== 'weight-loss-affordable' || !wla_is_spanish() || wla_language_provider() !== 'theme') {
+function wla_translate($translation, $text, $domain = 'weight-loss-affordable', $context = '') {
+    if ('weight-loss-affordable' !== $domain || 'es' !== wla_current_lang() || !is_string($text) || '' === $text) {
         return $translation;
     }
-    $dict = wla_spanish_dictionary();
-    return $dict[$message] ?? $translation;
-}, 10, 3);
 
-/** Cached Spanish dictionary. */
-function wla_spanish_dictionary(): array
-{
-    static $dict = null;
-    if ($dict === null) {
-        $path = WLA_DIR . '/languages/es.json';
-        $data = is_readable($path) ? json_decode((string) file_get_contents($path), true) : [];
-        $dict = is_array($data) ? $data : [];
+    $dict = wla_get_translation_dict();
+    if (!$dict) {
+        return $translation;
     }
+
+    /* Context-aware lookup first, then plain. */
+    if (is_string($context) && '' !== $context) {
+        $key = $context . "\x04" . $text;
+        if (isset($dict[$key])) {
+            return $dict[$key];
+        }
+    }
+
+    return $dict[$text] ?? $translation;
+}
+
+/**
+ * Load languages/es.json once per request.
+ *
+ * @return array<string,string>
+ */
+function wla_get_translation_dict(): array {
+    static $dict = null;
+    if (null !== $dict) {
+        return $dict;
+    }
+
+    $dict  = [];
+    $file = get_template_directory() . '/languages/es.json';
+    if (file_exists($file)) {
+        $json = json_decode((string) file_get_contents($file), true);
+        if (is_array($json)) {
+            $dict = $json;
+        }
+    }
+
+    $dict = apply_filters('wla_translation_dict', $dict);
     return $dict;
 }
 
-/**
- * <html lang="…"> reflects the active language.
+/*
+ * Hook with the correct argument order for every gettext variant.
+ * WordPress passes ($translation, $text, $domain[, $context]).
  */
-add_filter('language_attributes', static function (string $output): string {
-    if (wla_language_provider() === 'theme' && wla_is_spanish()) {
-        $output = preg_replace('/lang="[^"]*"/', 'lang="es"', $output) ?? $output;
-        if (strpos($output, 'dir=') === false) {
-            $output .= ' dir="ltr"';
-        }
-    }
-    return $output;
-});
+add_filter('gettext', 'wla_translate', 10, 3);
+add_filter('gettext_with_context', 'wla_translate', 10, 4);
+add_filter('ngettext', 'wla_translate', 10, 3);
+add_filter('ngettext_with_context', 'wla_translate', 10, 4);
 
 /**
- * hreflang alternates (self-referencing + the other language) for indexability.
+ * Header language switcher.
+ *
+ * Always renders (EN | ES) unless filtered off. Works standalone via
+ * `?lang=` and cooperates with WPML / Polylang / TranslatePress, which
+ * take over language detection when active.
+ *
+ * @return void
  */
-add_action('wp_head', static function (): void {
-    if (wla_language_provider() !== 'theme') {
+function wla_language_switcher(): void {
+    if (!apply_filters('wla_show_language_switcher', true)) {
         return;
     }
-    $base = wla_clean_current_url();
-    printf('<link rel="alternate" hreflang="en" href="%s" />' . "\n", esc_url($base));
-    printf('<link rel="alternate" hreflang="es" href="%s" />' . "\n", esc_url(add_query_arg('wla_lang', 'es', $base)));
-    printf('<link rel="alternate" hreflang="x-default" href="%s" />' . "\n", esc_url($base));
-}, 1);
 
-/** Current permalink without language query args. */
-function wla_clean_current_url(): string
-{
-    $uri = (string) ($_SERVER['REQUEST_URI'] ?? '/');
-    $uri = remove_query_arg(['wla_lang', 'lang', 'wpml_lang'], $uri);
-    return home_url($uri);
-}
-
-/**
- * Render the switcher. Third-party plugins render their own UI; otherwise the
- * built-in EN/ES pill group is printed.
- */
-function wla_language_switcher(string $context = 'banner'): void
-{
-    $provider = wla_language_provider();
-
-    if ($provider === 'weglot') {
-        // Weglot injects its own floating/injected switcher; reserve the slot.
-        echo '<div class="wla-lang-plugin wla-lang-plugin--weglot" aria-hidden="false"></div>';
-        return;
-    }
-    if ($provider === 'polylang' && function_exists('pll_the_languages')) {
-        echo '<div class="wla-lang-plugin wla-lang-plugin--polylang">';
-        pll_the_languages(['show_names' => 0, 'show_flags' => 1, 'hide_if_no_translation' => 0]);
-        echo '</div>';
-        return;
-    }
-    if ($provider === 'wpml' && function_exists('icl_get_languages')) {
-        $langs = (array) icl_get_languages('skip_missing=0&hide_if_no_translation=0');
-        if ($langs) {
-            echo '<div class="wla-lang wla-lang--' . esc_attr($context) . '" role="group" aria-label="' . esc_attr__('Language', 'weight-loss-affordable') . '">';
-            foreach ($langs as $lang) {
-                $code   = substr((string) ($lang['language_code'] ?? 'en'), 0, 2);
-                $active = !empty($lang['active']);
-                printf(
-                    '<a class="wla-lang__opt%s" href="%s" hreflang="%s" lang="%s"%s>%s</a>',
-                    $active ? ' is-on' : '',
-                    esc_url((string) ($lang['url'] ?? home_url('/'))),
-                    esc_attr($code),
-                    esc_attr($code),
-                    $active ? ' aria-current="true"' : '',
-                    esc_html(strtoupper($code))
-                );
-            }
-            echo '</div>';
-            return;
-        }
-    }
-    if ($provider === 'translatepress' && function_exists('trp_get_languages')) {
-        $langs = (array) trp_get_languages(['render' => 'array']);
-        if ($langs) {
-            echo '<div class="wla-lang wla-lang--' . esc_attr($context) . '" role="group" aria-label="' . esc_attr__('Language', 'weight-loss-affordable') . '">';
-            foreach ($langs as $lang) {
-                $code   = substr((string) ($lang['code'] ?? 'en'), 0, 2);
-                $active = !empty($lang['current']);
-                printf(
-                    '<a class="wla-lang__opt%s" href="%s" hreflang="%s" lang="%s"%s>%s</a>',
-                    $active ? ' is-on' : '',
-                    esc_url((string) ($lang['url'] ?? home_url('/'))),
-                    esc_attr($code),
-                    esc_attr($code),
-                    $active ? ' aria-current="true"' : '',
-                    esc_html(strtoupper($code))
-                );
-            }
-            echo '</div>';
-            return;
-        }
-    }
-
-    // Built-in switcher.
     $current = wla_current_lang();
-    $base    = wla_clean_current_url();
-    echo '<div class="wla-lang wla-lang--' . esc_attr($context) . '" role="group" aria-label="' . esc_attr__('Language / Idioma', 'weight-loss-affordable') . '">';
-    foreach (wla_languages() as $code => $info) {
-        $href = $code === 'en' ? $base : add_query_arg('wla_lang', $code, $base);
-        $on   = $code === $current;
-        printf(
-            '<a class="wla-lang__opt%s" href="%s" hreflang="%s" lang="%s"%s>%s</a>',
-            $on ? ' is-on' : '',
-            esc_url($href),
-            esc_attr($code),
-            esc_attr($code),
-            $on ? ' aria-current="true"' : '',
-            esc_html($info['short'])
-        );
+    $langs   = wla_languages();
+    if (count($langs) < 2) {
+        return;
+    }
+
+    /* Link each language to itself with ?lang= so it is shareable;
+       third-party plugins rewrite these URLs when they are active. */
+    echo '<div class="wla-lang" role="group" aria-label="' . esc_attr__('Language', 'weight-loss-affordable') . '">';
+    foreach ($langs as $code => $label) {
+        $href  = esc_url(add_query_arg('lang', $code, remove_query_arg(['lang', 'paged'])));
+        $is_on = $code === $current;
+        echo '<a class="wla-lang__item' . ($is_on ? ' is-on' : '') . '" href="' . $href . '" hreflang="' . esc_attr($code) . '"' . ($is_on ? ' aria-current="true"' : '') . '>' . esc_html($label) . '</a>';
     }
     echo '</div>';
-}
-
-/**
- * Language-specific SEO metadata: Spanish homepage title/description when the
- * built-in switcher is active (Yoast reads the same values via inc/yoast.php).
- */
-add_filter('pre_get_document_title', static function (string $title): string {
-    if (wla_language_provider() !== 'theme' || !wla_is_spanish()) {
-        return $title;
-    }
-    if (is_front_page()) {
-        $es = (string) wla_opt('seo_home_title_es', '');
-        if ($es !== '') {
-            return $es;
-        }
-    }
-    return $title;
-}, 20);
-
-/** Spanish meta description for the homepage (and fallback for other views). */
-function wla_seo_description_es(string $default): string
-{
-    if (wla_language_provider() !== 'theme' || !wla_is_spanish()) {
-        return $default;
-    }
-    if (is_front_page()) {
-        $es = (string) wla_opt('seo_home_description_es', '');
-        if ($es !== '') {
-            return $es;
-        }
-    }
-    // Translate known theme strings through the dictionary when possible.
-    $dict = wla_spanish_dictionary();
-    return $dict[$default] ?? $default;
-}
-
-/**
- * Open Graph locale for the active language.
- */
-function wla_og_locale(): string
-{
-    return wla_is_spanish() ? 'es_ES' : 'en_US';
 }

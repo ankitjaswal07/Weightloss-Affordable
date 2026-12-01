@@ -9,7 +9,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('WLA_VERSION', '1.1.0');
+define('WLA_VERSION', '1.2.0');
 define('WLA_DIR', get_template_directory());
 define('WLA_URI', get_template_directory_uri());
 

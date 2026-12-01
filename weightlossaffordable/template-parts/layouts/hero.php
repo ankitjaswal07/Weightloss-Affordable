@@ -30,13 +30,23 @@ $cta_t = $page['cta_slug'] ? wla_get_treatment_by_slug($page['cta_slug']) : null
                 <h1 class="h-display" style="margin-top:18px"><?php echo esc_html($page['headline']); ?></h1>
                 <?php if ($page['sub']) : ?><p class="lead" style="margin-top:18px;font-size:18px"><?php echo esc_html($page['sub']); ?></p><?php endif; ?>
                 <div class="btn-row" style="margin-top:30px">
-                    <?php wla_open_button($page['cta'], 'btn btn-primary', $page['cta_slug'], 'order'); ?>
-                    <?php wla_open_button(__("See if you're eligible", 'weight-loss-affordable'), 'btn btn-outline', $page['cta_slug'], 'eligible'); ?>
+                    <?php if (!empty($page['cta_link'])) : ?>
+                        <a class="btn btn-primary" href="<?php echo esc_url($page['cta_link']); ?>"><?php echo esc_html($page['cta']); ?></a>
+                    <?php else : ?>
+                        <?php wla_open_button($page['cta'], 'btn btn-primary', $page['cta_slug'], 'order'); ?>
+                    <?php endif; ?>
+                    <?php wla_open_button($page['cta2'], 'btn btn-outline', $page['cta_slug'], 'eligible'); ?>
                 </div>
                 <ul class="checklist" style="margin-top:26px;gap:10px">
-                    <li style="font-size:14px"><img src="<?php echo esc_url(wla_eden('check')); ?>" alt=""><?php esc_html_e('First provider visit $0', 'weight-loss-affordable'); ?></li>
-                    <li style="font-size:14px"><img src="<?php echo esc_url(wla_eden('check')); ?>" alt=""><?php esc_html_e('All 50 US states', 'weight-loss-affordable'); ?></li>
-                    <li style="font-size:14px"><img src="<?php echo esc_url(wla_eden('check')); ?>" alt=""><?php esc_html_e('FSA & HSA eligible', 'weight-loss-affordable'); ?></li>
+                    <?php
+                    $hero_checks = array_filter([
+                        wla_page_text($page['id'], 'hero_check1'),
+                        wla_page_text($page['id'], 'hero_check2'),
+                        wla_page_text($page['id'], 'hero_check3'),
+                    ]);
+                    foreach ($hero_checks as $hero_check) : ?>
+                        <li style="font-size:14px"><img src="<?php echo esc_url(wla_eden('check')); ?>" alt=""><?php echo esc_html($hero_check); ?></li>
+                    <?php endforeach; ?>
                 </ul>
             </div>
 
@@ -46,10 +56,10 @@ $cta_t = $page['cta_slug'] ? wla_get_treatment_by_slug($page['cta_slug']) : null
                     <?php if ($cta_t) : ?>
                         <div class="product-card__float" style="display:flex;justify-content:space-between;align-items:center;gap:12px">
                             <div>
-                                <span class="fine" style="font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brand-dark)"><?php esc_html_e('Featured protocol', 'weight-loss-affordable'); ?></span>
+                                <span class="fine" style="font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brand-dark)"><?php echo esc_html(wla_page_text($page['id'], 'hero_featured_label')); ?></span>
                                 <strong style="display:block;font-size:16px"><?php echo esc_html($cta_t['name']); ?> · <?php echo esc_html(wla_money($cta_t['price'])); ?>/mo</strong>
                             </div>
-                            <a class="btn btn-primary btn-xs" href="<?php echo esc_url($cta_t['permalink']); ?>"><?php esc_html_e('View guide', 'weight-loss-affordable'); ?> →</a>
+                            <a class="btn btn-primary btn-xs" href="<?php echo esc_url($cta_t['permalink']); ?>"><?php echo esc_html(wla_page_text($page['id'], 'hero_featured_cta')); ?> →</a>
                         </div>
                     <?php endif; ?>
                 </div>

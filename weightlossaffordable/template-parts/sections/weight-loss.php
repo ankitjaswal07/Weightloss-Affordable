@@ -18,14 +18,27 @@ foreach (['tirzepatide' => 0.209, 'semaglutide' => 0.149, 'wegovy-pills' => 0.13
 }
 $first = $meds[0] ?? ['slug' => 'semaglutide', 'label' => 'Semaglutide', 'pct' => 0.149, 'price' => 149];
 
-$wl_eyebrow = wla_hf('weight_loss', 'eyebrow', __('Medical weight loss', 'weight-loss-affordable'));
-$wl_heading = wla_hf('weight_loss', 'heading', __('Lose weight with a plan made just for you', 'weight-loss-affordable'));
-$wl_cta1    = wla_hf('weight_loss', 'cta_primary', __('Get started', 'weight-loss-affordable'));
-$wl_cta2    = wla_hf('weight_loss', 'cta_secondary', __("See if you're eligible", 'weight-loss-affordable'));
-$wl_img     = wla_hf('weight_loss', 'image', wla_eden('woman'));
-$wl_hover   = wla_hf('weight_loss', 'hover_image');
-$wl_badge   = wla_hf('weight_loss', 'badge', __('Free MD visit', 'weight-loss-affordable'));
-$wl_bg      = wla_home_bg_class('weight_loss') ?: 'section--paper-2';
+if (wla_on_home() && !wla_home_visible('weight_loss')) {
+    return;
+}
+
+$wl_eyebrow  = wla_home_field('weight_loss', 'eyebrow');
+$wl_heading  = wla_home_field('weight_loss', 'heading');
+$wl_cta1     = wla_home_field('weight_loss', 'cta_primary');
+$wl_cta2     = wla_home_field('weight_loss', 'cta_secondary');
+$wl_img      = wla_home_field('weight_loss', 'image');
+$wl_hover    = wla_home_field('weight_loss', 'hover_image');
+$wl_badge    = wla_home_field('weight_loss', 'badge');
+$wl_bg       = wla_home_bg_class('weight_loss') ?: 'section--paper-2';
+$wl_checks   = [
+    wla_home_field('weight_loss', 'check_1'),
+    wla_home_field('weight_loss', 'check_2'),
+    wla_home_field('weight_loss', 'check_3'),
+];
+$wl_chip_label = wla_home_field('weight_loss', 'chip_label');
+$wl_chip_value = wla_home_field('weight_loss', 'chip_value');
+$wl_disclaimer = wla_home_field('weight_loss', 'disclaimer');
+$wl_footer_note = wla_home_field('weight_loss', 'footer_note');
 ?>
 <section id="weight-loss" class="section <?php echo esc_attr($wl_bg); ?>">
     <div class="wrap">
@@ -34,17 +47,15 @@ $wl_bg      = wla_home_bg_class('weight_loss') ?: 'section--paper-2';
                 <span class="eyebrow eyebrow--mint"><?php echo esc_html($wl_eyebrow); ?></span>
                 <h2 class="h-section" style="margin-top:18px"><?php echo esc_html($wl_heading); ?></h2>
                 <ul class="checklist">
-                    <li><img src="<?php echo esc_url(wla_eden('check')); ?>" alt=""><?php esc_html_e('Same-day provider visits and prescriptions', 'weight-loss-affordable'); ?></li>
-                    <li><img src="<?php echo esc_url(wla_eden('check')); ?>" alt=""><?php esc_html_e('Access Ozempic®, Wegovy®, Zepbound®, and other GLP-1s', 'weight-loss-affordable'); ?></li>
-                    <li><img src="<?php echo esc_url(wla_eden('check')); ?>" alt=""><?php esc_html_e('FSA & HSA eligible with all plans', 'weight-loss-affordable'); ?></li>
+                    <?php foreach ($wl_checks as $check) : ?>
+                        <li><img src="<?php echo esc_url(wla_eden('check')); ?>" alt=""><?php echo esc_html($check); ?></li>
+                    <?php endforeach; ?>
                 </ul>
                 <div class="btn-row" style="margin-top:30px">
                     <?php wla_open_button($wl_cta1, 'btn btn-primary', $first['slug'], 'order'); ?>
                     <?php wla_open_button($wl_cta2, 'btn btn-outline', $first['slug'], 'eligible'); ?>
                 </div>
-                <p class="fine" style="margin-top:22px;max-width:520px">
-                    <?php esc_html_e('*Members on GLP-1 injections reported an average weight loss of 14.9%–20.9% in published clinical trials when combined with a reduced-calorie diet and increased physical activity. Individual results vary.', 'weight-loss-affordable'); ?>
-                </p>
+                <p class="fine" style="margin-top:22px;max-width:520px"><?php echo esc_html($wl_disclaimer); ?></p>
             </div>
             <div class="wl-feature__img img-swap">
                 <img class="img-swap__base" src="<?php echo esc_url($wl_img); ?>" alt="<?php esc_attr_e('A woman smiling confidently on her personalized weight loss plan', 'weight-loss-affordable'); ?>" loading="lazy">
@@ -53,8 +64,8 @@ $wl_bg      = wla_home_bg_class('weight_loss') ?: 'section--paper-2';
                 <?php endif; ?>
                 <div class="wl-feature__chip">
                     <div>
-                        <span class="fine" style="font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brand-dark)"><?php esc_html_e('GLP-1 program', 'weight-loss-affordable'); ?></span>
-                        <strong style="display:block;font-size:15px"><?php echo esc_html(wla_money($meds[1]['price'] ?? 149)); ?>/mo Semaglutide · <?php echo esc_html(wla_money($meds[0]['price'] ?? 299)); ?>/mo Tirzepatide</strong>
+                        <span class="fine" style="font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brand-dark)"><?php echo esc_html($wl_chip_label); ?></span>
+                        <strong style="display:block;font-size:15px"><?php echo esc_html($wl_chip_value); ?></strong>
                     </div>
                     <span class="chip chip--mint"><?php echo esc_html($wl_badge); ?></span>
                 </div>
@@ -67,8 +78,8 @@ $wl_bg      = wla_home_bg_class('weight_loss') ?: 'section--paper-2';
                 <div>
                     <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px">
                         <div>
-                            <h3><?php esc_html_e('Check your BMI', 'weight-loss-affordable'); ?></h3>
-                            <p class="fine"><?php esc_html_e('Enter your height and weight below', 'weight-loss-affordable'); ?></p>
+                            <h3><?php echo esc_html(wla_home_field('weight_loss', 'tile1_heading')); ?></h3>
+                            <p class="fine"><?php echo esc_html(wla_home_field('weight_loss', 'tile1_sub')); ?></p>
                         </div>
                         <span class="chip chip--peach" data-bmi-band><?php esc_html_e('Overweight', 'weight-loss-affordable'); ?></span>
                     </div>
@@ -89,7 +100,7 @@ $wl_bg      = wla_home_bg_class('weight_loss') ?: 'section--paper-2';
                         <p class="fine" data-bmi-note></p>
                     </div>
                 </div>
-                <button type="button" class="btn btn-primary btn-block" data-bmi-open><?php esc_html_e('Calculate BMI & view options', 'weight-loss-affordable'); ?></button>
+                <button type="button" class="btn btn-primary btn-block" data-bmi-open><?php echo esc_html(wla_home_field('weight_loss', 'tile1_button')); ?></button>
             </div>
 
             <!-- Tile 2: looping product video -->
@@ -100,13 +111,13 @@ $wl_bg      = wla_home_bg_class('weight_loss') ?: 'section--paper-2';
                 </video>
                 <div class="overlay">
                     <div style="display:flex;justify-content:space-between;align-items:center">
-                        <span class="chip" style="background:rgba(255,255,255,.2);color:#fff;backdrop-filter:blur(8px)"><?php esc_html_e('Tailored formulations', 'weight-loss-affordable'); ?></span>
+                        <span class="chip" style="background:rgba(255,255,255,.2);color:#fff;backdrop-filter:blur(8px)"><?php echo esc_html(wla_home_field('weight_loss', 'tile2_chip')); ?></span>
                         <button type="button" class="chip" data-video-toggle="#wla-hero-video" style="background:rgba(255,255,255,.2);color:#fff;border:0;cursor:pointer"><?php esc_html_e('Pause ❚❚', 'weight-loss-affordable'); ?></button>
                     </div>
                     <div>
-                        <h3 style="font-size:26px;letter-spacing:-.03em;color:#fff"><?php esc_html_e('Injections, daily tablets & metabolic support', 'weight-loss-affordable'); ?></h3>
-                        <p style="color:rgba(255,255,255,.8);font-size:14px;margin-top:10px"><?php esc_html_e('Your provider matches your biology and schedule to the right weekly pen or needle-free pill.', 'weight-loss-affordable'); ?></p>
-                        <button type="button" class="btn btn-lime btn-xs" style="margin-top:16px" data-wla-open data-slug="" data-mode="eligible"><?php esc_html_e('Find my match', 'weight-loss-affordable'); ?> <?php echo wla_icon('arrow'); ?></button>
+                        <h3 style="font-size:26px;letter-spacing:-.03em;color:#fff"><?php echo esc_html(wla_home_field('weight_loss', 'tile2_heading')); ?></h3>
+                        <p style="color:rgba(255,255,255,.8);font-size:14px;margin-top:10px"><?php echo esc_html(wla_home_field('weight_loss', 'tile2_body')); ?></p>
+                        <button type="button" class="btn btn-lime btn-xs" style="margin-top:16px" data-wla-open data-slug="" data-mode="eligible"><?php echo esc_html(wla_home_field('weight_loss', 'tile2_button')); ?> <?php echo wla_icon('arrow'); ?></button>
                     </div>
                 </div>
             </div>
@@ -120,7 +131,7 @@ $wl_bg      = wla_home_bg_class('weight_loss') ?: 'section--paper-2';
                         <?php endforeach; ?>
                     </div>
                     <div class="lose-number" style="margin-top:22px">
-                        <p class="fine" style="font-weight:700;letter-spacing:.14em;text-transform:uppercase"><?php esc_html_e('You could lose', 'weight-loss-affordable'); ?></p>
+                        <p class="fine" style="font-weight:700;letter-spacing:.14em;text-transform:uppercase"><?php echo esc_html(wla_home_field('weight_loss', 'tile3_label')); ?></p>
                         <strong style="display:block;margin-top:6px"><span data-wl-lose>0</span><span style="font-size:22px;color:var(--ink-50);margin-left:6px">lbs</span></strong>
                     </div>
                     <div class="trajectory" style="margin-top:18px">
@@ -143,9 +154,9 @@ $wl_bg      = wla_home_bg_class('weight_loss') ?: 'section--paper-2';
                         <input type="range" class="range" min="125" max="400" value="210" data-wl-slider aria-label="<?php esc_attr_e('Starting weight', 'weight-loss-affordable'); ?>" style="margin-top:10px">
                     </div>
                 </div>
-                <button type="button" class="btn btn-green btn-block" data-wl-cta data-wla-open data-slug="<?php echo esc_attr($first['slug']); ?>" data-mode="order"><?php echo esc_html(sprintf(__('Start %1$s (%2$s/mo)', 'weight-loss-affordable'), $first['label'], wla_money($first['price']))); ?></button>
+                <button type="button" class="btn btn-green btn-block" data-wl-cta data-wla-open data-slug="<?php echo esc_attr($first['slug']); ?>" data-mode="order"><?php echo esc_html(wla_home_field('weight_loss', 'tile3_cta')); ?></button>
             </div>
         </div>
-        <p class="fine" style="text-align:center;margin-top:22px"><?php esc_html_e('Compounded medications are not approved by the FDA and have not been reviewed for safety, effectiveness, or quality. Charts are for illustrative purposes only.', 'weight-loss-affordable'); ?></p>
+        <p class="fine" style="text-align:center;margin-top:22px"><?php echo esc_html($wl_footer_note); ?></p>
     </div>
 </section>

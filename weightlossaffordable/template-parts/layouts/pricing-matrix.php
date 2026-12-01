@@ -17,15 +17,15 @@ $all  = wla_query_treatments();
     <div class="wrap" data-price-matrix>
         <div class="price-toolbar reveal">
             <div>
-                <strong style="font-size:20px;letter-spacing:-.02em"><?php printf(esc_html__('Live price matrix (%d published treatments)', 'weight-loss-affordable'), count($all)); ?></strong>
-                <p class="fine" style="margin-top:4px"><?php esc_html_e('Prices update automatically from the treatment post type.', 'weight-loss-affordable'); ?></p>
+                <strong style="font-size:20px;letter-spacing:-.02em"><?php echo esc_html(sprintf(wla_page_text($page['id'], 'price_title'), count($all))); ?></strong>
+                <p class="fine" style="margin-top:4px"><?php echo esc_html(wla_page_text($page['id'], 'price_note')); ?></p>
             </div>
             <div class="btn-row" style="gap:10px">
                 <div class="seg">
-                    <button type="button" class="is-on" data-price-mode="3m"><?php esc_html_e('3-month · save ~12%', 'weight-loss-affordable'); ?></button>
-                    <button type="button" data-price-mode="monthly"><?php esc_html_e('Monthly', 'weight-loss-affordable'); ?></button>
+                    <button type="button" class="is-on" data-price-mode="3m"><?php echo esc_html(wla_page_text($page['id'], 'price_btn_3m')); ?></button>
+                    <button type="button" data-price-mode="monthly"><?php echo esc_html(wla_page_text($page['id'], 'price_btn_monthly')); ?></button>
                 </div>
-                <button type="button" class="chip chip--mint" data-price-fsa style="border:0;cursor:pointer;padding:10px 16px;font-size:12px;letter-spacing:0;text-transform:none"><?php esc_html_e('Simulate HSA/FSA savings', 'weight-loss-affordable'); ?></button>
+                <button type="button" class="chip chip--mint" data-price-fsa style="border:0;cursor:pointer;padding:10px 16px;font-size:12px;letter-spacing:0;text-transform:none"><?php echo esc_html(wla_page_text($page['id'], 'price_btn_fsa')); ?></button>
             </div>
         </div>
 

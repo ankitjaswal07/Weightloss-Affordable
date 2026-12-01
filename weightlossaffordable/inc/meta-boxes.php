@@ -247,20 +247,50 @@ function wla_render_page_box(WP_Post $post): void
         'hero_subheadline'      => ['Hero Subheadline', '', true, 'textarea'],
         'hero_image'            => ['Hero Image URL', 'Or set a featured image.', false, 'url'],
         'hero_cta_text'         => ['Primary CTA Text', '', false, 'text'],
+        'hero_cta_link'         => ['Primary CTA Link', 'Optional custom URL. Leave blank to send the button to the provider handoff for the treatment slug.', false, 'url'],
+        'hero_cta2_text'        => ['Secondary CTA Text', 'Second hero button. Defaults to “See if you\'re eligible”.', false, 'text'],
+        'hero_check1'           => ['Hero checklist item 1', 'Defaults to “First provider visit $0”.', false, 'text'],
+        'hero_check2'           => ['Hero checklist item 2', 'Defaults to “All 50 US states”.', false, 'text'],
+        'hero_check3'           => ['Hero checklist item 3', 'Defaults to “FSA & HSA eligible”.', false, 'text'],
+        'hero_featured_label'   => ['Featured card — small label', 'Defaults to “Featured protocol”.', false, 'text'],
+        'hero_featured_cta'     => ['Featured card — button', 'Defaults to “View guide”.', false, 'text'],
         'hero_treatment'        => ['Primary Treatment Slug', 'Used for the hero CTA and featured card.', false, 'text'],
         'treatment_category'    => ['Treatment Category Filter', 'Slug, e.g. weight-loss. Use "all" for every treatment.', false, 'text'],
         'pinned_treatments'     => ['Pinned Treatment Slugs', 'Comma separated. Pinned items appear first.', true, 'text'],
         'highlights'            => ['Highlight Cards', 'One per line: Stat | Title | Body', true, 'rows3'],
         'sections'              => ['Content Sections', 'One per line: Eyebrow | Heading | Body | Bullets (separate with ;) | Image URL | left or right', true, 'rows6'],
         'page_faqs'             => ['Page FAQs', 'One per line: Question | Answer', true, 'rows2'],
+        'grid_eyebrow'          => ['Treatment Grid — eyebrow', '', false, 'text'],
+        'grid_cta'              => ['Treatment Grid — browse button', '', false, 'text'],
+        'faq_heading'           => ['FAQ section heading', '', false, 'text'],
+        'featured_heading'      => ['Featured treatments heading', '', false, 'text'],
+        'howto_eyebrow'         => ['How It Works — eyebrow', '', false, 'text'],
+        'howto_heading'         => ['How It Works — heading', '', false, 'text'],
+        'howto_heading2'        => ['How It Works — top treatments heading', '', false, 'text'],
+        'howto_cta'             => ['How It Works — all-treatments button', '', false, 'text'],
+        'howto_step1_title'     => ['Step 1 — title', '', false, 'text'],
+        'howto_step1_body'      => ['Step 1 — description', '', true, 'textarea'],
+        'howto_step2_title'     => ['Step 2 — title', '', false, 'text'],
+        'howto_step2_body'      => ['Step 2 — description', '', true, 'textarea'],
+        'howto_step3_title'     => ['Step 3 — title', '', false, 'text'],
+        'howto_step3_body'      => ['Step 3 — description', '', true, 'textarea'],
+        'price_title'           => ['Pricing — title', 'Use %d for the treatment count.', false, 'text'],
+        'price_note'            => ['Pricing — note', '', true, 'textarea'],
+        'price_btn_3m'          => ['Pricing — 3-month toggle', '', false, 'text'],
+        'price_btn_monthly'     => ['Pricing — monthly toggle', '', false, 'text'],
+        'price_btn_fsa'         => ['Pricing — HSA/FSA button', '', false, 'text'],
         'focus_keyword'         => ['SEO Focus Keyword', 'Primary search phrase for this page.', false, 'text'],
         'seo_title'             => ['SEO Title (60 characters or fewer)', 'Leave blank to use the page title.', false, 'text'],
         'seo_description'       => ['SEO Meta Description (120–160 characters)', 'Lead with the focus keyword and a clear benefit.', true, 'textarea'],
     ];
 
     echo '<div class="wla-meta-grid">';
+    $defaults = function_exists('wla_page_field_defaults') ? wla_page_field_defaults() : [];
     foreach ($fields as $field => [$label, $hint, $full, $type]) {
         $value = get_post_meta($post->ID, '_wla_' . $field, true);
+        if ($value === '' && isset($defaults[$field])) {
+            $value = $defaults[$field]; /* prefill with the live design default */
+        }
         echo '<div class="' . ($full ? 'full' : '') . '">';
         $id = 'wla_page_' . $field;
         $name = 'wlapage[' . $field . ']';
@@ -308,8 +338,8 @@ add_action('save_post_page', static function (int $post_id): void {
             update_post_meta($post_id, '_wla_page_template_key', $value);
             continue;
         }
-        if ($field === 'hero_image') {
-            update_post_meta($post_id, '_wla_hero_image', esc_url_raw((string) $raw));
+        if (in_array($field, ['hero_image', 'hero_cta_link'], true)) {
+            update_post_meta($post_id, '_wla_' . $field, esc_url_raw((string) $raw));
             continue;
         }
         update_post_meta($post_id, '_wla_' . $field, sanitize_textarea_field((string) $raw));

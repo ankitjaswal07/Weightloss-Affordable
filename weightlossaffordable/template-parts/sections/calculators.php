@@ -20,10 +20,15 @@ $tabs = [
 ];
 $rec = wla_get_treatment_by_slug('tirzepatide');
 
-$ca_eyebrow = wla_hf('calculators', 'eyebrow', __('Interactive metabolic suite', 'weight-loss-affordable'));
-$ca_heading = wla_hf('calculators', 'heading', __('6 clinical health calculators, personalized to your body', 'weight-loss-affordable'));
-$ca_sub     = wla_hf('calculators', 'sub', __('Switch between BMI, BMR, TDEE, calorie deficit, protein and carb targets, then save your numbers before meeting your physician.', 'weight-loss-affordable'));
+$ca_eyebrow = wla_home_field('calculators', 'eyebrow');
+$ca_heading = wla_home_field('calculators', 'heading');
+$ca_sub     = wla_home_field('calculators', 'sub');
 $ca_bg      = wla_home_bg_class('calculators');
+if (wla_on_home() && !wla_home_visible('calculators')) {
+    return;
+}
+
+
 ?>
 <section id="calculators" class="section <?php echo esc_attr($ca_bg); ?>">
     <div class="wrap">

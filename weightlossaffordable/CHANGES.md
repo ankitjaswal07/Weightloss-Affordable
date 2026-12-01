@@ -1,3 +1,37 @@
+# Changelog — v1.2.0 (full dynamic content, Men's Health, translator fix)
+
+Second pass on top of v1.1.0, driven by review feedback:
+
+## 1. Homepage editor exposes every field
+
+- `inc/homepage.php` rewritten: each of the 9 section tabs now lists **every** visible string, card, checklist line, button, link, image and hover image in that section (hero bento cards + subs + ticker, weight-loss tiles/checklist/chips, catalog copy, men's health callout + anchor, USP cards + 5 expert profiles, calculator copy, standards badges + member-stories copy, all 7 FAQ items + 3 guide cards, booking bullets + price card).
+- Every field is **prefilled with the current design default** in the editor — nothing is ever blank; front end falls back to the same default through `wla_home_field()` → `wla_home_default()`.
+- **Show/Hide switch** (`visible`) per section tab; `wla_home_visible()` gates every section in `template-parts/home.php` and inside each section file.
+- Schema defaults pass through the gettext dictionary (`wla_translate_default()`), so Spanish visitors get translated copy with no stored override.
+
+## 2. Men's Health section replaces Longevity on the homepage
+
+- New `template-parts/sections/mens-health.php`: feature callout + TRT anchor tile + flip-to-price carousel sourced from the `mens-health` category (trt-therapy, three-in-one-sexual-treatment, enclomiphene, oxytocin-treatment, male-fertility-test).
+- Hero bento now emphasises the two major treatment lines: tall cards semaglutide / trt-therapy / tirzepatide, small cards wegovy-pills / enclomiphene / b12-injection / all-lab-tests — all linking to treatment guides.
+
+## 3. Third-party language translator fixed
+
+- `inc/language.php`: the gettext callback previously received arguments in the wrong order (`$domain`/`$message` swapped), so the built-in ES dictionary **never fired**. Now hooked correctly to `gettext`, `gettext_with_context`, `ngettext` and `ngettext_with_context`.
+- Language resolution order: **WPML → Polylang → TranslatePress → `?lang=` (shareable, writes cookie) → `wla_lang` cookie → English**.
+- Built-in EN | ES switcher always renders (filterable) and cooperates with the third-party plugins when they are active.
+- `languages/es.json` grown to **594 entries** (all homepage/page defaults + new UI strings).
+
+## 4. Page templates: every text/button/link dynamic
+
+- New page fields: `hero_cta_link` (custom primary CTA URL), `hero_cta2_text`, hero checklist ×3, featured-card label/button.
+- New layout fields with shared defaults (`wla_page_field_defaults()`): treatment-grid eyebrow/browse button, FAQ heading, featured-treatments heading, how-it-works eyebrow/headings/steps ×3/button, pricing title/note/toggles — all prefilled in the **Page Template Fields** editor.
+
+## 5. Layout width & spacing corrections
+
+- `--wrap: min(97vw, 1400px)` — content **and** `.wla-header__inner` cap at 1400px everywhere.
+- Removed the extra `.section .btn-row { margin-top }` rule (no added margin).
+- Trimmed oversized inline gaps: guides 88px → 48px, member stories 72px → 44px. No other padding/margin/font-size increases.
+
 # Changelog — v1.1.0 (site-wide polish & compliance pass)
 
 Every item from the project requirements list, mapped to what changed.
@@ -8,7 +42,7 @@ Every item from the project requirements list, mapped to what changed.
 |---|---|
 | Icon alignment/sizing standardised (`svg.icon` box, footer/button/newsletter/meta icons) | `assets/css/theme.css` (base rules + polish layer), `footer.php`, `header.php` |
 | Consistent spacing, margins, padding, typography, alignment | Fluid scale in `:root` (`--fs-*`, `--space-*`, `--gutter`), `.section`, `.btn`, `.chip`, `.lead` all use `clamp()` with mobile/desktop min+max |
-| Main content max width **97vw** | `--wrap: 97vw`, `.wrap`, `.wla-header__inner` |
+| Main content max width **97vw** (v1.2.0: capped at **1400px**) | `--wrap: min(97vw, 1400px)`, `.wrap`, `.wla-header__inner` |
 | Responsive vw-based sizing everywhere | `clamp(vw …)` on titles, cards, badges, FAQ, buttons, section padding |
 | Consistent colour palette | Single `:root` token set documented as the source of truth; stray hexes mapped to vars |
 | Badge-card styling (position, colour, border, spacing, type) | `.badge-card` rebuilt: uniform min-height, centred artwork, border, hover |
@@ -25,7 +59,7 @@ Every item from the project requirements list, mapped to what changed.
 
 ## 3. Dynamic content management
 
-- New **Homepage Sections** meta box on the Home page: 9 tabs (hero, weight loss, catalog, longevity, experts, calculators, reviews, FAQ, booking), each with heading/paragraph/CTA/link/image/hover-image/background/badge fields.
+- New **Homepage Sections** meta box on the Home page: 9 tabs (hero, weight loss, catalog, **men's health**, experts, calculators, reviews, FAQ, booking), each exposing **every** heading, paragraph, card, checklist item, button, link, image/hover-image, badge and footnote — prefilled with the live design defaults (never blank) plus a per-section **Show/Hide** switch (v1.2.0).
 - `wla_hf()` / `wla_home_bg_class()` helpers read the fields; every homepage section template consumes them with design defaults as fallback. Overrides apply **only** on the homepage (shared sections on other pages keep default copy).
 - Normal and hover images are independent fields everywhere they appear (hero bento card, feature images, treatment cards, treatment hero).
 - Treatment editor: **new tab 6 “Member Stories & Experiences”** (story headline/body/name/location/months, approval flag, 3 experiences). All 7 tabs now actually switch — backend tab JS was missing and has been added (`inc/setup.php` → `admin_footer`), with arrow-key support.

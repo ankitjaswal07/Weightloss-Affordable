@@ -12,16 +12,16 @@ if (!defined('ABSPATH')) {
 $page  = get_query_var('wla_page');
 $items = array_slice(wla_page_treatments($page), 0, 4);
 $steps = [
-    ['01', __('Five-minute online health profile', 'weight-loss-affordable'), __('Check your BMI, compare transparent pricing across every treatment, and share your health goals.', 'weight-loss-affordable'), 'clipboard'],
-    ['02', __('Free 15-minute provider video visit', 'weight-loss-affordable'), __('Meet a state-licensed clinician who reviews your history and labs, and prescribes when medically appropriate.', 'weight-loss-affordable'), 'video'],
-    ['03', __('24–48h discreet pharmacy shipping', 'weight-loss-affordable'), __('Your prescription ships free from a US-licensed pharmacy, with ongoing refills and 24/7 messaging.', 'weight-loss-affordable'), 'truck'],
+    ['01', wla_page_text($page['id'], 'howto_step1_title'), wla_page_text($page['id'], 'howto_step1_body'), 'clipboard'],
+    ['02', wla_page_text($page['id'], 'howto_step2_title'), wla_page_text($page['id'], 'howto_step2_body'), 'video'],
+    ['03', wla_page_text($page['id'], 'howto_step3_title'), wla_page_text($page['id'], 'howto_step3_body'), 'truck'],
 ];
 ?>
 <section class="section section--paper-3">
     <div class="wrap">
         <div class="reveal" style="max-width:760px">
-            <span class="eyebrow"><?php esc_html_e('How online care works', 'weight-loss-affordable'); ?></span>
-            <h2 class="h-section" style="margin-top:16px"><?php esc_html_e('Three steps. About 15 minutes of your time.', 'weight-loss-affordable'); ?></h2>
+            <span class="eyebrow"><?php echo esc_html(wla_page_text($page['id'], 'howto_eyebrow')); ?></span>
+            <h2 class="h-section" style="margin-top:16px"><?php echo esc_html(wla_page_text($page['id'], 'howto_heading')); ?></h2>
         </div>
         <div class="grid-cards" style="margin-top:36px">
             <?php foreach ($steps as [$n, $title, $body, $icon]) : ?>
@@ -41,8 +41,8 @@ $steps = [
 <section class="section section--paper">
     <div class="wrap">
         <div class="reveal" style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap">
-            <h2 class="h-section"><?php esc_html_e('Most requested treatments to start with', 'weight-loss-affordable'); ?></h2>
-            <a class="btn btn-outline btn-sm" href="<?php echo esc_url(get_post_type_archive_link('treatment')); ?>"><?php esc_html_e('All treatments', 'weight-loss-affordable'); ?> →</a>
+            <h2 class="h-section"><?php echo esc_html(wla_page_text($page['id'], 'howto_heading2')); ?></h2>
+            <a class="btn btn-outline btn-sm" href="<?php echo esc_url(get_post_type_archive_link('treatment')); ?>"><?php echo esc_html(wla_page_text($page['id'], 'howto_cta')); ?> →</a>
         </div>
         <div class="grid-cards is-4">
             <?php foreach ($items as $t) : get_template_part('template-parts/treatment/card', null, ['t' => $t]); endforeach; ?>
