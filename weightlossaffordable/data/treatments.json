@@ -1,0 +1,4549 @@
+[
+  {
+    "id": 4,
+    "slug": "semaglutide",
+    "name": "Semaglutide",
+    "brands": "Wegovy · Ozempic · Rybelsus",
+    "category": "weight-loss",
+    "status": "published",
+    "featured": true,
+    "template": "clinical-flagship",
+    "tagline": "The most prescribed GLP-1 in the world, available as a weekly shot or a daily pill.",
+    "summary": "Weekly injection or once-daily tablet. About 14.9% average weight loss in the STEP 1 trial, with the longest real-world track record of any GLP-1.",
+    "price": 149,
+    "quarterly_price": 131,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "Most Popular",
+      "FDA-Approved"
+    ],
+    "popularity": 100,
+    "form": "Injection or oral tablet",
+    "cadence": "Weekly or daily",
+    "fda": "FDA-approved for chronic weight management as Wegovy (injection and pill).",
+    "fda_approved": true,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab75e_main-card-alt-1.webp",
+    "key_stat": {
+      "label": "average body weight lost",
+      "value": "14.9%",
+      "source": "STEP 1, 2.4 mg, 68 weeks"
+    },
+    "overview": [
+      "Semaglutide is a GLP-1 receptor agonist and the active ingredient in Wegovy, Ozempic and Rybelsus. It works with your body's own hunger signalling — slowing stomach emptying and extending fullness — so eating less stops requiring constant willpower.",
+      "It has been in clinical use longer than any other modern weight medication, which means the safety picture is unusually well documented. Heally offers both the weekly injection and the once-daily pill, and your physician chooses based on your preference, history and budget."
+    ],
+    "mechanism": [
+      {
+        "body": "Mimics the incretin hormone your gut releases after eating, amplifying the fullness signal that reaches your brain.",
+        "title": "GLP-1 receptor agonism"
+      },
+      {
+        "body": "Food stays in the stomach longer, so a smaller plate genuinely satisfies — this is the main driver of reduced intake.",
+        "title": "Delayed gastric emptying"
+      },
+      {
+        "body": "Improves insulin response and lowers glucagon, which smooths the energy crashes that drive snacking.",
+        "title": "Glucose regulation"
+      }
+    ],
+    "benefits": [
+      "14.9% average weight loss at 2.4 mg over 68 weeks in STEP 1",
+      "20% relative reduction in major cardiovascular events in the SELECT trial",
+      "Choose a weekly injection or a needle-free daily tablet",
+      "Nearly a decade of real-world safety data",
+      "Entry pricing from $149 per month with the consultation included"
+    ],
+    "protocol": [
+      {
+        "phase": "Weeks 1–4",
+        "detail": "Starter dose. Purpose is tolerance; many patients already notice appetite change here.",
+        "window": "0.25 mg"
+      },
+      {
+        "phase": "Weeks 5–16",
+        "detail": "Four-week steps. Your physician can hold a dose longer if nausea lingers — there is no prize for titrating fast.",
+        "window": "0.5 → 1.7 mg"
+      },
+      {
+        "phase": "Week 17+",
+        "detail": "Full maintenance dose for most adults, with quarterly check-ins and refills handled in your account.",
+        "window": "2.4 mg"
+      }
+    ],
+    "results": [
+      {
+        "label": "Semaglutide 2.4 mg inj.",
+        "value": 14.9,
+        "caption": "STEP 1, 68 wks"
+      },
+      {
+        "label": "Wegovy pill 25 mg",
+        "value": 13.6,
+        "caption": "OASIS 4, 64 wks"
+      },
+      {
+        "label": "Tirzepatide 15 mg",
+        "value": 20.9,
+        "caption": "SURMOUNT-1"
+      },
+      {
+        "label": "Liraglutide 3 mg",
+        "value": 8,
+        "caption": "SCALE"
+      },
+      {
+        "label": "Placebo + lifestyle",
+        "value": 2.4,
+        "caption": "STEP 1"
+      }
+    ],
+    "results_unit": "% body weight lost",
+    "results_note": "Published phase 3 averages with diet and activity support. Individual results vary.",
+    "comparison": {
+      "rows": [
+        [
+          "Receptors targeted",
+          "GLP-1",
+          "GIP + GLP-1"
+        ],
+        [
+          "Head-to-head weight loss",
+          "13.7% (SURMOUNT-5)",
+          "20.2% (SURMOUNT-5)"
+        ],
+        [
+          "Available forms",
+          "Weekly injection, daily pill",
+          "Weekly injection"
+        ],
+        [
+          "Cardiovascular outcome data",
+          "SELECT: 20% fewer major events",
+          "SURPASS-CVOT: 8% fewer events"
+        ],
+        [
+          "Starting price at Heally",
+          "$149 / month",
+          "$299 / month"
+        ]
+      ],
+      "caption": "Semaglutide versus tirzepatide, head to head",
+      "columns": [
+        "Measure",
+        "Semaglutide",
+        "Tirzepatide"
+      ]
+    },
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "Nausea",
+        "Diarrhea",
+        "Vomiting",
+        "Constipation",
+        "Abdominal discomfort",
+        "Fatigue"
+      ],
+      "serious": [
+        "Boxed warning: thyroid C-cell tumors observed in rodents",
+        "Contraindicated with personal or family history of MTC or MEN 2",
+        "Pancreatitis, gallbladder disease and kidney injury from dehydration",
+        "Diabetic retinopathy complications in patients with existing retinopathy"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "The weekly injection produced 14.9% average weight loss in STEP 1 and the daily pill produced 13.6% in OASIS 4. The pill has food-and-water timing rules; the injection does not. Your physician will walk through both.",
+        "q": "Injection or pill — which should I choose?"
+      },
+      {
+        "a": "Obesity is treated as a chronic condition. Most patients stay on a maintenance dose; stopping usually leads to partial weight regain, which your physician will discuss honestly.",
+        "q": "How long do I stay on semaglutide?"
+      },
+      {
+        "a": "If it is within five days, take it. If more than five days have passed, skip it and resume on your regular day. Never double up.",
+        "q": "What if I miss a dose?"
+      },
+      {
+        "a": "Many patients find tolerance drops sharply. Alcohol also adds calories that work against the protocol, so moderation is the usual guidance.",
+        "q": "Can I drink alcohol?"
+      }
+    ],
+    "related": [
+      "wegovy",
+      "wegovy-pills",
+      "tirzepatide"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 1,
+    "slug": "tirzepatide",
+    "name": "Tirzepatide",
+    "brands": "Zepbound · Mounjaro",
+    "category": "weight-loss",
+    "status": "published",
+    "featured": true,
+    "template": "clinical-flagship",
+    "tagline": "The dual GIP / GLP-1 agonist with the highest average weight loss on record.",
+    "summary": "Dual GIP/GLP-1 agonist. Up to 20.9% average weight loss in the SURMOUNT-1 trial — the strongest result published for a weight-management medication.",
+    "price": 299,
+    "quarterly_price": 263,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "FDA-Approved",
+      "Highest efficacy"
+    ],
+    "popularity": 98,
+    "form": "Subcutaneous injection",
+    "cadence": "Once weekly",
+    "fda": "FDA-approved for chronic weight management as Zepbound.",
+    "fda_approved": true,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab5b0_image-2.webp",
+    "key_stat": {
+      "label": "average body weight lost",
+      "value": "20.9%",
+      "source": "SURMOUNT-1, 15 mg, 72 weeks"
+    },
+    "overview": [
+      "Tirzepatide is the first medication to activate two incretin receptors at once — GIP and GLP-1. That dual action lowers appetite, slows how quickly your stomach empties, and improves the way your body handles glucose, so a reduced-calorie day stops feeling like a fight.",
+      "At Heally you meet a licensed physician by secure video, review your history and goals, and — if treatment is medically appropriate — receive a prescription filled by a US-licensed pharmacy and shipped to your door, usually within 24 to 48 hours."
+    ],
+    "mechanism": [
+      {
+        "body": "Engages the glucose-dependent insulinotropic polypeptide pathway, improving insulin sensitivity and how your body partitions energy after meals.",
+        "title": "GIP receptor activation"
+      },
+      {
+        "body": "Slows gastric emptying and signals fullness to the hypothalamus, so portions shrink naturally and cravings quiet down between meals.",
+        "title": "GLP-1 receptor activation"
+      },
+      {
+        "body": "A once-weekly subcutaneous dose keeps plasma levels stable, which is why most patients report the appetite effect is strongest on days two through five.",
+        "title": "Steady weekly exposure"
+      }
+    ],
+    "benefits": [
+      "Up to 20.9% average body-weight reduction at the 15 mg dose over 72 weeks",
+      "Waist circumference, blood pressure and A1c typically improve alongside weight",
+      "One injection per week — no daily routine to remember",
+      "Dose titrated slowly by your physician to keep side effects manageable",
+      "Refills, dose changes and follow-ups all stay in one Heally account"
+    ],
+    "protocol": [
+      {
+        "phase": "Weeks 1–4",
+        "detail": "2.5 mg once weekly. This phase is about tolerance, not results — most patients feel appetite change by week two.",
+        "window": "Starter dose"
+      },
+      {
+        "phase": "Weeks 5–12",
+        "detail": "Your physician increases in 2.5 mg steps every four weeks as tolerated, checking in on nausea, hydration and protein intake.",
+        "window": "Titration"
+      },
+      {
+        "phase": "Week 13 onward",
+        "detail": "You settle on the lowest dose that keeps weight moving. Follow-up visits every 3 months, labs as needed.",
+        "window": "Maintenance"
+      }
+    ],
+    "results": [
+      {
+        "label": "Tirzepatide 5 mg",
+        "value": 15,
+        "caption": "SURMOUNT-1"
+      },
+      {
+        "label": "Tirzepatide 10 mg",
+        "value": 19.5,
+        "caption": "SURMOUNT-1"
+      },
+      {
+        "label": "Tirzepatide 15 mg",
+        "value": 20.9,
+        "caption": "SURMOUNT-1"
+      },
+      {
+        "label": "Semaglutide 2.4 mg",
+        "value": 14.9,
+        "caption": "STEP 1"
+      },
+      {
+        "label": "Liraglutide 3 mg",
+        "value": 8,
+        "caption": "SCALE"
+      },
+      {
+        "label": "Placebo + lifestyle",
+        "value": 3.1,
+        "caption": "SURMOUNT-1"
+      }
+    ],
+    "results_unit": "% body weight lost",
+    "results_note": "Averages from published phase 3 trials with a reduced-calorie diet and increased physical activity. Individual results vary.",
+    "comparison": {
+      "rows": [
+        [
+          "Tirzepatide (Zepbound)",
+          "Dual GIP + GLP-1",
+          "Once weekly injection",
+          "20.9% at 15 mg"
+        ],
+        [
+          "Semaglutide (Wegovy)",
+          "GLP-1",
+          "Weekly injection or daily pill",
+          "14.9% (STEP 1)"
+        ],
+        [
+          "Liraglutide (Saxenda)",
+          "GLP-1",
+          "Daily injection",
+          "8.0% (SCALE)"
+        ],
+        [
+          "Metformin",
+          "Biguanide",
+          "Daily tablet",
+          "Modest, 2–3 kg"
+        ]
+      ],
+      "caption": "How tirzepatide compares with other GLP-1 options",
+      "columns": [
+        "Medication",
+        "Mechanism",
+        "Dosing",
+        "Average weight loss"
+      ]
+    },
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "Nausea",
+        "Diarrhea or constipation",
+        "Reduced appetite",
+        "Injection-site redness",
+        "Fatigue during titration"
+      ],
+      "serious": [
+        "Pancreatitis — stop and seek care for severe, persistent abdominal pain",
+        "Gallbladder problems including gallstones",
+        "Risk of thyroid C-cell tumors seen in rodent studies; not for personal or family history of MTC or MEN 2",
+        "Hypoglycemia when combined with insulin or sulfonylureas"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "Most patients notice appetite change in the first two weeks and measurable weight loss by week four. The trial averages were reached over 72 weeks, so this is a marathon protocol with a steady curve rather than a crash.",
+        "q": "How quickly will I see results on tirzepatide?"
+      },
+      {
+        "a": "No. Heally is flat self-pay pricing starting at $299 per month with the consultation included. HSA and FSA cards are accepted, and Sezzle payment plans are available.",
+        "q": "Do I need insurance?"
+      },
+      {
+        "a": "No. Compounded medications are prepared by state-licensed compounding pharmacies and have not been evaluated by the FDA for safety, efficacy or quality. Your physician will tell you exactly which product you are receiving.",
+        "q": "Is compounded tirzepatide the same as Zepbound?"
+      },
+      {
+        "a": "Your physician can move you to a maintenance dose, space out injections, or transition you to an oral option. Nothing changes automatically — it is a conversation at a follow-up visit.",
+        "q": "What happens when I reach my goal weight?"
+      }
+    ],
+    "related": [
+      "zepbound",
+      "semaglutide",
+      "wegovy"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 6,
+    "slug": "wegovy",
+    "name": "Wegovy",
+    "brands": "Semaglutide 2.4 mg",
+    "category": "weight-loss",
+    "status": "published",
+    "featured": true,
+    "template": "clinical-flagship",
+    "tagline": "Semaglutide dosed and approved specifically for chronic weight management.",
+    "summary": "The FDA-approved weekly semaglutide injection for weight loss, with cardiovascular and liver indications no other GLP-1 holds.",
+    "price": 199,
+    "quarterly_price": 175,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "FDA-Approved",
+      "Cardio indication"
+    ],
+    "popularity": 94,
+    "form": "Single-dose injection pen",
+    "cadence": "Once weekly",
+    "fda": "FDA-approved for chronic weight management.",
+    "fda_approved": true,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab604_big-girl-img.avif",
+    "key_stat": {
+      "label": "average body weight lost",
+      "value": "14.9%",
+      "source": "STEP 1, 2.4 mg, 68 weeks"
+    },
+    "overview": [
+      "Wegovy is semaglutide at the dose studied for weight management: 2.4 mg once weekly, delivered in a sealed single-dose pen. It is approved for adults with obesity, or overweight with at least one weight-related condition.",
+      "It also carries two indications no other weight medication has — cardiovascular risk reduction in adults with obesity and established heart disease, and an accelerated approval for MASH with moderate-to-advanced fibrosis."
+    ],
+    "mechanism": [
+      {
+        "body": "Acts on hypothalamic appetite centres, so hunger arrives later and stops sooner.",
+        "title": "Appetite regulation"
+      },
+      {
+        "body": "Prolonged gastric emptying extends fullness after modest meals.",
+        "title": "Slower digestion"
+      },
+      {
+        "body": "Improvements in blood pressure, lipids and inflammatory markers appear alongside the weight change.",
+        "title": "Cardiometabolic effect"
+      }
+    ],
+    "benefits": [
+      "14.9% average weight loss over 68 weeks in STEP 1",
+      "20% relative reduction in major cardiovascular events (SELECT)",
+      "Approved for MASH with fibrosis and for adolescents 12 and older",
+      "Pre-filled pen with a hidden needle",
+      "Free 15-minute consultation, medication shipped in 24–48 hours"
+    ],
+    "protocol": [
+      {
+        "phase": "Weeks 1–4",
+        "detail": "Tolerance dose. Hydration and protein intake are the two things to focus on.",
+        "window": "0.25 mg"
+      },
+      {
+        "phase": "Weeks 5–16",
+        "detail": "Escalate every four weeks. Your physician can pause a step if nausea is disruptive.",
+        "window": "0.5 → 1.7 mg"
+      },
+      {
+        "phase": "Week 17+",
+        "detail": "Maintenance. Some patients hold at 1.7 mg if that dose is working well.",
+        "window": "2.4 mg"
+      }
+    ],
+    "results": [
+      {
+        "label": "Wegovy 2.4 mg",
+        "value": 14.9,
+        "caption": "STEP 1"
+      },
+      {
+        "label": "Wegovy HD 7.2 mg",
+        "value": 20,
+        "caption": "STEP UP (approx.)"
+      },
+      {
+        "label": "Wegovy pill 25 mg",
+        "value": 13.6,
+        "caption": "OASIS 4"
+      },
+      {
+        "label": "Placebo",
+        "value": 2.4,
+        "caption": "STEP 1"
+      }
+    ],
+    "results_unit": "% body weight lost",
+    "results_note": "Trial averages over 64–72 weeks. Individual results vary.",
+    "comparison": null,
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "Nausea",
+        "Diarrhea",
+        "Vomiting",
+        "Constipation",
+        "Headache",
+        "Fatigue"
+      ],
+      "serious": [
+        "Boxed warning: thyroid C-cell tumors in rodent studies",
+        "Contraindicated with history of MTC or MEN 2",
+        "Pancreatitis, gallstones and gallbladder inflammation",
+        "Increased heart rate; report sustained palpitations"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "Adults with a BMI of 30 or higher, or 27 and above with at least one weight-related condition such as hypertension, dyslipidemia or type 2 diabetes. Your physician confirms eligibility at the consultation.",
+        "q": "Who qualifies for Wegovy?"
+      },
+      {
+        "a": "In temperature-controlled packaging from a US-licensed pharmacy, typically within 24 to 48 hours of your visit.",
+        "q": "How does it ship?"
+      },
+      {
+        "a": "Plateaus are normal. Your physician can review protein intake, activity, sleep and dose before considering a switch to tirzepatide.",
+        "q": "What if I plateau?"
+      },
+      {
+        "a": "Wegovy HD (7.2 mg) was approved in March 2026 for patients who have tolerated 2.4 mg for at least four weeks and need additional weight loss. Ask your physician whether it fits your case.",
+        "q": "Is Wegovy HD available?"
+      }
+    ],
+    "related": [
+      "semaglutide",
+      "wegovy-pills",
+      "tirzepatide"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 2,
+    "slug": "zepbound",
+    "name": "Zepbound",
+    "brands": "Tirzepatide by Eli Lilly",
+    "category": "weight-loss",
+    "status": "published",
+    "featured": true,
+    "template": "clinical-flagship",
+    "tagline": "Brand-name tirzepatide, FDA-approved specifically for chronic weight management.",
+    "summary": "The brand-name tirzepatide pen approved for weight loss. Weekly injection, single-dose auto-injector, shipped direct from a US-licensed pharmacy.",
+    "price": 299,
+    "quarterly_price": 263,
+    "price_note": "per month via LillyDirect self-pay",
+    "heally_url": null,
+    "badges": [
+      "FDA-Approved",
+      "Brand name"
+    ],
+    "popularity": 92,
+    "form": "Single-dose auto-injector pen",
+    "cadence": "Once weekly",
+    "fda": "FDA-approved for chronic weight management in adults.",
+    "fda_approved": true,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab65c_5bd44a0a3190e0c893110e38dcd026a5_nav-glp1s.avif",
+    "key_stat": {
+      "label": "average body weight lost at 15 mg",
+      "value": "~21%",
+      "source": "SURMOUNT-1, 72 weeks"
+    },
+    "overview": [
+      "Zepbound is tirzepatide in a manufacturer-sealed, single-dose pen. There is nothing to draw up and nothing to measure — you press it against the skin and the dose is delivered in seconds.",
+      "Because it is the FDA-approved brand product, dosing is standardized, supply is tracked, and it also carries an approval for moderate-to-severe obstructive sleep apnea in adults with obesity."
+    ],
+    "mechanism": [
+      {
+        "body": "Activates both GIP and GLP-1 receptors — the combination that produced the largest average weight loss in a phase 3 obesity trial to date.",
+        "title": "Two receptors, one pen"
+      },
+      {
+        "body": "Every pen contains one pre-measured dose, which removes the variability that comes with drawing medication from a vial.",
+        "title": "Sealed dose accuracy"
+      },
+      {
+        "body": "Zepbound is also FDA-approved for obstructive sleep apnea in adults with obesity, an indication no semaglutide product holds.",
+        "title": "Approved beyond weight"
+      }
+    ],
+    "benefits": [
+      "20.9% average weight loss at 15 mg over 72 weeks in SURMOUNT-1",
+      "Pre-filled pen — no vials, syringes or measuring",
+      "FDA-approved for OSA in adults with obesity",
+      "Six dose strengths allow precise, gradual titration",
+      "Free 15-minute physician consultation before anything is prescribed"
+    ],
+    "protocol": [
+      {
+        "phase": "Weeks 1–4",
+        "detail": "Initiation dose. Not intended for weight loss on its own — it prepares your gut for the therapeutic doses.",
+        "window": "2.5 mg"
+      },
+      {
+        "phase": "Weeks 5–20",
+        "detail": "Step up every four weeks as tolerated. Your Heally physician checks in before each increase.",
+        "window": "5 → 10 mg"
+      },
+      {
+        "phase": "Ongoing",
+        "detail": "Maintenance range for most adults. Follow-up visits and refills handled inside your account.",
+        "window": "10–15 mg"
+      }
+    ],
+    "results": [
+      {
+        "label": "Zepbound 15 mg",
+        "value": 20.9,
+        "caption": "SURMOUNT-1"
+      },
+      {
+        "label": "Zepbound 10 mg",
+        "value": 19.5,
+        "caption": "SURMOUNT-1"
+      },
+      {
+        "label": "Wegovy 2.4 mg",
+        "value": 14.9,
+        "caption": "STEP 1"
+      },
+      {
+        "label": "Placebo",
+        "value": 3.1,
+        "caption": "SURMOUNT-1"
+      }
+    ],
+    "results_unit": "% body weight lost",
+    "results_note": "Trial averages over 72 weeks with diet and activity support. Individual results vary.",
+    "comparison": null,
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "Nausea",
+        "Diarrhea",
+        "Vomiting",
+        "Constipation",
+        "Stomach pain",
+        "Injection-site reaction"
+      ],
+      "serious": [
+        "Boxed warning: thyroid C-cell tumors observed in rodents",
+        "Contraindicated with personal or family history of medullary thyroid carcinoma or MEN 2",
+        "Acute pancreatitis, gallbladder disease and acute kidney injury from dehydration",
+        "Severe gastrointestinal disease — not recommended"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "Both are tirzepatide from the same manufacturer. Zepbound is FDA-approved for chronic weight management; Mounjaro is approved for type 2 diabetes. Your physician selects based on your diagnosis.",
+        "q": "What is the difference between Zepbound and Mounjaro?"
+      },
+      {
+        "a": "Direct from a US-licensed pharmacy in temperature-controlled packaging, usually within 24 to 48 hours of your consultation.",
+        "q": "How is Zepbound shipped?"
+      },
+      {
+        "a": "Yes, and many patients do. Your physician will plan a washout and restart at a low tirzepatide dose rather than converting milligram-for-milligram.",
+        "q": "Can I switch from semaglutide?"
+      },
+      {
+        "a": "Yes, store pens refrigerated. A pen may be kept at room temperature for up to 21 days, which makes travel straightforward.",
+        "q": "Does the pen need refrigeration?"
+      }
+    ],
+    "related": [
+      "tirzepatide",
+      "mounjaro",
+      "wegovy"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 7,
+    "slug": "wegovy-pills",
+    "name": "Wegovy Pills",
+    "brands": "Oral semaglutide 25 mg",
+    "category": "weight-loss",
+    "status": "published",
+    "featured": true,
+    "template": "conversion-split",
+    "tagline": "The first FDA-approved GLP-1 tablet for chronic weight management.",
+    "summary": "Once-daily oral semaglutide approved in December 2025. No needles, no refrigeration — 13.6% average weight loss in the OASIS 4 trial.",
+    "price": 149,
+    "quarterly_price": 131,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "New",
+      "Needle-free",
+      "FDA-Approved"
+    ],
+    "popularity": 90,
+    "form": "Oral tablet",
+    "cadence": "Once daily",
+    "fda": "FDA-approved for chronic weight management.",
+    "fda_approved": true,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab775_main-card-alt-1-hover.webp",
+    "key_stat": {
+      "label": "average body weight lost",
+      "value": "13.6%",
+      "source": "OASIS 4, 25 mg, 64 weeks"
+    },
+    "overview": [
+      "Wegovy Pills deliver semaglutide as a once-daily tablet at 25 mg — the first oral GLP-1 approved for chronic weight management rather than diabetes alone. For anyone who has avoided treatment because of needles, this changes the calculus entirely.",
+      "The trade-off is a short routine: the tablet is taken on an empty stomach with a small amount of water, and you wait before eating or drinking anything else. Most patients fold it into the first two minutes of the morning."
+    ],
+    "mechanism": [
+      {
+        "body": "Formulated with an absorption enhancer that lets a peptide survive the stomach and cross into the bloodstream.",
+        "title": "Absorption-enhanced semaglutide"
+      },
+      {
+        "body": "Once absorbed it activates the same GLP-1 receptor as the injection, producing the same appetite and satiety effects.",
+        "title": "Identical receptor target"
+      },
+      {
+        "body": "Daily dosing means levels never dip the way they can late in a weekly injection cycle.",
+        "title": "Daily steady state"
+      }
+    ],
+    "benefits": [
+      "13.6% average weight loss versus 2.2% with placebo at 64 weeks",
+      "No needles, no sharps container, no refrigeration",
+      "Travels easily — no cold chain required",
+      "Approved specifically for weight management, not just diabetes",
+      "Same physician oversight, refills and follow-ups as any Heally program"
+    ],
+    "protocol": [
+      {
+        "phase": "Weeks 1–4",
+        "detail": "Escalating starter tablets to build tolerance.",
+        "window": "Low dose"
+      },
+      {
+        "phase": "Weeks 5–12",
+        "detail": "Step up as tolerated. Nausea, if it appears, is usually mild and short-lived.",
+        "window": "Mid dose"
+      },
+      {
+        "phase": "Week 13+",
+        "detail": "Maintenance tablet, taken once daily on an empty stomach.",
+        "window": "25 mg"
+      }
+    ],
+    "results": [
+      {
+        "label": "Wegovy pill 25 mg",
+        "value": 13.6,
+        "caption": "OASIS 4"
+      },
+      {
+        "label": "Wegovy injection 2.4 mg",
+        "value": 14.9,
+        "caption": "STEP 1"
+      },
+      {
+        "label": "Placebo",
+        "value": 2.2,
+        "caption": "OASIS 4"
+      }
+    ],
+    "results_unit": "% body weight lost",
+    "results_note": "OASIS 4 measured 64 weeks; STEP 1 measured 68 weeks. Individual results vary.",
+    "comparison": {
+      "rows": [
+        [
+          "Route",
+          "Oral tablet",
+          "Subcutaneous injection"
+        ],
+        [
+          "Frequency",
+          "Once daily",
+          "Once weekly"
+        ],
+        [
+          "Average weight loss",
+          "13.6% (OASIS 4)",
+          "14.9% (STEP 1)"
+        ],
+        [
+          "Food timing rules",
+          "Yes — empty stomach",
+          "None"
+        ],
+        [
+          "Refrigeration",
+          "Not required",
+          "Required before first use"
+        ],
+        [
+          "Starting price",
+          "$149 / month",
+          "$199 / month"
+        ]
+      ],
+      "caption": "Oral versus injectable semaglutide",
+      "columns": [
+        "Feature",
+        "Wegovy pill",
+        "Wegovy injection"
+      ]
+    },
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "Nausea",
+        "Vomiting",
+        "Diarrhea",
+        "Constipation",
+        "Abdominal pain"
+      ],
+      "serious": [
+        "Boxed warning: thyroid C-cell tumors in rodent studies",
+        "Contraindicated with history of MTC or MEN 2",
+        "Pancreatitis and gallbladder disease",
+        "Take other oral medications at least 30 minutes apart unless your physician advises otherwise"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "First thing in the morning on an empty stomach with up to four ounces of plain water, then wait 30 minutes before food, drink or other medication.",
+        "q": "How do I take the tablet correctly?"
+      },
+      {
+        "a": "The trials were separate, so the numbers are not directly comparable: 13.6% at 64 weeks for the pill versus 14.9% at 68 weeks for the injection. In practice both are considered effective options.",
+        "q": "Is the pill weaker than the injection?"
+      },
+      {
+        "a": "No. That is one of its biggest practical advantages for travel and busy schedules.",
+        "q": "Does it need to be refrigerated?"
+      },
+      {
+        "a": "Yes. Your physician will map the transition so you do not lose momentum or double-dose.",
+        "q": "Can I switch from the injection?"
+      }
+    ],
+    "related": [
+      "semaglutide",
+      "wegovy",
+      "rybelsus"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 5,
+    "slug": "ozempic",
+    "name": "Ozempic",
+    "brands": "Semaglutide by Novo Nordisk",
+    "category": "weight-loss",
+    "status": "published",
+    "featured": true,
+    "template": "clinical-flagship",
+    "tagline": "The once-weekly semaglutide pen approved for type 2 diabetes.",
+    "summary": "FDA-approved for type 2 diabetes and cardiovascular risk reduction. Prescribed for weight management only off-label — your doctor will explain which product fits you.",
+    "price": 149,
+    "quarterly_price": 131,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "Most Popular",
+      "Type 2 diabetes"
+    ],
+    "popularity": 88,
+    "form": "Multi-dose injection pen",
+    "cadence": "Once weekly",
+    "fda": "FDA-approved for type 2 diabetes. Not approved for weight loss.",
+    "fda_approved": true,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab5b0_image-2.webp",
+    "key_stat": {
+      "label": "fewer major cardiovascular events",
+      "value": "20%",
+      "source": "SELECT trial"
+    },
+    "overview": [
+      "Ozempic contains the same molecule as Wegovy — semaglutide — but it is approved and dosed for type 2 diabetes. One pen holds multiple doses; you dial the amount your physician prescribes.",
+      "If your goal is weight loss without a diabetes diagnosis, Wegovy or the Wegovy pill is the on-label route and usually the better fit. Your Heally physician will tell you plainly which one applies to you."
+    ],
+    "mechanism": [
+      {
+        "body": "Boosts insulin only when glucose is high, keeping hypoglycemia risk low as monotherapy.",
+        "title": "Glucose-dependent insulin secretion"
+      },
+      {
+        "body": "Suppresses glucagon so the liver releases less stored sugar overnight.",
+        "title": "Hepatic glucose output"
+      },
+      {
+        "body": "The same GLP-1 pathway that reduces appetite in weight-management dosing.",
+        "title": "Satiety signalling"
+      }
+    ],
+    "benefits": [
+      "A1c reductions of 1.6% to 1.9% in the SUSTAIN program",
+      "20% relative reduction in major cardiovascular events in SELECT",
+      "One pen covers several weekly doses",
+      "Established, well-documented safety profile",
+      "Physician-supervised with labs ordered through Heally"
+    ],
+    "protocol": [
+      {
+        "phase": "Weeks 1–4",
+        "detail": "Initiation dose for gastrointestinal tolerance.",
+        "window": "0.25 mg"
+      },
+      {
+        "phase": "Weeks 5–8",
+        "detail": "First therapeutic dose; A1c trend reviewed before any increase.",
+        "window": "0.5 mg"
+      },
+      {
+        "phase": "Ongoing",
+        "detail": "Titrated to glycemic target with quarterly labs.",
+        "window": "1.0–2.0 mg"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "Nausea",
+        "Vomiting",
+        "Diarrhea",
+        "Stomach pain",
+        "Constipation"
+      ],
+      "serious": [
+        "Boxed warning: thyroid C-cell tumors in rodent studies",
+        "Pancreatitis and gallbladder disease",
+        "Diabetic retinopathy complications",
+        "Acute kidney injury associated with dehydration"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "Same active ingredient, different approvals and doses. Wegovy goes up to 2.4 mg and is approved for chronic weight management; Ozempic tops out at 2.0 mg for diabetes.",
+        "q": "Is Ozempic the same as Wegovy?"
+      },
+      {
+        "a": "That would be off-label. Most Heally physicians prescribe Wegovy for weight management instead.",
+        "q": "Can my doctor prescribe Ozempic just for weight loss?"
+      },
+      {
+        "a": "Refrigerate before first use. After first use, the pen may be kept refrigerated or at room temperature for 56 days.",
+        "q": "How is it stored?"
+      },
+      {
+        "a": "Usually a baseline A1c, metabolic panel and lipid panel, then repeat testing every three to six months.",
+        "q": "What labs will I need?"
+      }
+    ],
+    "related": [
+      "semaglutide",
+      "wegovy",
+      "metformin"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 24,
+    "slug": "all-lab-tests",
+    "name": "Comprehensive Lab Panel",
+    "brands": "Up to 100 biomarkers",
+    "category": "lab-testing",
+    "status": "published",
+    "featured": true,
+    "template": "diagnostic-kit",
+    "tagline": "Know your baseline before you change anything.",
+    "summary": "Order bloodwork from home, get results reviewed by a physician, and see the numbers that actually drive your treatment plan.",
+    "price": 175,
+    "quarterly_price": 154,
+    "price_note": "per panel, physician review included",
+    "heally_url": null,
+    "badges": [
+      "Baseline",
+      "Doctor-reviewed"
+    ],
+    "popularity": 86,
+    "form": "At-home draw or lab visit",
+    "cadence": "Baseline, then every 3–6 months",
+    "fda": "Processed by CLIA-certified laboratories.",
+    "fda_approved": true,
+    "image": "/images/lab-kit.jpg",
+    "key_stat": {
+      "label": "biomarkers available in the full panel",
+      "value": "100",
+      "source": "Heally lab catalog"
+    },
+    "overview": [
+      "Every credible protocol starts with numbers. The comprehensive panel covers metabolic health, lipids, thyroid, hormones, inflammation, liver and kidney function, and key micronutrients.",
+      "You draw at home or visit a nearby lab, and a Heally physician reviews the results with you — not a PDF dropped in your inbox with no context."
+    ],
+    "mechanism": [
+      {
+        "body": "Fasting glucose, HbA1c, insulin and a lipid panel establish where your metabolic health actually stands.",
+        "title": "Metabolic core"
+      },
+      {
+        "body": "Thyroid, testosterone or estradiol, and cortisol explain fatigue and body-composition changes that calories alone cannot.",
+        "title": "Hormone map"
+      },
+      {
+        "body": "Liver enzymes, kidney markers and CBC confirm you can safely start and stay on a medication protocol.",
+        "title": "Organ function"
+      }
+    ],
+    "benefits": [
+      "Up to 100 biomarkers in a single draw",
+      "Physician-reviewed results with a plain-English action plan",
+      "At-home collection available in most states",
+      "Repeat panels tracked over time inside your account",
+      "No insurance required and no membership"
+    ],
+    "protocol": [
+      {
+        "phase": "Step 1",
+        "detail": "Your physician orders the panel appropriate to your goals during a video visit.",
+        "window": "Order"
+      },
+      {
+        "phase": "Step 2",
+        "detail": "Fasting morning draw at home or at a partner lab, usually within a few days.",
+        "window": "Collect"
+      },
+      {
+        "phase": "Step 3",
+        "detail": "Results in 3–5 business days, walked through with your physician and turned into a plan.",
+        "window": "Review"
+      }
+    ],
+    "results": [
+      {
+        "label": "Metabolic",
+        "value": 22,
+        "caption": "markers"
+      },
+      {
+        "label": "Hormonal",
+        "value": 18,
+        "caption": "markers"
+      },
+      {
+        "label": "Cardiac & lipids",
+        "value": 14,
+        "caption": "markers"
+      },
+      {
+        "label": "Thyroid",
+        "value": 8,
+        "caption": "markers"
+      },
+      {
+        "label": "Vitamins & minerals",
+        "value": 20,
+        "caption": "markers"
+      },
+      {
+        "label": "Inflammation",
+        "value": 10,
+        "caption": "markers"
+      }
+    ],
+    "results_unit": "biomarkers per group",
+    "results_note": "Marker counts vary by the panel your physician orders for you.",
+    "comparison": null,
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "Brief discomfort at the draw site",
+        "Minor bruising",
+        "Lightheadedness if you are fasting-sensitive"
+      ],
+      "serious": [
+        "Fasting is required for accurate glucose, insulin and lipid results",
+        "Biotin supplements can interfere with thyroid assays — pause 72 hours before",
+        "Abnormal results may require follow-up testing or specialist referral",
+        "Lab testing does not replace urgent or emergency care"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "Yes, for 8 to 12 hours, for accurate glucose, insulin and lipid values. Water is fine and encouraged.",
+        "q": "Do I need to fast?"
+      },
+      {
+        "a": "Typically 3 to 5 business days after your sample reaches the lab, then your physician reviews them with you.",
+        "q": "How long until results?"
+      },
+      {
+        "a": "No. Panels are flat self-pay and HSA/FSA cards are accepted.",
+        "q": "Is insurance required?"
+      },
+      {
+        "a": "Yes. Recent labs can be uploaded and reviewed instead of repeating a draw.",
+        "q": "Can I use results from my own doctor?"
+      }
+    ],
+    "related": [
+      "dutch-test",
+      "gut-biome",
+      "cgm-prescription"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 12,
+    "slug": "nad-injection",
+    "name": "NAD+ Injection",
+    "brands": "Nicotinamide adenine dinucleotide",
+    "category": "longevity",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "Direct NAD+ repletion for cellular energy and mitochondrial support.",
+    "summary": "Compounded NAD+ injection prescribed after provider evaluation. Used for energy, mental clarity and recovery support. Not FDA-approved.",
+    "price": 165,
+    "quarterly_price": 145,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "Compounded",
+      "Most requested"
+    ],
+    "popularity": 84,
+    "form": "Subcutaneous injection",
+    "cadence": "2–3 times weekly",
+    "fda": "Compounded preparation. Not FDA-approved.",
+    "fda_approved": false,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab649_NAD%2BInjections.webp",
+    "key_stat": {
+      "label": "typical NAD+ decline by middle age",
+      "value": "~50%",
+      "source": "Published human tissue studies"
+    },
+    "overview": [
+      "NAD+ is the coenzyme every cell uses to convert food into usable energy, and it is a required substrate for the sirtuin and PARP enzymes that handle DNA repair. Levels decline measurably with age.",
+      "Injectable NAD+ bypasses the digestive breakdown that limits oral precursors. Heally physicians prescribe it as part of a broader longevity protocol, usually alongside baseline labs so progress is measured rather than guessed."
+    ],
+    "mechanism": [
+      {
+        "body": "NAD+ shuttles electrons through the respiratory chain — the step that actually produces ATP.",
+        "title": "Mitochondrial substrate"
+      },
+      {
+        "body": "Sirtuins are NAD+-dependent enzymes involved in metabolic regulation and cellular stress response.",
+        "title": "Sirtuin activation"
+      },
+      {
+        "body": "PARP enzymes consume NAD+ while repairing single-strand DNA breaks, so repletion supports that maintenance work.",
+        "title": "DNA repair support"
+      }
+    ],
+    "benefits": [
+      "Patients most often report steadier energy and sharper afternoon focus",
+      "Subcutaneous dosing at home — no IV clinic appointments",
+      "Prescribed alongside baseline labs so response is tracked",
+      "Can be combined with glutathione or sermorelin protocols",
+      "Physician-supervised titration from a conservative starting dose"
+    ],
+    "protocol": [
+      {
+        "phase": "Weeks 1–2",
+        "detail": "Two injections weekly at a conservative dose to assess tolerance. Mild flushing is common at first.",
+        "window": "Low dose"
+      },
+      {
+        "phase": "Weeks 3–8",
+        "detail": "Increase to the protocol dose, typically two to three times per week.",
+        "window": "Standard dose"
+      },
+      {
+        "phase": "Quarterly",
+        "detail": "Repeat labs and a physician check-in to decide whether to continue, adjust or pause.",
+        "window": "Reassess"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "Longevity protocols are prescribed only after a physician reviews your history and baseline labs. Several use medications off-label or compounded preparations that have not been evaluated by the FDA for safety, efficacy or quality.",
+      "common": [
+        "Flushing or warmth",
+        "Injection-site tenderness",
+        "Mild nausea",
+        "Headache in the first week"
+      ],
+      "serious": [
+        "Compounded NAD+ has not been evaluated by the FDA for safety, efficacy or quality",
+        "Not appropriate during pregnancy or breastfeeding",
+        "Discuss any active cancer history with your physician before starting",
+        "Report persistent chest tightness or shortness of breath immediately"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "Same molecule, different route. Subcutaneous injections release NAD+ gradually, which most patients tolerate better than a rapid IV infusion — and you do it at home.",
+        "q": "How is this different from an IV drip?"
+      },
+      {
+        "a": "Some patients notice a difference in the first two weeks; others need six to eight. It is a repletion strategy, not a stimulant.",
+        "q": "How fast will I feel it?"
+      },
+      {
+        "a": "No. It is a compounded preparation from a state-licensed compounding pharmacy and has not been evaluated by the FDA.",
+        "q": "Is it FDA-approved?"
+      },
+      {
+        "a": "Not usually at the same time. Your physician will choose one route and adjust based on response.",
+        "q": "Can I combine it with NAD+ nasal spray?"
+      }
+    ],
+    "related": [
+      "nad-nasal-spray",
+      "glutathione-injection",
+      "sermorelin"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 27,
+    "slug": "trt-therapy",
+    "name": "TRT Therapy",
+    "brands": "Testosterone replacement",
+    "category": "mens-health",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "Testosterone therapy for men with lab-confirmed low T.",
+    "summary": "FDA-approved treatment for hypogonadism. Labs first, dosing second — no guessing and no treating a number without symptoms.",
+    "price": 149,
+    "quarterly_price": 131,
+    "price_note": "per month, labs and consult included",
+    "heally_url": null,
+    "badges": [
+      "FDA-Approved",
+      "Labs required"
+    ],
+    "popularity": 82,
+    "form": "Injection, gel or troche",
+    "cadence": "Weekly or daily by route",
+    "fda": "FDA-approved for male hypogonadism with lab-confirmed low testosterone.",
+    "fda_approved": true,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab5ce_Rectangle%2034624400.webp",
+    "key_stat": {
+      "label": "separate morning labs required",
+      "value": "2",
+      "source": "Standard diagnostic practice"
+    },
+    "overview": [
+      "Testosterone therapy treats a diagnosis, not a feeling. Heally physicians confirm low testosterone with two separate early-morning draws before prescribing, then dose to symptom relief with follow-up labs.",
+      "Energy, libido, mood, training recovery and body composition all respond — but so do hematocrit, estrogen and fertility, which is exactly why this is a monitored protocol rather than a subscription."
+    ],
+    "mechanism": [
+      {
+        "body": "Restores circulating testosterone to a physiological range for your age and symptoms.",
+        "title": "Receptor-level replacement"
+      },
+      {
+        "body": "Supports lean mass retention and fat distribution when combined with resistance training and adequate protein.",
+        "title": "Body composition"
+      },
+      {
+        "body": "Exogenous testosterone suppresses your own production, which is why fertility planning comes before the first dose.",
+        "title": "Feedback suppression"
+      }
+    ],
+    "benefits": [
+      "Diagnosis confirmed by labs before anything is prescribed",
+      "Multiple delivery routes — injection, topical gel or troche",
+      "Hematocrit, PSA and estradiol monitored on protocol",
+      "Enclomiphene available if preserving fertility is the priority",
+      "Dose adjustments handled at follow-up visits, not by guesswork"
+    ],
+    "protocol": [
+      {
+        "phase": "Baseline",
+        "detail": "Total and free testosterone, SHBG, LH, estradiol, CBC, PSA and metabolic panel.",
+        "window": "Two morning draws"
+      },
+      {
+        "phase": "Weeks 1–6",
+        "detail": "Conservative starting dose in the route you choose, with symptom tracking.",
+        "window": "Initiation"
+      },
+      {
+        "phase": "Week 8, then quarterly",
+        "detail": "Repeat labs and adjust. Ongoing monitoring every three to six months.",
+        "window": "Titration"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "Acne or oily skin",
+        "Injection-site soreness",
+        "Fluid retention",
+        "Mood changes during titration"
+      ],
+      "serious": [
+        "Erythrocytosis — rising hematocrit requires dose reduction or phlebotomy",
+        "Suppresses sperm production; consider enclomiphene or sperm banking if fertility matters",
+        "Contraindicated with prostate or breast cancer",
+        "Requires ongoing PSA and hematocrit monitoring"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "Yes. Testosterone fluctuates significantly, and a single reading is not a diagnosis. Two separate early-morning draws are standard practice.",
+        "q": "Do I really need two lab draws?"
+      },
+      {
+        "a": "Yes — it suppresses sperm production. If you may want children, ask about enclomiphene or sperm banking before starting.",
+        "q": "Will TRT affect my fertility?"
+      },
+      {
+        "a": "Injections are the most reliable and least expensive. Gels avoid needles but carry transfer risk. Troches are convenient with more variable levels.",
+        "q": "Injection, gel or troche?"
+      },
+      {
+        "a": "Libido and mood often shift in three to six weeks; body composition changes take three to six months of consistent protocol plus training.",
+        "q": "How long until I feel a difference?"
+      }
+    ],
+    "related": [
+      "enclomiphene",
+      "male-fertility-test",
+      "all-lab-tests"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 13,
+    "slug": "sermorelin",
+    "name": "Sermorelin",
+    "brands": "GHRH analog",
+    "category": "longevity",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "Signals your pituitary to release its own growth hormone.",
+    "summary": "A GHRH analog that stimulates your body's natural growth hormone pulse rather than replacing it. Prescribed after provider evaluation.",
+    "price": 175,
+    "quarterly_price": 154,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "Popular",
+      "Nightly protocol"
+    ],
+    "popularity": 80,
+    "form": "Subcutaneous injection",
+    "cadence": "Nightly, before sleep",
+    "fda": "Prescribed after provider evaluation; commonly used off-label for adult wellness.",
+    "fda_approved": false,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab65a_nav-sermorelin.webp",
+    "key_stat": {
+      "label": "dosed to match your natural GH pulse",
+      "value": "Nightly",
+      "source": "Physiology-guided protocol"
+    },
+    "overview": [
+      "Growth hormone is released in pulses, mostly during deep sleep, and that output declines steadily from your thirties onward. Sermorelin works upstream: instead of supplying hormone, it asks your pituitary to make more of its own.",
+      "Because the feedback loop stays intact, levels rise physiologically rather than supraphysiologically. That is the main reason longevity physicians tend to prefer it over direct HGH."
+    ],
+    "mechanism": [
+      {
+        "body": "Binds the same pituitary receptor as your natural growth-hormone-releasing hormone.",
+        "title": "GHRH receptor agonism"
+      },
+      {
+        "body": "Somatostatin still regulates output, so the system self-limits rather than running unchecked.",
+        "title": "Preserved feedback"
+      },
+      {
+        "body": "Injected before bed to coincide with the body's largest natural secretory window.",
+        "title": "Sleep-timed dosing"
+      }
+    ],
+    "benefits": [
+      "Patients most often report deeper sleep and better morning recovery",
+      "Supports lean mass retention alongside resistance training",
+      "Physiological dosing rather than hormone replacement",
+      "Baseline and follow-up IGF-1 tracking through Heally labs",
+      "Frequently paired with NAD+ in longevity protocols"
+    ],
+    "protocol": [
+      {
+        "phase": "Baseline",
+        "detail": "IGF-1 and metabolic panel drawn so response can be measured objectively.",
+        "window": "Before week 1"
+      },
+      {
+        "phase": "Weeks 1–8",
+        "detail": "Injected subcutaneously 30 minutes before sleep, five to seven nights per week.",
+        "window": "Nightly dosing"
+      },
+      {
+        "phase": "Week 12",
+        "detail": "Repeat IGF-1, review sleep and recovery, then continue or adjust.",
+        "window": "Reassess"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "Longevity protocols are prescribed only after a physician reviews your history and baseline labs. Several use medications off-label or compounded preparations that have not been evaluated by the FDA for safety, efficacy or quality.",
+      "common": [
+        "Injection-site redness",
+        "Facial flushing",
+        "Headache",
+        "Dizziness",
+        "Drowsiness"
+      ],
+      "serious": [
+        "Not appropriate with active malignancy",
+        "May affect glucose tolerance — monitoring recommended in insulin resistance",
+        "Discontinue and seek care for persistent swelling or joint pain",
+        "Not for use during pregnancy or breastfeeding"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "Sermorelin stimulates your own production and keeps feedback intact. HGH replaces the hormone directly and suppresses natural output. Many longevity physicians start with sermorelin for that reason.",
+        "q": "Sermorelin or HGH?"
+      },
+      {
+        "a": "Your largest natural growth hormone pulse occurs shortly after you fall asleep, so dosing then works with your physiology instead of against it.",
+        "q": "Why at night?"
+      },
+      {
+        "a": "Sleep quality often changes within two to four weeks. Body composition shifts typically take three to six months of consistent use plus training.",
+        "q": "How long before I notice changes?"
+      },
+      {
+        "a": "Yes — a baseline IGF-1 and metabolic panel, then a repeat around week twelve.",
+        "q": "Will I need bloodwork?"
+      }
+    ],
+    "related": [
+      "nad-injection",
+      "epithalon",
+      "motsc"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 3,
+    "slug": "mounjaro",
+    "name": "Mounjaro",
+    "brands": "Tirzepatide by Eli Lilly",
+    "category": "weight-loss",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "Weekly tirzepatide for type 2 diabetes, with weight loss as a documented secondary effect.",
+    "summary": "FDA-approved for type 2 diabetes blood sugar control. Frequently prescribed when metabolic health and weight need to move together.",
+    "price": 299,
+    "quarterly_price": 263,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "FDA-Approved",
+      "Type 2 diabetes"
+    ],
+    "popularity": 78,
+    "form": "Single-dose auto-injector pen",
+    "cadence": "Once weekly",
+    "fda": "FDA-approved for type 2 diabetes. Weight-loss use is off-label.",
+    "fda_approved": true,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab5b0_image-2.webp",
+    "key_stat": {
+      "label": "peak A1c reduction in trials",
+      "value": "-2.4%",
+      "source": "SURPASS phase 3 program"
+    },
+    "overview": [
+      "Mounjaro is tirzepatide approved for adults with type 2 diabetes. It delivers the same dual GIP/GLP-1 action as Zepbound, but the label — and the way your physician documents it — centers on glycemic control.",
+      "If you have type 2 diabetes and are carrying extra weight, this is often the single medication that moves both numbers. Weight-loss use outside of diabetes is off-label and your physician will explain that clearly."
+    ],
+    "mechanism": [
+      {
+        "body": "Increases insulin secretion only when blood sugar is elevated, which is why hypoglycemia is uncommon unless you also take insulin or a sulfonylurea.",
+        "title": "Glucose-dependent insulin release"
+      },
+      {
+        "body": "Reduces inappropriate glucagon output from the liver, lowering fasting glucose readings.",
+        "title": "Glucagon suppression"
+      },
+      {
+        "body": "The GLP-1 arm slows gastric emptying and increases fullness, which is where the weight effect comes from.",
+        "title": "Appetite and satiety"
+      }
+    ],
+    "benefits": [
+      "A1c reductions of 2.0% to 2.4% at top doses in the SURPASS program",
+      "Concurrent weight reduction averaging 15–20% in trial populations",
+      "Once-weekly dosing in a sealed pen",
+      "Cardiovascular risk-reduction indication in adults with type 2 diabetes at high CV risk",
+      "Physician-monitored titration with labs reviewed inside your account"
+    ],
+    "protocol": [
+      {
+        "phase": "Weeks 1–4",
+        "detail": "Starting dose for glycemic tolerance. Fasting glucose logs help your physician plan the next step.",
+        "window": "2.5 mg"
+      },
+      {
+        "phase": "Weeks 5–16",
+        "detail": "Increments of 2.5 mg every four weeks, guided by your A1c trend and side-effect profile.",
+        "window": "5 → 12.5 mg"
+      },
+      {
+        "phase": "Quarterly",
+        "detail": "A1c and metabolic panel every three to six months; dose adjusted to hold target.",
+        "window": "Maintenance"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "Nausea",
+        "Decreased appetite",
+        "Diarrhea",
+        "Vomiting",
+        "Constipation"
+      ],
+      "serious": [
+        "Boxed warning: thyroid C-cell tumors in rodent studies",
+        "Pancreatitis and gallbladder disease",
+        "Hypoglycemia when combined with insulin secretagogues",
+        "Diabetic retinopathy complications — report vision changes promptly"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "Prescribing it purely for weight loss is off-label. If your goal is weight management, Zepbound is the tirzepatide product approved for that use and your physician will usually recommend it instead.",
+        "q": "Can I get Mounjaro without diabetes?"
+      },
+      {
+        "a": "Sometimes, but often the two are used together. Do not stop an existing medication without speaking to your prescribing physician.",
+        "q": "Will it replace my metformin?"
+      },
+      {
+        "a": "Typically a baseline A1c and metabolic panel, then every three to six months. Heally can order those labs directly.",
+        "q": "How often are labs required?"
+      },
+      {
+        "a": "Coverage varies by plan. Heally pricing is self-pay from $299 per month, and HSA/FSA cards are accepted.",
+        "q": "Is Mounjaro covered by insurance?"
+      }
+    ],
+    "related": [
+      "zepbound",
+      "tirzepatide",
+      "metformin"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 11,
+    "slug": "foundayo",
+    "name": "Foundayo",
+    "brands": "Orforglipron",
+    "category": "weight-loss",
+    "status": "published",
+    "featured": false,
+    "template": "conversion-split",
+    "tagline": "The once-daily oral GLP-1 with no food or water timing rules.",
+    "summary": "Once-daily orforglipron tablet, FDA-approved for chronic weight management. Take it any time of day, with or without food.",
+    "price": 149,
+    "quarterly_price": 131,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "New",
+      "No food rules"
+    ],
+    "popularity": 76,
+    "form": "Oral tablet",
+    "cadence": "Once daily",
+    "fda": "FDA-approved for chronic weight management.",
+    "fda_approved": true,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab775_main-card-alt-1-hover.webp",
+    "key_stat": {
+      "label": "average body weight lost",
+      "value": "12.4%",
+      "source": "Phase 3 obesity program, 72 weeks"
+    },
+    "overview": [
+      "Orforglipron is a non-peptide GLP-1, which means it survives digestion without a special coating and does not need an empty stomach. You take one tablet a day whenever it suits you — with breakfast, at night, on a plane.",
+      "For patients who found the Wegovy pill's 30-minute fasting window hard to live with, this removes the last practical barrier to oral GLP-1 therapy."
+    ],
+    "mechanism": [
+      {
+        "body": "Unlike peptide GLP-1s, orforglipron is a small molecule — stable in the gut and absorbed without an enhancer.",
+        "title": "Small-molecule GLP-1 agonist"
+      },
+      {
+        "body": "Food does not meaningfully change absorption, so the tablet fits any schedule.",
+        "title": "No timing restriction"
+      },
+      {
+        "body": "Once absorbed it activates the same GLP-1 receptor, producing the same appetite and satiety response.",
+        "title": "Familiar receptor effect"
+      }
+    ],
+    "benefits": [
+      "One tablet daily with no food, water or timing rules",
+      "No refrigeration and no sharps",
+      "Roughly 12% average weight loss in the phase 3 obesity program",
+      "Simple to travel with and simple to restart after a missed day",
+      "Free consultation and 24–48 hour shipping"
+    ],
+    "protocol": [
+      {
+        "phase": "Weeks 1–4",
+        "detail": "Low daily dose to establish tolerance.",
+        "window": "Starter tablet"
+      },
+      {
+        "phase": "Weeks 5–12",
+        "detail": "Stepwise increases every four weeks, guided by your physician.",
+        "window": "Escalation"
+      },
+      {
+        "phase": "Week 13+",
+        "detail": "Hold the lowest effective daily dose with quarterly check-ins.",
+        "window": "Maintenance"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "Nausea",
+        "Vomiting",
+        "Diarrhea",
+        "Constipation",
+        "Decreased appetite"
+      ],
+      "serious": [
+        "Thyroid C-cell tumor warning consistent with the GLP-1 class",
+        "Pancreatitis and gallbladder disease",
+        "Liver enzyme monitoring may be requested by your physician",
+        "Hypoglycemia risk when combined with insulin or sulfonylureas"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "Orforglipron is a small molecule rather than a peptide, so it can be taken with food and water at any time. The Wegovy pill requires an empty stomach and a 30-minute wait.",
+        "q": "How is this different from the Wegovy pill?"
+      },
+      {
+        "a": "Average weight loss in trials sits somewhat below the highest injectable doses. For many patients the convenience is worth the difference.",
+        "q": "Is it as strong as an injection?"
+      },
+      {
+        "a": "Take it when you remember the same day; if it is close to your next dose, skip it. Never take two tablets to catch up.",
+        "q": "What if I miss a dose?"
+      },
+      {
+        "a": "Your physician may order a baseline metabolic panel and liver enzymes, then repeat periodically. Heally can order those directly.",
+        "q": "Do I need bloodwork?"
+      }
+    ],
+    "related": [
+      "wegovy-pills",
+      "semaglutide",
+      "tirzepatide"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 31,
+    "slug": "three-in-one-sexual-treatment",
+    "name": "3-in-1 Sexual Treatment",
+    "brands": "Tadalafil + Oxytocin + PT-141",
+    "category": "mens-health",
+    "status": "published",
+    "featured": false,
+    "template": "conversion-split",
+    "tagline": "Blood flow, desire and connection in a single compounded dose.",
+    "summary": "A compounded blend of tadalafil, oxytocin and PT-141 that addresses the physical, neurological and emotional sides of sexual health at once.",
+    "price": 99,
+    "quarterly_price": 87,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "Popular",
+      "Compounded"
+    ],
+    "popularity": 74,
+    "form": "Sublingual troche or tablet",
+    "cadence": "As needed, before activity",
+    "fda": "Compounded preparation prescribed off-label. Not FDA-approved as a combination.",
+    "fda_approved": false,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab5cf_Rectangle%2034624402.webp",
+    "key_stat": {
+      "label": "mechanisms in one dose",
+      "value": "3",
+      "source": "Tadalafil + PT-141 + oxytocin"
+    },
+    "overview": [
+      "Most sexual-health treatments address one thing. Tadalafil handles blood flow, but it does nothing for desire. This compounded formulation combines three agents that act on different parts of the response.",
+      "It is the most requested sexual-health protocol at Heally, and it is prescribed only after a physician reviews your cardiovascular history and current medications."
+    ],
+    "mechanism": [
+      {
+        "body": "A PDE5 inhibitor that relaxes vascular smooth muscle, with a duration of action up to 36 hours.",
+        "title": "Tadalafil — blood flow"
+      },
+      {
+        "body": "Bremelanotide acts on melanocortin receptors in the brain rather than on blood vessels, addressing desire directly.",
+        "title": "PT-141 — central desire"
+      },
+      {
+        "body": "The bonding neuropeptide associated with closeness, trust and satisfaction.",
+        "title": "Oxytocin — connection"
+      }
+    ],
+    "benefits": [
+      "Addresses physical, neurological and emotional components together",
+      "Taken as needed rather than daily",
+      "Long tadalafil window removes the need for precise timing",
+      "Sublingual troche option for patients who prefer not to swallow tablets",
+      "Discreet packaging with 24–48 hour shipping"
+    ],
+    "protocol": [
+      {
+        "phase": "Consultation",
+        "detail": "Cardiovascular history and medication review — nitrates are an absolute contraindication.",
+        "window": "Before use"
+      },
+      {
+        "phase": "First dose",
+        "detail": "Start at the prescribed dose at home, not in an unfamiliar setting, to gauge response.",
+        "window": "Trial"
+      },
+      {
+        "phase": "Ongoing",
+        "detail": "Dose or formulation adjusted at follow-up based on effect and tolerability.",
+        "window": "Refills"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "Flushing",
+        "Headache",
+        "Nasal congestion",
+        "Nausea",
+        "Indigestion"
+      ],
+      "serious": [
+        "Absolutely contraindicated with nitrates in any form — dangerous blood pressure drop",
+        "Not for use with unstable cardiovascular disease or recent cardiac events",
+        "Priapism: an erection lasting over four hours is a medical emergency",
+        "Compounded combination product has not been evaluated by the FDA"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "Typically 30 to 60 minutes beforehand. Tadalafil's long window means precise timing matters far less than with shorter-acting options.",
+        "q": "How far ahead do I take it?"
+      },
+      {
+        "a": "Small amounts are usually fine, but alcohol raises the chance of headache, flushing and low blood pressure. Your physician will advise.",
+        "q": "Can I take it with alcohol?"
+      },
+      {
+        "a": "Compounded combinations are priced as one prescription. At $99 per month it is the most affordable sexual-health protocol Heally offers.",
+        "q": "Why is this cheaper than single-ingredient treatments?"
+      },
+      {
+        "a": "Often, but it must be reviewed individually. Never start a PDE5 inhibitor without disclosing every medication you take.",
+        "q": "Is it safe with blood pressure medication?"
+      }
+    ],
+    "related": [
+      "oxytocin-treatment",
+      "trt-therapy",
+      "sexual-enhancement"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 18,
+    "slug": "bpc-157",
+    "name": "BPC-157",
+    "brands": "Body Protection Compound",
+    "category": "peptides",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "The recovery peptide patients ask about most.",
+    "summary": "Most often discussed for recovery from injuries and for joint, tendon and gut concerns. Compounded, prescribed after provider evaluation.",
+    "price": 225,
+    "quarterly_price": 198,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "New",
+      "Recovery"
+    ],
+    "popularity": 72,
+    "form": "Subcutaneous injection",
+    "cadence": "Once or twice daily",
+    "fda": "Compounded preparation. Not FDA-approved.",
+    "fda_approved": false,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab761_main-card-alt-2.webp",
+    "key_stat": {
+      "label": "amino acids in the sequence",
+      "value": "15",
+      "source": "Pentadecapeptide"
+    },
+    "overview": [
+      "BPC-157 is a synthetic 15-amino-acid fragment derived from a protein found in gastric juice. Most of the interest comes from preclinical work on tendon, ligament and gut-lining repair.",
+      "Human clinical trial data is limited, and Heally physicians are direct about that. It is prescribed only after a full history, and never as a substitute for evaluating an actual injury."
+    ],
+    "mechanism": [
+      {
+        "body": "Preclinical work suggests it influences new capillary formation, which is a prerequisite for tendon and ligament healing.",
+        "title": "Angiogenesis signalling"
+      },
+      {
+        "body": "Studied for its effect on the cells that lay down collagen during soft-tissue repair.",
+        "title": "Fibroblast activity"
+      },
+      {
+        "body": "The parent protein is gastric in origin, and most of the early research concerns gastric and intestinal lining.",
+        "title": "Gut mucosal support"
+      }
+    ],
+    "benefits": [
+      "Most requested peptide protocol in the Heally catalog",
+      "Subcutaneous dosing at home with fine-gauge insulin syringes",
+      "Commonly cycled in defined 8–12 week blocks",
+      "Can be combined with TB-500 in the Wolverine Stack",
+      "Physician review of the underlying injury before prescribing"
+    ],
+    "protocol": [
+      {
+        "phase": "Weeks 1–2",
+        "detail": "Once-daily subcutaneous dosing, often near the affected area.",
+        "window": "Loading"
+      },
+      {
+        "phase": "Weeks 3–10",
+        "detail": "Continue daily or twice-daily dosing while symptoms are tracked weekly.",
+        "window": "Protocol"
+      },
+      {
+        "phase": "Weeks 11–12",
+        "detail": "Pause and reassess before deciding on another cycle.",
+        "window": "Washout"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "Peptide protocols at Heally are prescribed only after a physician reviews your history and goals. Most are compounded preparations that have not been evaluated by the FDA for safety, efficacy or quality, and they are not FDA-approved for the uses described.",
+      "common": [
+        "Injection-site redness",
+        "Transient nausea",
+        "Lightheadedness after dosing",
+        "Mild fatigue"
+      ],
+      "serious": [
+        "Not FDA-approved; compounded preparations have not been evaluated by the FDA",
+        "Limited human clinical trial data — long-term safety is not established",
+        "Not for use during pregnancy or breastfeeding",
+        "Never a substitute for imaging or specialist care of a real injury"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "No. It is a compounded preparation and has not been evaluated by the FDA for safety, efficacy or quality.",
+        "q": "Is BPC-157 FDA-approved?"
+      },
+      {
+        "a": "Most protocols run 8 to 12 weeks followed by a washout, with your physician reassessing before any repeat.",
+        "q": "How long is a cycle?"
+      },
+      {
+        "a": "Both oral and injectable forms exist. Your physician will choose the route based on what you are treating.",
+        "q": "Can I take it orally for gut issues?"
+      },
+      {
+        "a": "Yes. A peptide protocol is not a diagnosis. Persistent joint or tendon pain needs proper imaging and assessment.",
+        "q": "Should I still see a specialist for my injury?"
+      }
+    ],
+    "related": [
+      "wolverine-stack",
+      "repair-recovery-stack",
+      "motsc"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 10,
+    "slug": "metformin",
+    "name": "Metformin",
+    "brands": "Glucophage",
+    "category": "weight-loss",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "The low-cost metabolic foundation, used in medicine for over 60 years.",
+    "summary": "An inexpensive oral medication for type 2 diabetes, often added alongside a GLP-1 or prescribed off-label for insulin resistance and PCOS.",
+    "price": 50,
+    "quarterly_price": 45,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "Lowest cost",
+      "Type 2 diabetes"
+    ],
+    "popularity": 70,
+    "form": "Oral tablet",
+    "cadence": "Once or twice daily",
+    "fda": "FDA-approved for type 2 diabetes. Weight-related use is off-label.",
+    "fda_approved": true,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab75a_sub-card-1.webp",
+    "key_stat": {
+      "label": "years of clinical use",
+      "value": "60+",
+      "source": "First approved 1957, US 1995"
+    },
+    "overview": [
+      "Metformin lowers the amount of glucose your liver releases and improves how your muscles respond to insulin. It is not a weight-loss drug, and it will not produce GLP-1-level results — but it is cheap, well understood, and pairs cleanly with other protocols.",
+      "It is commonly prescribed for insulin resistance, prediabetes and PCOS, and some longevity physicians use it off-label for its metabolic effects. Your Heally physician will be explicit about which use applies to you."
+    ],
+    "mechanism": [
+      {
+        "body": "Decreases gluconeogenesis in the liver, lowering fasting blood sugar.",
+        "title": "Reduced hepatic glucose output"
+      },
+      {
+        "body": "Muscle and fat tissue take up glucose more efficiently, reducing circulating insulin.",
+        "title": "Improved insulin sensitivity"
+      },
+      {
+        "body": "Shifts cells toward energy conservation and repair — the pathway behind much of the longevity interest.",
+        "title": "AMPK activation"
+      }
+    ],
+    "benefits": [
+      "At $50 per month, the most affordable option in the catalog",
+      "Six decades of safety data and a well-characterized side-effect profile",
+      "Does not cause hypoglycemia when used alone",
+      "Frequently used for PCOS and insulin resistance",
+      "Combines well with a GLP-1 when both are appropriate"
+    ],
+    "protocol": [
+      {
+        "phase": "Week 1",
+        "detail": "Start low with food to limit gastrointestinal upset.",
+        "window": "500 mg with dinner"
+      },
+      {
+        "phase": "Weeks 2–4",
+        "detail": "Add the morning dose. Extended-release is available if GI symptoms persist.",
+        "window": "500 mg twice daily"
+      },
+      {
+        "phase": "Ongoing",
+        "detail": "Titrated to metabolic response; B12 checked annually on long-term therapy.",
+        "window": "1000–2000 mg"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "Diarrhea",
+        "Nausea",
+        "Metallic taste",
+        "Abdominal discomfort",
+        "Vitamin B12 depletion over time"
+      ],
+      "serious": [
+        "Lactic acidosis — rare but serious; risk rises with kidney impairment, dehydration or heavy alcohol use",
+        "Not appropriate with significantly reduced kidney function",
+        "Temporarily stop before contrast imaging procedures",
+        "Annual B12 monitoring recommended on long-term therapy"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "Typically only a modest amount — a few pounds. It is a metabolic medication first. If weight loss is your primary goal, a GLP-1 is far more effective.",
+        "q": "Will metformin make me lose weight?"
+      },
+      {
+        "a": "Yes, this is a very common combination and often prescribed together. Your physician will confirm it fits your history.",
+        "q": "Can I take it with a GLP-1?"
+      },
+      {
+        "a": "If the immediate-release tablet upsets your stomach, extended-release is usually much better tolerated. Ask at your visit.",
+        "q": "Should I take the extended-release version?"
+      },
+      {
+        "a": "Because of its effects on AMPK and insulin signalling. That use is off-label and not FDA-approved for aging.",
+        "q": "Why is it discussed for longevity?"
+      }
+    ],
+    "related": [
+      "semaglutide",
+      "tirzepatide",
+      "cgm-prescription"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 32,
+    "slug": "perimenopause-treatment",
+    "name": "Perimenopause Treatment",
+    "brands": "Hormone therapy & support",
+    "category": "womens-health",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "Provider-led care for the years when your hormones stop being predictable.",
+    "summary": "Includes FDA-approved hormone therapy for hot flashes, plus non-hormonal options, sleep support and lab-guided adjustments.",
+    "price": 99,
+    "quarterly_price": 87,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "FDA-Approved options",
+      "Provider-led"
+    ],
+    "popularity": 70,
+    "form": "Patch, tablet, cream or vaginal ring",
+    "cadence": "Daily or weekly by route",
+    "fda": "Includes FDA-approved hormone therapy for vasomotor symptoms.",
+    "fda_approved": true,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab5af_nad_old-lady.webp",
+    "key_stat": {
+      "label": "average years of perimenopause",
+      "value": "7–14",
+      "source": "Typical transition length"
+    },
+    "overview": [
+      "Perimenopause is not a single event — it is a transition that often runs seven to fourteen years, and the symptoms shift the whole way through. Hot flashes, broken sleep, mood change, joint aches and brain fog are physiology, not imagination.",
+      "Heally physicians build a plan around your symptoms and labs, using FDA-approved hormone therapy where appropriate and non-hormonal options where it is not."
+    ],
+    "mechanism": [
+      {
+        "body": "Transdermal or oral estradiol addresses vasomotor symptoms, sleep disruption and bone density.",
+        "title": "Estrogen replacement"
+      },
+      {
+        "body": "Anyone with a uterus takes a progestogen alongside estrogen to protect the endometrium.",
+        "title": "Progesterone protection"
+      },
+      {
+        "body": "Where hormones are not appropriate, other prescription options can address hot flashes and mood symptoms.",
+        "title": "Non-hormonal routes"
+      }
+    ],
+    "benefits": [
+      "FDA-approved hormone therapy options including transdermal patches",
+      "Lab-guided rather than one-size-fits-all dosing",
+      "Sleep, mood and cognition addressed as part of the same plan",
+      "DUTCH testing available for a detailed hormone picture",
+      "Same physician across visits, so your history is not re-explained"
+    ],
+    "protocol": [
+      {
+        "phase": "Baseline",
+        "detail": "Symptom inventory, health history and labs; DUTCH testing if a detailed picture is needed.",
+        "window": "Before week 1"
+      },
+      {
+        "phase": "Weeks 1–8",
+        "detail": "Start the chosen route at a conservative dose and track symptoms weekly.",
+        "window": "Initiation"
+      },
+      {
+        "phase": "Week 8+",
+        "detail": "Adjust dose or route based on symptom response, then review every three to six months.",
+        "window": "Titration"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "Breast tenderness",
+        "Bloating",
+        "Spotting during adjustment",
+        "Skin irritation from patches"
+      ],
+      "serious": [
+        "Estrogen therapy carries risks including blood clots, stroke and breast cancer, which depend on age, route and duration",
+        "Contraindicated with history of estrogen-sensitive cancer, unexplained bleeding or active clotting disorder",
+        "Transdermal routes carry lower clot risk than oral",
+        "Report any new vaginal bleeding promptly"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "For most healthy women under 60 or within ten years of menopause, the benefit-risk profile is favourable. Your physician reviews your personal risk factors before prescribing.",
+        "q": "Is hormone therapy safe?"
+      },
+      {
+        "a": "Often, though perimenopause is diagnosed primarily by symptoms and cycle changes. Labs help rule out thyroid and other causes.",
+        "q": "Do I need labs first?"
+      },
+      {
+        "a": "That is an individual decision revisited at least annually. There is no universal stop date.",
+        "q": "Can I stay on it long-term?"
+      },
+      {
+        "a": "There are effective non-hormonal prescription options for vasomotor symptoms and sleep. Your physician will cover them.",
+        "q": "What if I cannot take hormones?"
+      }
+    ],
+    "related": [
+      "dutch-test",
+      "pcos-treatment",
+      "sexual-enhancement"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 36,
+    "slug": "cgm-prescription",
+    "name": "CGM Prescription",
+    "brands": "Continuous glucose monitor",
+    "category": "wellness",
+    "status": "published",
+    "featured": false,
+    "template": "diagnostic-kit",
+    "tagline": "See what your food actually does to your blood sugar.",
+    "summary": "A prescription continuous glucose monitor for real-time tracking, with physician review of the patterns it reveals.",
+    "price": 149,
+    "quarterly_price": 131,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "Real-time data",
+      "Wearable"
+    ],
+    "popularity": 68,
+    "form": "Wearable sensor",
+    "cadence": "Replaced every 10–14 days",
+    "fda": "FDA-cleared medical devices.",
+    "fda_approved": true,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab5b4_image-1.webp",
+    "key_stat": {
+      "label": "glucose readings per day",
+      "value": "288",
+      "source": "One reading every five minutes"
+    },
+    "overview": [
+      "A fingerstick tells you one number. A CGM tells you 288 of them a day, and the shape of the curve is what actually changes behaviour — which meals spike you, how a walk flattens the response, what sleep debt does to your morning readings.",
+      "Heally physicians prescribe a CGM and then read the data with you, turning a stream of numbers into specific changes worth making."
+    ],
+    "mechanism": [
+      {
+        "body": "A tiny filament measures glucose in interstitial fluid every few minutes, continuously.",
+        "title": "Interstitial sensing"
+      },
+      {
+        "body": "Time-in-range, variability and post-meal excursions are far more informative than isolated readings.",
+        "title": "Pattern recognition"
+      },
+      {
+        "body": "Immediate feedback on a specific meal is what makes the data actionable.",
+        "title": "Behaviour feedback loop"
+      }
+    ],
+    "benefits": [
+      "288 readings a day instead of one or two fingersticks",
+      "Pairs directly with a GLP-1 or peptide protocol to show what is changing",
+      "Physician review of your patterns, not just raw data",
+      "No fingersticks for routine monitoring",
+      "Sensors ship on a recurring schedule"
+    ],
+    "protocol": [
+      {
+        "phase": "Week 1",
+        "detail": "Baseline week — eat normally so the data reflects real life.",
+        "window": "Sensor 1"
+      },
+      {
+        "phase": "Weeks 2–4",
+        "detail": "Test specific meals, meal order, walking after eating and sleep timing.",
+        "window": "Experiment"
+      },
+      {
+        "phase": "Monthly",
+        "detail": "Physician reads the patterns with you and sets the next focus.",
+        "window": "Review"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "Skin irritation at the sensor site",
+        "Adhesive residue",
+        "Occasional sensor failure requiring replacement"
+      ],
+      "serious": [
+        "Sensor readings lag blood glucose by 5 to 15 minutes",
+        "Confirm with a fingerstick before treating a suspected low",
+        "Remove the sensor before MRI or diathermy procedures",
+        "Not a substitute for medical care during illness"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "No. Heally physicians prescribe CGMs for metabolic insight in patients without diabetes, including those on a GLP-1 or peptide protocol.",
+        "q": "Do I need diabetes to get a CGM?"
+      },
+      {
+        "a": "Most people describe a brief pinch or nothing at all. The filament is thin and flexible.",
+        "q": "Does insertion hurt?"
+      },
+      {
+        "a": "Yes. Sensors are water-resistant and designed for continuous wear including workouts and swimming.",
+        "q": "Can I shower and exercise with it?"
+      },
+      {
+        "a": "Your physician reviews time-in-range, variability and post-meal excursions with you and translates them into specific changes.",
+        "q": "How do I read the data?"
+      }
+    ],
+    "related": [
+      "metformin",
+      "all-lab-tests",
+      "motsc"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 19,
+    "slug": "wolverine-stack",
+    "name": "Wolverine Stack",
+    "brands": "BPC-157 + TB-500",
+    "category": "peptides",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "The two peptides most often paired for soft-tissue repair.",
+    "summary": "BPC-157 and TB-500 in one protocol — the combination patients most often ask about for training recovery and soft-tissue repair.",
+    "price": 325,
+    "quarterly_price": 286,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "Stack",
+      "Recovery"
+    ],
+    "popularity": 68,
+    "form": "Subcutaneous injection",
+    "cadence": "Per protocol schedule",
+    "fda": "Compounded preparations. Not FDA-approved.",
+    "fda_approved": false,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab773_main-card-alt-2-hover.webp",
+    "key_stat": {
+      "label": "peptides, one coordinated protocol",
+      "value": "2",
+      "source": "BPC-157 + TB-500"
+    },
+    "overview": [
+      "The Wolverine Stack pairs BPC-157 with TB-500 (thymosin beta-4 fragment). The two are studied for different parts of the repair process, which is why they are so frequently combined rather than used alone.",
+      "It is the most comprehensive recovery protocol Heally offers, and it comes with the most physician oversight — including an honest conversation about how limited the human data is."
+    ],
+    "mechanism": [
+      {
+        "body": "Studied for angiogenesis and fibroblast activity at the site of soft-tissue damage.",
+        "title": "BPC-157 — local repair signalling"
+      },
+      {
+        "body": "Thymosin beta-4 is studied for its role in actin regulation and cell migration into injured tissue.",
+        "title": "TB-500 — cell migration"
+      },
+      {
+        "body": "The two are dosed on different schedules within the same protocol week.",
+        "title": "Complementary timing"
+      }
+    ],
+    "benefits": [
+      "Both peptides coordinated in a single prescription plan",
+      "One monthly price rather than two separate protocols",
+      "Structured 8–12 week cycle with a planned washout",
+      "Weekly symptom tracking reviewed by your physician",
+      "Physician evaluation before anything is prescribed"
+    ],
+    "protocol": [
+      {
+        "phase": "Weeks 1–4",
+        "detail": "Both peptides at protocol dosing; injection technique reviewed at your visit.",
+        "window": "Loading"
+      },
+      {
+        "phase": "Weeks 5–10",
+        "detail": "Adjusted frequency with weekly symptom and training-load notes.",
+        "window": "Maintenance"
+      },
+      {
+        "phase": "Weeks 11–12",
+        "detail": "Stop and reassess before considering a second cycle.",
+        "window": "Washout"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "Peptide protocols at Heally are prescribed only after a physician reviews your history and goals. Most are compounded preparations that have not been evaluated by the FDA for safety, efficacy or quality, and they are not FDA-approved for the uses described.",
+      "common": [
+        "Injection-site reactions",
+        "Transient fatigue",
+        "Headache",
+        "Flushing after dosing"
+      ],
+      "serious": [
+        "Neither peptide is FDA-approved; compounded preparations are not FDA-evaluated",
+        "Human clinical trial data is limited for both compounds",
+        "Not for use with active malignancy or during pregnancy",
+        "Report any persistent swelling, warmth or fever promptly"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "They are studied for different aspects of tissue repair. Combining is common practice in peptide protocols, though not validated by controlled human trials.",
+        "q": "Why combine them?"
+      },
+      {
+        "a": "Yes — the stack is priced below two individual protocols and keeps both on one prescription plan.",
+        "q": "Is it cheaper than buying separately?"
+      },
+      {
+        "a": "It varies by protocol. Your physician sets the schedule and walks you through it at your visit.",
+        "q": "How many injections per week?"
+      },
+      {
+        "a": "Both peptides are prohibited by WADA. If you compete under anti-doping rules, this protocol is not appropriate.",
+        "q": "Can athletes use this?"
+      }
+    ],
+    "related": [
+      "bpc-157",
+      "repair-recovery-stack",
+      "motsc"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 15,
+    "slug": "nad-nasal-spray",
+    "name": "NAD+ Nasal Spray",
+    "brands": "Needle-free NAD+",
+    "category": "longevity",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "The needle-free route to NAD+ repletion.",
+    "summary": "Compounded NAD+ nasal spray for patients who want the protocol without injections. Prescribed after provider evaluation. Not FDA-approved.",
+    "price": 165,
+    "quarterly_price": 145,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "Needle-free",
+      "Compounded"
+    ],
+    "popularity": 66,
+    "form": "Nasal spray",
+    "cadence": "Once or twice daily",
+    "fda": "Compounded preparation. Not FDA-approved.",
+    "fda_approved": false,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab650_NAD%2B%20Nasal%20Spray_PNG%201.webp",
+    "key_stat": {
+      "label": "needles required",
+      "value": "0",
+      "source": "Intranasal delivery"
+    },
+    "overview": [
+      "Intranasal delivery gives NAD+ a route into circulation that skips both the digestive tract and a needle. It is the most convenient way to run an NAD+ protocol daily.",
+      "It suits patients who travel frequently, dislike injections, or want a lower-intensity starting point before considering the injectable version."
+    ],
+    "mechanism": [
+      {
+        "body": "The nasal mucosa is highly vascular, allowing absorption without gastrointestinal breakdown.",
+        "title": "Mucosal absorption"
+      },
+      {
+        "body": "Bypasses first-pass metabolism, which is why intranasal dosing differs from oral precursors.",
+        "title": "Direct-to-systemic route"
+      },
+      {
+        "body": "Small, frequent doses aim for steady repletion rather than a single large spike.",
+        "title": "Daily micro-dosing"
+      }
+    ],
+    "benefits": [
+      "No needles, no sharps, no reconstitution",
+      "Pocket-sized and travel-friendly",
+      "Same molecule as the injectable protocol",
+      "Easy to stop or restart without tapering",
+      "Physician-supervised with baseline labs recommended"
+    ],
+    "protocol": [
+      {
+        "phase": "Weeks 1–2",
+        "detail": "Morning use to assess tolerance and any nasal irritation.",
+        "window": "One spray daily"
+      },
+      {
+        "phase": "Weeks 3–8",
+        "detail": "Add an early-afternoon dose if your physician recommends it.",
+        "window": "Twice daily"
+      },
+      {
+        "phase": "Quarterly",
+        "detail": "Review energy, sleep and labs; consider the injectable route if response is limited.",
+        "window": "Reassess"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "Longevity protocols are prescribed only after a physician reviews your history and baseline labs. Several use medications off-label or compounded preparations that have not been evaluated by the FDA for safety, efficacy or quality.",
+      "common": [
+        "Transient nasal irritation",
+        "Sneezing",
+        "Mild headache",
+        "Brief aftertaste"
+      ],
+      "serious": [
+        "Compounded NAD+ has not been evaluated by the FDA",
+        "Avoid with active nasal infection, recent nasal surgery or chronic sinusitis",
+        "Not for use during pregnancy or breastfeeding",
+        "Discuss active cancer history with your physician first"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "Absorption differs by route and by individual. Many patients start with the spray and move to injections if they want a stronger protocol.",
+        "q": "Is the spray as effective as the injection?"
+      },
+      {
+        "a": "Follow the pharmacy label; most compounded nasal NAD+ is refrigerated and used within a defined window after opening.",
+        "q": "How should it be stored?"
+      },
+      {
+        "a": "Yes, daily use is the standard protocol. Your physician sets the frequency.",
+        "q": "Can I use it every day?"
+      },
+      {
+        "a": "Some patients feel brief tingling. Persistent irritation should be reported so the protocol can be adjusted.",
+        "q": "Does it sting?"
+      }
+    ],
+    "related": [
+      "nad-injection",
+      "glutathione-injection",
+      "methylene-blue"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 34,
+    "slug": "pcos-treatment",
+    "name": "PCOS Treatment",
+    "brands": "Personalized management plan",
+    "category": "womens-health",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "A plan built around your labs, not a generic diagnosis label.",
+    "summary": "Physician-led PCOS management addressing insulin resistance, androgen symptoms, cycle irregularity and fertility goals.",
+    "price": 99,
+    "quarterly_price": 87,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "Provider-led",
+      "Labs guided"
+    ],
+    "popularity": 66,
+    "form": "Oral tablet, injection or topical",
+    "cadence": "Varies by protocol",
+    "fda": "Uses FDA-approved medications, some prescribed off-label for PCOS features.",
+    "fda_approved": true,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab75b_sub-card-2.webp",
+    "key_stat": {
+      "label": "women of reproductive age affected",
+      "value": "1 in 10",
+      "source": "CDC estimate"
+    },
+    "overview": [
+      "PCOS is a metabolic and endocrine condition, not simply a gynaecological one. Insulin resistance drives much of it, which is why a plan that only regulates cycles usually underdelivers.",
+      "Heally physicians treat the whole picture: metabolic markers, androgen symptoms, cycle regularity and, where relevant, fertility timing."
+    ],
+    "mechanism": [
+      {
+        "body": "Metformin and metabolic support address the insulin resistance that drives much of the androgen excess.",
+        "title": "Insulin sensitization"
+      },
+      {
+        "body": "Targeted options for acne, hirsutism and hair thinning driven by elevated androgens.",
+        "title": "Androgen management"
+      },
+      {
+        "body": "Hormonal options restore predictable cycles and protect the endometrium.",
+        "title": "Cycle regulation"
+      }
+    ],
+    "benefits": [
+      "Treats the metabolic root rather than only the cycle symptom",
+      "GLP-1 therapy available where insulin resistance and weight are central",
+      "Lab-guided with DUTCH and comprehensive panels available",
+      "Fertility goals built into the plan from the start",
+      "One physician coordinating rather than three separate referrals"
+    ],
+    "protocol": [
+      {
+        "phase": "Baseline",
+        "detail": "Comprehensive labs — androgens, insulin, A1c, lipids, thyroid and AMH where relevant.",
+        "window": "Before week 1"
+      },
+      {
+        "phase": "Weeks 1–12",
+        "detail": "Start the metabolic and symptom-directed components with nutrition guidance.",
+        "window": "Initiation"
+      },
+      {
+        "phase": "Quarterly",
+        "detail": "Repeat labs, review cycle tracking and adjust the protocol.",
+        "window": "Reassess"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "Gastrointestinal upset with metformin",
+        "Nausea on GLP-1 therapy",
+        "Breakthrough bleeding during cycle adjustment",
+        "Skin changes early in treatment"
+      ],
+      "serious": [
+        "Hormonal contraceptives carry clot risk that must be weighed individually",
+        "GLP-1 medications are not appropriate during pregnancy or when actively trying to conceive",
+        "Untreated insulin resistance raises long-term diabetes and cardiovascular risk",
+        "Anti-androgen medications require reliable contraception"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "Where insulin resistance and weight are central, GLP-1 therapy often improves cycles, androgen markers and metabolic labs. It is not appropriate if you are trying to conceive.",
+        "q": "Can a GLP-1 help with PCOS?"
+      },
+      {
+        "a": "Not always. Diagnosis uses the Rotterdam criteria — two of three among irregular cycles, high androgens and polycystic ovaries on imaging.",
+        "q": "Do I need an ultrasound to be diagnosed?"
+      },
+      {
+        "a": "Improving insulin sensitivity and cycle regularity often improves ovulation. If conception is the immediate goal, say so — it changes which medications are appropriate.",
+        "q": "Will this help me get pregnant?"
+      },
+      {
+        "a": "Not always, but it is common where insulin resistance is documented. Your physician decides based on your labs.",
+        "q": "Is metformin always included?"
+      }
+    ],
+    "related": [
+      "metformin",
+      "dutch-test",
+      "perimenopause-treatment"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 28,
+    "slug": "enclomiphene",
+    "name": "Enclomiphene",
+    "brands": "Enclomiphene citrate",
+    "category": "mens-health",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "Raise your own testosterone without shutting down fertility.",
+    "summary": "An oral SERM that stimulates your own testosterone production. Compounded, not FDA-approved, prescribed after your labs are reviewed.",
+    "price": 115,
+    "quarterly_price": 101,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "Fertility-friendly",
+      "Oral"
+    ],
+    "popularity": 64,
+    "form": "Oral capsule",
+    "cadence": "Once daily",
+    "fda": "Compounded preparation. Not FDA-approved.",
+    "fda_approved": false,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab65e_nav-hairkit.webp",
+    "key_stat": {
+      "label": "daily capsule, no injections",
+      "value": "Oral",
+      "source": "Route of administration"
+    },
+    "overview": [
+      "Enclomiphene blocks estrogen receptors in the hypothalamus and pituitary, which increases LH and FSH output and asks your testes to make more testosterone themselves.",
+      "Because it works upstream, sperm production is generally preserved — the key difference from TRT, and the reason younger men often start here."
+    ],
+    "mechanism": [
+      {
+        "body": "Blocks negative feedback at the hypothalamus and pituitary, raising gonadotropin release.",
+        "title": "Estrogen receptor blockade"
+      },
+      {
+        "body": "Those signals drive your own testicular testosterone production rather than replacing it.",
+        "title": "LH and FSH increase"
+      },
+      {
+        "body": "Because the testes stay active, fertility and volume are generally preserved.",
+        "title": "Testicular volume maintained"
+      }
+    ],
+    "benefits": [
+      "Preserves fertility where TRT suppresses it",
+      "One daily capsule — no injections, no gels",
+      "Keeps your natural production pathway intact",
+      "Labs reviewed before and during the protocol",
+      "Can be a step before, or an alternative to, TRT"
+    ],
+    "protocol": [
+      {
+        "phase": "Baseline",
+        "detail": "Total and free testosterone, LH, FSH, estradiol and SHBG.",
+        "window": "Before week 1"
+      },
+      {
+        "phase": "Weeks 1–6",
+        "detail": "Standard oral dose with symptom tracking.",
+        "window": "Daily dosing"
+      },
+      {
+        "phase": "Week 6–8",
+        "detail": "Repeat labs to confirm response, then continue or move to TRT if response is inadequate.",
+        "window": "Recheck"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "Headache",
+        "Mood changes",
+        "Mild nausea",
+        "Visual disturbances (rare)"
+      ],
+      "serious": [
+        "Compounded enclomiphene is not FDA-approved and has not been evaluated by the FDA",
+        "Report any visual changes immediately and stop the medication",
+        "Estradiol must be monitored — it can rise with treatment",
+        "Not appropriate for men with primary testicular failure"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "If fertility matters or you are younger, enclomiphene is usually tried first. TRT is more potent but suppresses sperm production.",
+        "q": "Enclomiphene or TRT?"
+      },
+      {
+        "a": "No. It requires functioning testes and a responsive pituitary. Your LH and FSH results tell your physician whether it is likely to work.",
+        "q": "Will it work for everyone?"
+      },
+      {
+        "a": "Usually six to eight weeks. Your physician rechecks testosterone and estradiol at that point.",
+        "q": "How long before labs improve?"
+      },
+      {
+        "a": "No. It is a compounded preparation dispensed by a state-licensed compounding pharmacy.",
+        "q": "Is it FDA-approved?"
+      }
+    ],
+    "related": [
+      "trt-therapy",
+      "male-fertility-test",
+      "all-lab-tests"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 17,
+    "slug": "rapamycin",
+    "name": "Rapamycin",
+    "brands": "Sirolimus",
+    "category": "longevity",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "The mTOR inhibitor with the strongest preclinical lifespan data.",
+    "summary": "Prescribed off-label in intermittent low doses after physician evaluation. Not FDA-approved for aging or longevity.",
+    "price": 99,
+    "quarterly_price": 87,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "Off-label",
+      "Physician-led"
+    ],
+    "popularity": 64,
+    "form": "Oral tablet",
+    "cadence": "Once weekly (intermittent)",
+    "fda": "FDA-approved as an immunosuppressant. Longevity use is off-label and not approved.",
+    "fda_approved": false,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab600_nad_tile.avif",
+    "key_stat": {
+      "label": "the nutrient-sensing pathway it inhibits",
+      "value": "mTOR",
+      "source": "Target mechanism"
+    },
+    "overview": [
+      "Rapamycin inhibits mTOR, the cellular pathway that decides between growth and repair. In animal models, intermittent dosing extends lifespan more consistently than any other tested compound — which is why longevity physicians study it closely.",
+      "It is a serious medication. In transplant medicine it is used as a daily immunosuppressant; longevity protocols use much lower, intermittent doses. Heally physicians are explicit that this is off-label, not FDA-approved for aging, and requires ongoing labs."
+    ],
+    "mechanism": [
+      {
+        "body": "Shifts cells away from growth signalling and toward maintenance and repair.",
+        "title": "mTORC1 inhibition"
+      },
+      {
+        "body": "Encourages cells to clear damaged proteins and organelles — the housekeeping process that slows with age.",
+        "title": "Autophagy promotion"
+      },
+      {
+        "body": "Weekly rather than daily dosing aims to capture the repair signal while limiting immune suppression.",
+        "title": "Intermittent dosing rationale"
+      }
+    ],
+    "benefits": [
+      "The most studied pharmacological longevity intervention in animal models",
+      "Once-weekly oral dosing rather than a daily regimen",
+      "Baseline and interval labs are built into the protocol",
+      "Physician-led, with a full FDA-status conversation before prescribing",
+      "Can be paused at any time without tapering"
+    ],
+    "protocol": [
+      {
+        "phase": "Baseline",
+        "detail": "CBC, metabolic panel, lipids and HbA1c, plus a full medication review.",
+        "window": "Before week 1"
+      },
+      {
+        "phase": "Weeks 1–8",
+        "detail": "Conservative intermittent dosing with symptom check-ins.",
+        "window": "Weekly low dose"
+      },
+      {
+        "phase": "Week 8, then quarterly",
+        "detail": "Repeat labs to check lipids, glucose and blood counts before continuing.",
+        "window": "Monitoring"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "Longevity protocols are prescribed only after a physician reviews your history and baseline labs. Several use medications off-label or compounded preparations that have not been evaluated by the FDA for safety, efficacy or quality.",
+      "common": [
+        "Mouth ulcers",
+        "Mild nausea",
+        "Headache",
+        "Changes in lipid panel",
+        "Delayed wound healing"
+      ],
+      "serious": [
+        "Immunosuppression at higher or daily doses, with increased infection risk",
+        "Not appropriate with active infection, recent surgery or planned surgery",
+        "Elevated triglycerides and glucose require monitoring",
+        "Not FDA-approved for aging; human lifespan benefit has not been established"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "No. The lifespan data is from animal models. Human trials are ongoing, and Heally physicians will tell you plainly that this is off-label and unproven for aging.",
+        "q": "Is rapamycin proven to extend human lifespan?"
+      },
+      {
+        "a": "Daily dosing is immunosuppressive. Intermittent low dosing is intended to engage repair signalling while limiting that effect.",
+        "q": "Why weekly instead of daily?"
+      },
+      {
+        "a": "A baseline CBC, metabolic panel, lipid panel and HbA1c, then repeat testing around week eight and quarterly thereafter.",
+        "q": "What labs do I need?"
+      },
+      {
+        "a": "Anyone with an active infection, upcoming surgery, pregnancy, or uncontrolled lipids or glucose. Your physician screens for all of these.",
+        "q": "Who should not take it?"
+      }
+    ],
+    "related": [
+      "methylene-blue",
+      "nad-injection",
+      "all-lab-tests"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 16,
+    "slug": "glutathione-injection",
+    "name": "Glutathione Injection",
+    "brands": "Tripeptide antioxidant",
+    "category": "longevity",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "The body's master antioxidant, delivered past the gut.",
+    "summary": "Compounded glutathione injection prescribed after provider evaluation. Oral glutathione is poorly absorbed; injection is not.",
+    "price": 99,
+    "quarterly_price": 87,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "Compounded",
+      "Antioxidant"
+    ],
+    "popularity": 62,
+    "form": "Subcutaneous injection",
+    "cadence": "1–2 times weekly",
+    "fda": "Compounded preparation. Not FDA-approved.",
+    "fda_approved": false,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab75d_sub-card-3.webp",
+    "key_stat": {
+      "label": "oral bioavailability of glutathione",
+      "value": "Poor",
+      "source": "Reason injection is preferred"
+    },
+    "overview": [
+      "Glutathione is the antioxidant your cells manufacture and use most, and it is central to how the liver processes toxins. Swallowed glutathione is largely broken into its amino acids before it reaches circulation, which is why the injectable route exists.",
+      "Heally physicians most often add it to a protocol for oxidative-stress support, recovery, and the skin-clarity effect patients frequently report anecdotally."
+    ],
+    "mechanism": [
+      {
+        "body": "Donates electrons to neutralize reactive oxygen species, then is regenerated by glutathione reductase.",
+        "title": "Direct redox buffering"
+      },
+      {
+        "body": "The liver conjugates many compounds to glutathione for excretion — a core detoxification pathway.",
+        "title": "Phase II conjugation"
+      },
+      {
+        "body": "Regenerates vitamins C and E back to their active forms.",
+        "title": "Recycling other antioxidants"
+      }
+    ],
+    "benefits": [
+      "Bypasses the digestive breakdown that limits oral glutathione",
+      "Supports the liver's own detoxification pathways",
+      "Commonly paired with NAD+ in longevity protocols",
+      "Subcutaneous dosing at home in under a minute",
+      "Physician-supervised with a conservative starting dose"
+    ],
+    "protocol": [
+      {
+        "phase": "Weeks 1–2",
+        "detail": "Low starting dose to check tolerance.",
+        "window": "Once weekly"
+      },
+      {
+        "phase": "Weeks 3–8",
+        "detail": "Standard protocol frequency for most patients.",
+        "window": "Twice weekly"
+      },
+      {
+        "phase": "Quarterly",
+        "detail": "Review response and decide whether to continue.",
+        "window": "Reassess"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "Longevity protocols are prescribed only after a physician reviews your history and baseline labs. Several use medications off-label or compounded preparations that have not been evaluated by the FDA for safety, efficacy or quality.",
+      "common": [
+        "Injection-site tenderness",
+        "Mild nausea",
+        "Sulfur-like taste",
+        "Transient headache"
+      ],
+      "serious": [
+        "Compounded glutathione has not been evaluated by the FDA",
+        "Use caution with sulfite sensitivity",
+        "Not for use during pregnancy or breastfeeding",
+        "Discuss chemotherapy or active cancer treatment with your oncologist first"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "Oral glutathione is largely digested into amino acids before absorption. Liposomal formulations do better, but injection is the most reliable route.",
+        "q": "Why not just take a glutathione pill?"
+      },
+      {
+        "a": "Some patients report brighter skin tone. That is an anecdotal observation, not an approved indication, and it is not why Heally prescribes it.",
+        "q": "Will it lighten my skin?"
+      },
+      {
+        "a": "Yes, these are frequently prescribed together. Your physician will set the sequence and timing.",
+        "q": "Can I combine it with NAD+?"
+      },
+      {
+        "a": "Follow the pharmacy label — compounded glutathione is typically refrigerated and protected from light.",
+        "q": "How is it stored?"
+      }
+    ],
+    "related": [
+      "nad-injection",
+      "b12-injection",
+      "all-lab-tests"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 8,
+    "slug": "rybelsus",
+    "name": "Rybelsus",
+    "brands": "Oral semaglutide 3–14 mg",
+    "category": "weight-loss",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "The original daily semaglutide tablet, approved for type 2 diabetes.",
+    "summary": "Oral semaglutide for adults with type 2 diabetes. A tablet-only route to GLP-1 therapy with no injections at all.",
+    "price": 199,
+    "quarterly_price": 175,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "Needle-free",
+      "Type 2 diabetes"
+    ],
+    "popularity": 62,
+    "form": "Oral tablet",
+    "cadence": "Once daily",
+    "fda": "FDA-approved for type 2 diabetes. Not approved for weight loss.",
+    "fda_approved": true,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab5b1_product_tile-1.webp",
+    "key_stat": {
+      "label": "average A1c reduction at 14 mg",
+      "value": "-1.4%",
+      "source": "PIONEER phase 3 program"
+    },
+    "overview": [
+      "Rybelsus was the first GLP-1 available as a tablet. It contains semaglutide at diabetes doses and is taken every morning on an empty stomach.",
+      "For patients whose primary diagnosis is type 2 diabetes and who will not consider an injection, Rybelsus is often the practical starting point. If weight management is the main goal, the Wegovy pill is the approved oral option."
+    ],
+    "mechanism": [
+      {
+        "body": "Co-formulated with an absorption enhancer that protects semaglutide from stomach acid long enough to be absorbed.",
+        "title": "Oral peptide delivery"
+      },
+      {
+        "body": "Increases glucose-dependent insulin secretion and suppresses glucagon, lowering both fasting and post-meal glucose.",
+        "title": "Glycemic control"
+      },
+      {
+        "body": "Higher doses produce meaningful, if smaller, weight reduction than weight-management dosing.",
+        "title": "Modest weight effect"
+      }
+    ],
+    "benefits": [
+      "Tablet-only GLP-1 therapy — no needles or sharps",
+      "A1c reduction of roughly 1.0% to 1.4% in the PIONEER program",
+      "Room-temperature storage in the original blister pack",
+      "Three strengths allow careful escalation",
+      "Physician-monitored with labs ordered through Heally"
+    ],
+    "protocol": [
+      {
+        "phase": "Days 1–30",
+        "detail": "Starting dose for tolerance. Not intended to control blood sugar on its own.",
+        "window": "3 mg"
+      },
+      {
+        "phase": "Days 31–60",
+        "detail": "First therapeutic dose, assessed against fasting glucose logs.",
+        "window": "7 mg"
+      },
+      {
+        "phase": "Day 61+",
+        "detail": "Increase only if additional glycemic control is needed.",
+        "window": "14 mg"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "Nausea",
+        "Abdominal pain",
+        "Diarrhea",
+        "Decreased appetite",
+        "Vomiting"
+      ],
+      "serious": [
+        "Boxed warning: thyroid C-cell tumors in rodent studies",
+        "Contraindicated with history of MTC or MEN 2",
+        "Pancreatitis and diabetic retinopathy complications",
+        "Absorption of other oral drugs may change — separate dosing times"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "Both are oral semaglutide. Rybelsus is approved for type 2 diabetes at up to 14 mg; the Wegovy pill is approved for chronic weight management at 25 mg.",
+        "q": "Rybelsus or the Wegovy pill?"
+      },
+      {
+        "a": "No. Plain water only, then wait 30 minutes. Coffee, juice and food all reduce absorption.",
+        "q": "Can I take it with coffee?"
+      },
+      {
+        "a": "Skip that day and resume the next morning. Do not take two tablets in one day.",
+        "q": "What if I miss a day?"
+      },
+      {
+        "a": "Some patients lose weight, but it is not approved for that purpose. Discuss a weight-management product if that is your primary goal.",
+        "q": "Will it cause weight loss?"
+      }
+    ],
+    "related": [
+      "wegovy-pills",
+      "semaglutide",
+      "metformin"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 20,
+    "slug": "repair-recovery-stack",
+    "name": "Repair & Recovery Stack",
+    "brands": "BPC-157 + KPV + TB-500",
+    "category": "peptides",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "The Wolverine Stack plus KPV for inflammation and gut health.",
+    "summary": "Three peptides in one protocol. Adds KPV, most often discussed for inflammation and gut lining support.",
+    "price": 275,
+    "quarterly_price": 242,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "Stack",
+      "Gut + tissue"
+    ],
+    "popularity": 60,
+    "form": "Subcutaneous injection",
+    "cadence": "Per protocol schedule",
+    "fda": "Compounded preparations. Not FDA-approved.",
+    "fda_approved": false,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab65a_nav-sermorelin.webp",
+    "key_stat": {
+      "label": "peptides in one coordinated plan",
+      "value": "3",
+      "source": "BPC-157 + KPV + TB-500"
+    },
+    "overview": [
+      "This protocol layers KPV — a tripeptide fragment of alpha-MSH — onto the BPC-157 and TB-500 pairing. KPV is most often discussed in the context of inflammatory signalling and gut lining integrity.",
+      "It suits patients whose concerns span both soft tissue and digestive comfort, and who want a single coordinated prescription rather than juggling separate protocols."
+    ],
+    "mechanism": [
+      {
+        "body": "A tripeptide studied for its effect on NF-kB mediated inflammatory pathways.",
+        "title": "KPV — inflammatory signalling"
+      },
+      {
+        "body": "The gastric-origin peptide most associated with lining and soft-tissue work.",
+        "title": "BPC-157 — mucosal and tendon repair"
+      },
+      {
+        "body": "Completes the trio with its studied role in cell movement into injured tissue.",
+        "title": "TB-500 — cell migration"
+      }
+    ],
+    "benefits": [
+      "Addresses tissue repair and inflammatory comfort in one plan",
+      "Priced below the Wolverine Stack despite including a third peptide",
+      "Single prescription and one monthly refill",
+      "Structured cycle with a built-in washout",
+      "Physician-reviewed at baseline and at the end of the cycle"
+    ],
+    "protocol": [
+      {
+        "phase": "Weeks 1–4",
+        "detail": "All three peptides introduced on the protocol schedule.",
+        "window": "Loading"
+      },
+      {
+        "phase": "Weeks 5–10",
+        "detail": "Frequency adjusted based on your symptom log.",
+        "window": "Maintenance"
+      },
+      {
+        "phase": "Weeks 11–12",
+        "detail": "Pause, reassess and decide on the next block.",
+        "window": "Washout"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "Peptide protocols at Heally are prescribed only after a physician reviews your history and goals. Most are compounded preparations that have not been evaluated by the FDA for safety, efficacy or quality, and they are not FDA-approved for the uses described.",
+      "common": [
+        "Injection-site reactions",
+        "Mild fatigue",
+        "Transient headache",
+        "Digestive changes in week one"
+      ],
+      "serious": [
+        "None of these peptides are FDA-approved; compounded preparations are not FDA-evaluated",
+        "Human clinical data is limited for all three compounds",
+        "Not for use with active malignancy or during pregnancy",
+        "Persistent abdominal pain, fever or bleeding needs urgent medical evaluation"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "It adds KPV, which is most often discussed for inflammatory signalling and gut lining support, and it is priced lower.",
+        "q": "How is this different from the Wolverine Stack?"
+      },
+      {
+        "a": "Purely soft-tissue goals usually point to the Wolverine Stack. If gut comfort is part of the picture, this protocol covers more ground.",
+        "q": "Which should I choose?"
+      },
+      {
+        "a": "Your pharmacy supplies a protocol-specific schedule. Some components may be combined; your physician explains exactly what to expect.",
+        "q": "Do I inject all three separately?"
+      },
+      {
+        "a": "BPC-157 and TB-500 are WADA-prohibited. Competitive athletes should not use this protocol.",
+        "q": "Is there drug testing risk?"
+      }
+    ],
+    "related": [
+      "wolverine-stack",
+      "bpc-157",
+      "gut-biome"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 35,
+    "slug": "b12-injection",
+    "name": "B12 Injection",
+    "brands": "Cyanocobalamin / methylcobalamin",
+    "category": "wellness",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "Correct a real deficiency with a route that actually absorbs.",
+    "summary": "Vitamin B12 injections for documented low levels, prescribed after provider evaluation and confirmed by labs.",
+    "price": 85,
+    "quarterly_price": 75,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "Labs guided",
+      "Low cost"
+    ],
+    "popularity": 58,
+    "form": "Subcutaneous or intramuscular injection",
+    "cadence": "Weekly to monthly",
+    "fda": "FDA-approved for vitamin B12 deficiency.",
+    "fda_approved": true,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab65b_nav-micb12.webp",
+    "key_stat": {
+      "label": "micrograms per typical dose",
+      "value": "1000",
+      "source": "Standard repletion dosing"
+    },
+    "overview": [
+      "B12 deficiency causes fatigue, brain fog, tingling in the hands and feet, and — left long enough — nerve damage that does not fully reverse. It is common in adults over 50, in people taking metformin or acid reducers, and in anyone eating plant-based.",
+      "Oral B12 depends on intrinsic factor for absorption. Injections bypass that entirely, which is why they work when tablets have not."
+    ],
+    "mechanism": [
+      {
+        "body": "Injection avoids the gastric absorption step that fails in pernicious anemia and after gastric surgery.",
+        "title": "Bypasses intrinsic factor"
+      },
+      {
+        "body": "B12 is required for myelin maintenance, which is why deficiency causes neurological symptoms.",
+        "title": "Nerve and myelin support"
+      },
+      {
+        "body": "Essential for DNA synthesis in developing red cells; deficiency produces macrocytic anemia.",
+        "title": "Red blood cell formation"
+      }
+    ],
+    "benefits": [
+      "Reliable repletion when oral B12 has failed",
+      "Lab-confirmed before and during treatment",
+      "Self-administered at home in under a minute",
+      "Especially relevant if you take metformin or a PPI",
+      "One of the least expensive protocols in the catalog"
+    ],
+    "protocol": [
+      {
+        "phase": "Baseline",
+        "detail": "Serum B12, methylmalonic acid, homocysteine and CBC.",
+        "window": "Before week 1"
+      },
+      {
+        "phase": "Loading",
+        "detail": "More frequent injections to rebuild stores quickly.",
+        "window": "Weeks 1–4"
+      },
+      {
+        "phase": "Maintenance",
+        "detail": "Weekly to monthly dosing with repeat labs at three to six months.",
+        "window": "Ongoing"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "Injection-site soreness",
+        "Mild headache",
+        "Transient nausea",
+        "Acne-like rash in rare cases"
+      ],
+      "serious": [
+        "B12 supplementation can mask folate deficiency — both should be tested",
+        "Do not self-treat neurological symptoms without testing",
+        "Rare hypersensitivity reactions to cyanocobalamin",
+        "Levels can appear falsely normal with certain supplements; MMA testing clarifies"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "For mild low levels, oral often works. If absorption is impaired — pernicious anemia, gastric surgery, long-term PPI or metformin use — injection is far more reliable.",
+        "q": "Why not just take a B12 tablet?"
+      },
+      {
+        "a": "Honestly, no. B12 helps when you are deficient. That is why Heally tests first.",
+        "q": "Will it give me energy if my levels are normal?"
+      },
+      {
+        "a": "Loading is more frequent, then maintenance ranges from weekly to monthly depending on your levels and cause.",
+        "q": "How often will I need injections?"
+      },
+      {
+        "a": "Cyanocobalamin or methylcobalamin, depending on your clinical picture. Your physician will explain the choice.",
+        "q": "Which form do you use?"
+      }
+    ],
+    "related": [
+      "all-lab-tests",
+      "metformin",
+      "glutathione-injection"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 14,
+    "slug": "methylene-blue",
+    "name": "Methylene Blue",
+    "brands": "USP pharmaceutical grade",
+    "category": "longevity",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "A century-old compound studied for mitochondrial efficiency and cognition.",
+    "summary": "Pharmaceutical-grade (USP) methylene blue prescribed off-label after provider evaluation, most often for focus and mitochondrial support.",
+    "price": 75,
+    "quarterly_price": 66,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "Low cost",
+      "Off-label"
+    ],
+    "popularity": 58,
+    "form": "Oral solution or capsule",
+    "cadence": "Once daily",
+    "fda": "Prescribed off-label. USP-grade only; industrial and aquarium grades are unsafe.",
+    "fda_approved": false,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab64c_NAD%2B%20Face%20Cream%201.webp",
+    "key_stat": {
+      "label": "pharmaceutical purity grade only",
+      "value": "USP",
+      "source": "Heally pharmacy standard"
+    },
+    "overview": [
+      "Methylene blue was the first fully synthetic drug in medicine, approved in 1891. At low doses it acts as an alternative electron carrier in the mitochondrial respiratory chain, and that is the basis for the current interest in cognition and cellular energy.",
+      "Purity is everything here. Heally dispenses USP pharmaceutical grade only, because industrial and aquarium grades can contain heavy-metal contaminants that have no place in a human protocol."
+    ],
+    "mechanism": [
+      {
+        "body": "At low doses it can accept and donate electrons within the respiratory chain, supporting ATP output under stress.",
+        "title": "Alternative electron carrier"
+      },
+      {
+        "body": "Cycles between oxidized and reduced states, which is the basis for its studied antioxidant behaviour.",
+        "title": "Antioxidant cycling"
+      },
+      {
+        "body": "Low doses and high doses do different things — which is why physician dosing matters more here than with most supplements.",
+        "title": "Dose-dependent behaviour"
+      }
+    ],
+    "benefits": [
+      "At $75 per month, one of the least expensive longevity protocols",
+      "Once-daily oral dosing with no injections",
+      "USP pharmaceutical grade with a certificate of analysis",
+      "Frequently reported benefit is cleaner, more sustained focus",
+      "Physician-screened for drug interactions before prescribing"
+    ],
+    "protocol": [
+      {
+        "phase": "Screening",
+        "detail": "Medication review is essential — serotonergic drugs are a hard contraindication.",
+        "window": "Before week 1"
+      },
+      {
+        "phase": "Weeks 1–4",
+        "detail": "Morning dosing to avoid interference with sleep.",
+        "window": "Low daily dose"
+      },
+      {
+        "phase": "Ongoing",
+        "detail": "Many physicians cycle the protocol rather than dosing continuously.",
+        "window": "Cycled"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "Longevity protocols are prescribed only after a physician reviews your history and baseline labs. Several use medications off-label or compounded preparations that have not been evaluated by the FDA for safety, efficacy or quality.",
+      "common": [
+        "Blue-green urine (harmless)",
+        "Mild nausea",
+        "Headache",
+        "Temporary mouth discolouration"
+      ],
+      "serious": [
+        "Serotonin syndrome risk with SSRIs, SNRIs, MAOIs or triptans — a hard contraindication",
+        "Hemolytic anemia in G6PD deficiency; testing recommended before starting",
+        "Not for use during pregnancy or breastfeeding",
+        "Only USP pharmaceutical grade is appropriate for human use"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "No. Methylene blue is an MAO inhibitor and combining it with serotonergic medication risks serotonin syndrome. Your physician will review every medication you take.",
+        "q": "Can I take it with my antidepressant?"
+      },
+      {
+        "a": "It will turn urine blue-green, which is expected and harmless. The liquid can also stain skin and fabric temporarily.",
+        "q": "Will it stain things?"
+      },
+      {
+        "a": "Industrial and aquarium-grade methylene blue can contain arsenic, lead and cadmium. Only USP pharmaceutical grade belongs in a prescription protocol.",
+        "q": "Why does grade matter?"
+      },
+      {
+        "a": "It is strongly recommended, particularly if you have Mediterranean, African or Southeast Asian ancestry. Heally can order it.",
+        "q": "Do I need a G6PD test?"
+      }
+    ],
+    "related": [
+      "nad-injection",
+      "rapamycin",
+      "all-lab-tests"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 22,
+    "slug": "dsip",
+    "name": "DSIP",
+    "brands": "Delta sleep-inducing peptide",
+    "category": "peptides",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "A peptide studied for falling asleep and staying in deeper sleep.",
+    "summary": "Delta sleep-inducing peptide, most often asked about for sleep onset and depth. Compounded, prescribed after provider evaluation.",
+    "price": 175,
+    "quarterly_price": 154,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "Sleep",
+      "Non-sedating"
+    ],
+    "popularity": 56,
+    "form": "Subcutaneous injection",
+    "cadence": "Nightly or as cycled",
+    "fda": "Compounded preparation. Not FDA-approved.",
+    "fda_approved": false,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab75f_main-card-alt-3-hover.webp",
+    "key_stat": {
+      "label": "the deep-sleep brainwave it is named for",
+      "value": "Delta",
+      "source": "Slow-wave sleep"
+    },
+    "overview": [
+      "DSIP was isolated in the 1970s from the cerebral venous blood of sleeping rabbits and named for the slow-wave delta activity it induced. It is not a sedative and does not knock you out.",
+      "Patients who ask about it are usually looking for sleep architecture support rather than a sleep aid — deeper sleep, fewer 3 a.m. wake-ups, better mornings."
+    ],
+    "mechanism": [
+      {
+        "body": "Named for its observed relationship with delta-frequency EEG activity during sleep.",
+        "title": "Slow-wave sleep association"
+      },
+      {
+        "body": "Studied in relation to ACTH and cortisol regulation, which may explain the stress-related reports.",
+        "title": "Stress-axis modulation"
+      },
+      {
+        "body": "It does not act on GABA receptors the way conventional sleep medications do.",
+        "title": "Non-sedating profile"
+      }
+    ],
+    "benefits": [
+      "Not a sedative and not associated with next-day grogginess",
+      "Nightly or cycled dosing, depending on your physician's plan",
+      "Pairs with epithalon or sermorelin for sleep-focused protocols",
+      "Sleep tracking encouraged so response is measurable",
+      "Physician evaluation of underlying sleep issues before prescribing"
+    ],
+    "protocol": [
+      {
+        "phase": "Nights 1–7",
+        "detail": "Nightly dosing 30–60 minutes before bed while tracking sleep with a wearable or log.",
+        "window": "Trial"
+      },
+      {
+        "phase": "Weeks 2–6",
+        "detail": "Continue nightly or move to alternate nights based on your response.",
+        "window": "Protocol"
+      },
+      {
+        "phase": "Week 7+",
+        "detail": "Reassess with your physician; many patients cycle rather than dose continuously.",
+        "window": "Cycle or stop"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "Peptide protocols at Heally are prescribed only after a physician reviews your history and goals. Most are compounded preparations that have not been evaluated by the FDA for safety, efficacy or quality, and they are not FDA-approved for the uses described.",
+      "common": [
+        "Injection-site redness",
+        "Vivid dreams",
+        "Morning grogginess in some patients",
+        "Mild headache"
+      ],
+      "serious": [
+        "Not FDA-approved; compounded preparations have not been evaluated by the FDA",
+        "Not a treatment for sleep apnea — get evaluated if you snore heavily or stop breathing at night",
+        "Do not combine with alcohol, benzodiazepines or other sedatives",
+        "Not for use during pregnancy or breastfeeding"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "No. It does not sedate you. Patients describe changes in sleep depth and continuity rather than drowsiness.",
+        "q": "Is DSIP a sleeping pill?"
+      },
+      {
+        "a": "Often yes, but tell your physician everything you take so the protocol is designed as a whole.",
+        "q": "Can I use it with melatonin?"
+      },
+      {
+        "a": "DSIP is not a treatment for apnea. If you snore heavily or wake gasping, you need a sleep study first.",
+        "q": "What if I have sleep apnea?"
+      },
+      {
+        "a": "Some patients report a difference within the first week; others need three to four weeks. Track it so the decision is based on data.",
+        "q": "How soon will I notice a change?"
+      }
+    ],
+    "related": [
+      "epithalon",
+      "sermorelin",
+      "mots-c"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 9,
+    "slug": "liraglutide",
+    "name": "Liraglutide",
+    "brands": "Saxenda · Victoza",
+    "category": "weight-loss",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "A daily GLP-1 with fine-grained dose control.",
+    "summary": "Once-daily injection. Saxenda is FDA-approved for chronic weight management; the daily format lets your physician adjust in small increments.",
+    "price": 199,
+    "quarterly_price": 175,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "FDA-Approved",
+      "Daily dosing"
+    ],
+    "popularity": 54,
+    "form": "Multi-dose injection pen",
+    "cadence": "Once daily",
+    "fda": "Saxenda is FDA-approved for chronic weight management; Victoza is approved for type 2 diabetes.",
+    "fda_approved": true,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab65c_5bd44a0a3190e0c893110e38dcd026a5_nav-glp1s.avif",
+    "key_stat": {
+      "label": "average body weight lost",
+      "value": "8.0%",
+      "source": "SCALE trial, 3.0 mg, 56 weeks"
+    },
+    "overview": [
+      "Liraglutide is the first-generation daily GLP-1. It is shorter-acting than semaglutide, which means dose adjustments take effect — and wash out — quickly. For patients sensitive to side effects, that responsiveness is a real advantage.",
+      "It is also approved for adolescents aged 12 and older with obesity, which makes it one of the few options for younger patients under specialist supervision."
+    ],
+    "mechanism": [
+      {
+        "body": "Short half-life means the medication clears quickly if side effects appear — useful during cautious titration.",
+        "title": "Daily GLP-1 exposure"
+      },
+      {
+        "body": "Same core pathway as other GLP-1s: slower digestion, earlier fullness.",
+        "title": "Satiety and gastric emptying"
+      },
+      {
+        "body": "The multi-dose pen dials in 0.6 mg steps, so escalation can be far gentler than fixed-dose pens allow.",
+        "title": "Incremental dosing"
+      }
+    ],
+    "benefits": [
+      "8.0% average weight loss at 3.0 mg over 56 weeks in SCALE",
+      "Dose adjustable in small 0.6 mg increments",
+      "Approved for adolescents 12 and older with obesity",
+      "Rapid clearance if side effects require stopping",
+      "Long safety record dating back to 2010"
+    ],
+    "protocol": [
+      {
+        "phase": "Week 1",
+        "detail": "Starting dose, taken at any consistent time of day.",
+        "window": "0.6 mg daily"
+      },
+      {
+        "phase": "Weeks 2–5",
+        "detail": "Increase weekly as tolerated toward the 3.0 mg target.",
+        "window": "+0.6 mg weekly"
+      },
+      {
+        "phase": "Week 6+",
+        "detail": "Maintenance dose with regular physician review.",
+        "window": "3.0 mg daily"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "Nausea",
+        "Diarrhea",
+        "Constipation",
+        "Vomiting",
+        "Headache",
+        "Injection-site reaction"
+      ],
+      "serious": [
+        "Boxed warning: thyroid C-cell tumors in rodent studies",
+        "Contraindicated with history of MTC or MEN 2",
+        "Pancreatitis and gallbladder disease",
+        "Increased resting heart rate"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "Fine dose control and fast clearance. If you have had trouble tolerating weekly GLP-1s, a daily option can be easier to manage.",
+        "q": "Why choose a daily injection over a weekly one?"
+      },
+      {
+        "a": "Consistency matters more than the specific hour. Many patients choose the morning so nausea, if any, occurs during the day.",
+        "q": "Does it matter when I inject?"
+      },
+      {
+        "a": "On average it produces less weight loss — 8.0% versus 14.9% in their respective trials — but individual response varies considerably.",
+        "q": "Is liraglutide as effective as semaglutide?"
+      },
+      {
+        "a": "Saxenda is approved for adolescents 12 and older. Heally physicians treat adults; a pediatric specialist should manage adolescent care.",
+        "q": "Can teens use it?"
+      }
+    ],
+    "related": [
+      "semaglutide",
+      "wegovy",
+      "metformin"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 21,
+    "slug": "epithalon",
+    "name": "Epithalon",
+    "brands": "Epitalon tetrapeptide",
+    "category": "peptides",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "The peptide most associated with healthy aging and sleep quality.",
+    "summary": "A four-amino-acid peptide people most often ask about for healthy aging and sleep. Compounded and prescribed after provider evaluation.",
+    "price": 275,
+    "quarterly_price": 242,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "Healthy aging",
+      "Sleep"
+    ],
+    "popularity": 52,
+    "form": "Subcutaneous injection",
+    "cadence": "Cycle-based",
+    "fda": "Compounded preparation. Not FDA-approved.",
+    "fda_approved": false,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab760_main-card-alt-3.webp",
+    "key_stat": {
+      "label": "amino acids in the sequence",
+      "value": "4",
+      "source": "Ala-Glu-Asp-Gly"
+    },
+    "overview": [
+      "Epithalon is a synthetic tetrapeptide based on epithalamin, a pineal extract. The interest centres on the pineal gland, circadian rhythm and the telomerase question that dominates longevity conversation.",
+      "It is typically run in short, defined cycles rather than continuously, which is how Heally physicians structure it."
+    ],
+    "mechanism": [
+      {
+        "body": "Studied in relation to pineal function and the melatonin rhythm that governs sleep timing.",
+        "title": "Pineal signalling"
+      },
+      {
+        "body": "In vitro work has examined telomerase activity — interesting, but not established as a human clinical outcome.",
+        "title": "Telomerase research"
+      },
+      {
+        "body": "Short courses of 10–20 days are the common structure rather than continuous dosing.",
+        "title": "Cycled exposure"
+      }
+    ],
+    "benefits": [
+      "Patients most often report improved sleep depth and consistency",
+      "Short cycles rather than an indefinite daily commitment",
+      "Pairs naturally with a DSIP or sermorelin sleep protocol",
+      "Physician-defined cycle length and repeat interval",
+      "Baseline labs recommended before the first cycle"
+    ],
+    "protocol": [
+      {
+        "phase": "Cycle days 1–10",
+        "detail": "Evening subcutaneous injections to align with the circadian window.",
+        "window": "Daily dosing"
+      },
+      {
+        "phase": "Days 11–90",
+        "detail": "No dosing. Sleep and energy tracked to evaluate response.",
+        "window": "Off cycle"
+      },
+      {
+        "phase": "Repeat",
+        "detail": "Physician decides whether and when to repeat based on your response.",
+        "window": "2–4 cycles yearly"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "Peptide protocols at Heally are prescribed only after a physician reviews your history and goals. Most are compounded preparations that have not been evaluated by the FDA for safety, efficacy or quality, and they are not FDA-approved for the uses described.",
+      "common": [
+        "Injection-site redness",
+        "Mild drowsiness",
+        "Vivid dreams",
+        "Transient headache"
+      ],
+      "serious": [
+        "Not FDA-approved; compounded preparations have not been evaluated by the FDA",
+        "Human clinical data is very limited",
+        "Not for use with active malignancy or during pregnancy",
+        "Do not combine with sedatives without physician guidance"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "It is not a sedative. Patients who report a change usually describe deeper, more consistent sleep over one to two weeks.",
+        "q": "Will it make me sleepy immediately?"
+      },
+      {
+        "a": "Commonly 10 to 20 consecutive days, followed by an extended off period. Your physician sets the exact schedule.",
+        "q": "How long is a cycle?"
+      },
+      {
+        "a": "There is in vitro research on telomerase activity, but no established human clinical outcome. Heally physicians are explicit about that uncertainty.",
+        "q": "Does it really affect telomeres?"
+      },
+      {
+        "a": "Sometimes, for sleep-focused goals. Your physician will decide whether combining is appropriate for you.",
+        "q": "Can I stack it with DSIP?"
+      }
+    ],
+    "related": [
+      "dsip",
+      "sermorelin",
+      "nad-injection"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 33,
+    "slug": "sexual-enhancement",
+    "name": "Sexual Enhancement for Women",
+    "brands": "Prescription options",
+    "category": "womens-health",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "Prescription care for desire, comfort and arousal.",
+    "summary": "FDA-approved and compounded options for low desire, arousal difficulty and discomfort, prescribed after a provider visit.",
+    "price": 99,
+    "quarterly_price": 87,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "FDA-Approved options",
+      "Discreet"
+    ],
+    "popularity": 52,
+    "form": "Tablet, cream or troche",
+    "cadence": "Daily or as needed",
+    "fda": "Includes FDA-approved options for hypoactive sexual desire disorder.",
+    "fda_approved": true,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab5cc_Rectangle%2034624401.webp",
+    "key_stat": {
+      "label": "of women report a sexual concern",
+      "value": "~40%",
+      "source": "Population survey data"
+    },
+    "overview": [
+      "Low desire, arousal difficulty and discomfort are common, physiological and treatable — and they are still routinely dismissed. This program treats them as clinical issues with real prescription options.",
+      "Your physician reviews hormones, medications, cardiovascular history and relationship context, because the right answer differs enormously between patients."
+    ],
+    "mechanism": [
+      {
+        "body": "Melanocortin and dopamine-directed options act on the brain pathways that govern desire.",
+        "title": "Central desire pathways"
+      },
+      {
+        "body": "Topical estrogen or DHEA addresses dryness and discomfort directly rather than systemically.",
+        "title": "Local tissue support"
+      },
+      {
+        "body": "In selected cases, blood-flow medications are used off-label to support arousal.",
+        "title": "Vascular support"
+      }
+    ],
+    "benefits": [
+      "FDA-approved options available where appropriate",
+      "Hormonal and non-hormonal routes in one program",
+      "Medication review — SSRIs are a very common and addressable cause",
+      "Discreet packaging and fully online visits",
+      "Same physician across follow-ups"
+    ],
+    "protocol": [
+      {
+        "phase": "Consultation",
+        "detail": "Full history including medications, hormones, cardiovascular status and symptom pattern.",
+        "window": "Before treatment"
+      },
+      {
+        "phase": "Weeks 1–8",
+        "detail": "Start the selected option and track response over an adequate trial period.",
+        "window": "Trial"
+      },
+      {
+        "phase": "Follow-up",
+        "detail": "Change dose, route or agent based on what actually helped.",
+        "window": "Adjust"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "Nausea",
+        "Flushing",
+        "Headache",
+        "Transient dizziness",
+        "Application-site irritation"
+      ],
+      "serious": [
+        "Some options are contraindicated with low blood pressure or certain cardiovascular medications",
+        "Alcohol increases the risk of low blood pressure and fainting with certain agents",
+        "Local estrogen is not appropriate with unexplained vaginal bleeding",
+        "Report any severe dizziness or fainting immediately"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "Frequently, yes — SSRIs are one of the most common causes of low desire. Your physician reviews everything you take before prescribing anything new.",
+        "q": "Could my medication be causing this?"
+      },
+      {
+        "a": "No. Concerns occur at every age and the right treatment differs by cause, not just by age.",
+        "q": "Is this only for postmenopausal women?"
+      },
+      {
+        "a": "Central-acting options usually need four to eight weeks. Local treatments often help within two to four.",
+        "q": "How long before I know if it works?"
+      },
+      {
+        "a": "Yes. Visits are secure video, and medication ships in plain, unbranded packaging.",
+        "q": "Is the visit private?"
+      }
+    ],
+    "related": [
+      "perimenopause-treatment",
+      "oxytocin-treatment",
+      "dutch-test"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 23,
+    "slug": "motsc",
+    "name": "MOTS-c",
+    "brands": "Mitochondrial-derived peptide",
+    "category": "peptides",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "A mitochondrial peptide studied for metabolism and exercise capacity.",
+    "summary": "Most often asked about for energy, metabolic flexibility and exercise performance. Compounded, prescribed after provider evaluation.",
+    "price": 250,
+    "quarterly_price": 220,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "Metabolic",
+      "Performance"
+    ],
+    "popularity": 50,
+    "form": "Subcutaneous injection",
+    "cadence": "Per protocol schedule",
+    "fda": "Compounded preparation. Not FDA-approved.",
+    "fda_approved": false,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab65b_nav-micb12.webp",
+    "key_stat": {
+      "label": "encoded in mitochondrial DNA, not nuclear",
+      "value": "mtDNA",
+      "source": "Mitochondrial-derived peptide"
+    },
+    "overview": [
+      "MOTS-c is unusual: it is encoded in mitochondrial DNA rather than the nucleus, and it behaves like an exercise-responsive metabolic signal. That is why it is described as an exercise mimetic in preclinical work.",
+      "Heally physicians position it for patients whose goals are metabolic — energy, body composition and training capacity — and pair it with real training rather than in place of it."
+    ],
+    "mechanism": [
+      {
+        "body": "Studied for its activation of AMPK, the same energy-sensing pathway engaged by exercise and metformin.",
+        "title": "AMPK activation"
+      },
+      {
+        "body": "Preclinical work suggests improved glucose uptake in skeletal muscle.",
+        "title": "Glucose handling"
+      },
+      {
+        "body": "Endogenous levels rise with exercise, which is the basis for the exercise-mimetic description.",
+        "title": "Exercise-responsive signalling"
+      }
+    ],
+    "benefits": [
+      "Targets metabolic flexibility rather than a single symptom",
+      "Commonly cycled alongside a structured training block",
+      "Pairs well with CGM data so the effect is measurable",
+      "Physician-defined cycle with clear start and stop points",
+      "Baseline metabolic labs recommended"
+    ],
+    "protocol": [
+      {
+        "phase": "Weeks 1–4",
+        "detail": "Several injections weekly, often timed around training sessions.",
+        "window": "Protocol dosing"
+      },
+      {
+        "phase": "Weeks 5–8",
+        "detail": "Track energy, training output and body composition.",
+        "window": "Continue"
+      },
+      {
+        "phase": "Weeks 9–12",
+        "detail": "Washout and reassessment before another block.",
+        "window": "Off cycle"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "Peptide protocols at Heally are prescribed only after a physician reviews your history and goals. Most are compounded preparations that have not been evaluated by the FDA for safety, efficacy or quality, and they are not FDA-approved for the uses described.",
+      "common": [
+        "Injection-site redness",
+        "Transient fatigue",
+        "Mild headache",
+        "Warmth after dosing"
+      ],
+      "serious": [
+        "Not FDA-approved; compounded preparations have not been evaluated by the FDA",
+        "Human clinical data is limited to early-stage research",
+        "May affect glucose — caution with diabetes medication",
+        "Prohibited in competition by anti-doping bodies"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "No. It is studied as an exercise-responsive signal, and the protocol is designed to run alongside real training, not instead of it.",
+        "q": "Is MOTS-c a shortcut around training?"
+      },
+      {
+        "a": "Sometimes, for body-composition goals. Your physician will assess whether combining is appropriate and monitor glucose.",
+        "q": "Can I use it with a GLP-1?"
+      },
+      {
+        "a": "Training output, body composition and — ideally — CGM data. Heally can prescribe a continuous glucose monitor.",
+        "q": "How do I measure whether it works?"
+      },
+      {
+        "a": "Yes, peptide hormones and related substances are prohibited by WADA. Competitive athletes should not use it.",
+        "q": "Is it banned in sport?"
+      }
+    ],
+    "related": [
+      "cgm-prescription",
+      "bpc-157",
+      "nad-injection"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 25,
+    "slug": "dutch-test",
+    "name": "DUTCH Test",
+    "brands": "Dried urine hormone panel",
+    "category": "lab-testing",
+    "status": "published",
+    "featured": false,
+    "template": "diagnostic-kit",
+    "tagline": "The most detailed picture of your hormones and cortisol rhythm.",
+    "summary": "Advanced dried-urine hormone testing measuring cortisol patterns, sex hormones and their metabolites across a full day.",
+    "price": 399,
+    "quarterly_price": 351,
+    "price_note": "per test, physician review included",
+    "heally_url": null,
+    "badges": [
+      "Advanced",
+      "Hormones"
+    ],
+    "popularity": 48,
+    "form": "At-home dried urine collection",
+    "cadence": "Baseline, then as indicated",
+    "fda": "Processed by CLIA-certified specialty laboratories.",
+    "fda_approved": true,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab75b_sub-card-2.webp",
+    "key_stat": {
+      "label": "daily cortisol curve captured",
+      "value": "4-point",
+      "source": "Dried urine collection"
+    },
+    "overview": [
+      "A single blood draw shows one moment. The DUTCH test collects samples across a full day and night, which is how you see the shape of your cortisol rhythm rather than a snapshot.",
+      "It also measures hormone metabolites — how your body breaks hormones down — which is information a standard serum panel simply does not contain."
+    ],
+    "mechanism": [
+      {
+        "body": "Four to five collection points reveal whether your daily curve is normal, flattened or inverted.",
+        "title": "Cortisol rhythm"
+      },
+      {
+        "body": "Shows how estrogen and androgen are being metabolized, not just how much is circulating.",
+        "title": "Metabolite pathways"
+      },
+      {
+        "body": "Optional add-ons capture oxidative stress, B-vitamin status and neurotransmitter turnover markers.",
+        "title": "Organic acids"
+      }
+    ],
+    "benefits": [
+      "Full-day cortisol curve rather than a single morning value",
+      "Estrogen and androgen metabolite detail",
+      "Completely at-home — no needles, no lab visit",
+      "Physician interpretation with a written action plan",
+      "Especially useful for perimenopause, PCOS and burnout patterns"
+    ],
+    "protocol": [
+      {
+        "phase": "Day 1",
+        "detail": "Dried urine samples at four to five points across the day, plus optional overnight.",
+        "window": "Collection"
+      },
+      {
+        "phase": "Days 2–10",
+        "detail": "Ship the card in the prepaid mailer; the specialty lab runs the panel.",
+        "window": "Processing"
+      },
+      {
+        "phase": "Follow-up",
+        "detail": "Your physician walks through the curve and metabolites and builds the plan.",
+        "window": "Review"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "No physical risk — non-invasive collection",
+        "Timing discipline required for accuracy"
+      ],
+      "serious": [
+        "Hormone creams and gels can contaminate samples — follow the pause instructions exactly",
+        "Steroid medications alter results and must be disclosed",
+        "Results require physician interpretation; do not self-treat from raw numbers",
+        "Not a substitute for evaluation of acute symptoms"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "Blood shows a single moment. DUTCH shows the daily cortisol rhythm and how hormones are metabolized, which changes what a physician does next.",
+        "q": "Why not just do a blood hormone test?"
+      },
+      {
+        "a": "Do not stop anything without your physician's instruction. You will get specific timing guidance before collection.",
+        "q": "Do I need to stop hormone therapy?"
+      },
+      {
+        "a": "Patients with fatigue, sleep disruption, perimenopause symptoms, PCOS or unexplained body-composition changes.",
+        "q": "Who benefits most?"
+      },
+      {
+        "a": "Usually 7 to 10 business days after the lab receives your card.",
+        "q": "How long do results take?"
+      }
+    ],
+    "related": [
+      "all-lab-tests",
+      "perimenopause-treatment",
+      "pcos-treatment"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 30,
+    "slug": "oxytocin-treatment",
+    "name": "Oxytocin Treatment",
+    "brands": "Compounded nasal spray",
+    "category": "mens-health",
+    "status": "published",
+    "featured": false,
+    "template": "clinical-flagship",
+    "tagline": "Intranasal oxytocin, prescribed off-label for intimacy and connection.",
+    "summary": "Compounded oxytocin nasal spray prescribed off-label after provider evaluation, most often for intimacy, arousal and connection.",
+    "price": 115,
+    "quarterly_price": 101,
+    "price_note": "per month, free consultation included",
+    "heally_url": null,
+    "badges": [
+      "Off-label",
+      "Needle-free"
+    ],
+    "popularity": 46,
+    "form": "Nasal spray",
+    "cadence": "As directed, situational",
+    "fda": "Compounded preparation prescribed off-label. Not FDA-approved for this use.",
+    "fda_approved": false,
+    "image": "https://cdn.prod.website-files.com/6a0ccac3db38d1a0339ab050/6a0ccac3db38d1a0339ab601_tile-2.webp",
+    "key_stat": {
+      "label": "route used in research settings",
+      "value": "Intranasal",
+      "source": "Delivery method"
+    },
+    "overview": [
+      "Oxytocin is the neuropeptide associated with bonding, trust and physical closeness. Intranasal delivery is the route used in most human research because it reaches central receptors more readily than oral dosing.",
+      "Heally physicians prescribe it off-label as part of a broader sexual-health plan, frequently alongside the 3-in-1 protocol rather than on its own."
+    ],
+    "mechanism": [
+      {
+        "body": "Intranasal delivery is studied for its access to central receptors involved in bonding and arousal.",
+        "title": "Central oxytocin receptors"
+      },
+      {
+        "body": "Typically used shortly before intimacy rather than as a daily maintenance medication.",
+        "title": "Situational dosing"
+      },
+      {
+        "body": "Most often paired with a physical treatment such as tadalafil in a combined plan.",
+        "title": "Adjunct role"
+      }
+    ],
+    "benefits": [
+      "Needle-free, discreet, pocket-sized",
+      "Used situationally rather than every day",
+      "Frequently combined with the 3-in-1 sexual treatment",
+      "Physician-screened for cardiovascular and medication interactions",
+      "Discreet packaging and 24–48 hour shipping"
+    ],
+    "protocol": [
+      {
+        "phase": "Consultation",
+        "detail": "Full medication review, including nitrates and cardiovascular history.",
+        "window": "Before use"
+      },
+      {
+        "phase": "Initial use",
+        "detail": "Situational dosing as directed, with a follow-up to assess response.",
+        "window": "Trial period"
+      },
+      {
+        "phase": "Ongoing",
+        "detail": "Adjusted or combined with other treatments at follow-up visits.",
+        "window": "Refills"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "Nasal irritation",
+        "Headache",
+        "Flushing",
+        "Transient dizziness"
+      ],
+      "serious": [
+        "Compounded oxytocin has not been evaluated by the FDA for this use",
+        "Not for use during pregnancy",
+        "Discuss all cardiovascular medications with your physician",
+        "Seek care for chest pain, severe headache or vision changes"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "It is used situationally, typically 15 to 30 minutes beforehand. Your physician gives specific timing guidance.",
+        "q": "How quickly does it work?"
+      },
+      {
+        "a": "Yes — the 3-in-1 protocol already includes oxytocin alongside tadalafil and PT-141, so most patients choose that instead.",
+        "q": "Can I combine it with the 3-in-1 treatment?"
+      },
+      {
+        "a": "No. Injectable oxytocin is FDA-approved for obstetric use; the nasal spray for intimacy is off-label and compounded.",
+        "q": "Is it FDA-approved for this?"
+      },
+      {
+        "a": "Yes. All Heally medication ships in plain, unbranded packaging.",
+        "q": "Is it discreet?"
+      }
+    ],
+    "related": [
+      "three-in-one-sexual-treatment",
+      "trt-therapy",
+      "sexual-enhancement"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 29,
+    "slug": "male-fertility-test",
+    "name": "Male Fertility Test",
+    "brands": "Semen, DNA & hormones",
+    "category": "mens-health",
+    "status": "published",
+    "featured": false,
+    "template": "diagnostic-kit",
+    "tagline": "A complete fertility picture, collected at home.",
+    "summary": "Semen analysis, DNA fragmentation and a hormone panel from home, with doctor-reviewed results and a clear next step.",
+    "price": 299,
+    "quarterly_price": 263,
+    "price_note": "per test, physician review included",
+    "heally_url": null,
+    "badges": [
+      "New",
+      "At-home"
+    ],
+    "popularity": 44,
+    "form": "At-home collection kit",
+    "cadence": "One-time, repeatable",
+    "fda": "Processed by CLIA-certified laboratories.",
+    "fda_approved": true,
+    "image": "/images/lab-kit.jpg",
+    "key_stat": {
+      "label": "semen, DNA fragmentation, hormones",
+      "value": "3-in-1",
+      "source": "Combined panel"
+    },
+    "overview": [
+      "A basic semen analysis tells you count and motility. It does not tell you whether the DNA inside those sperm is intact — and fragmentation is one of the more common explanations for unexplained difficulty conceiving.",
+      "This panel combines all three views and comes with a physician who explains what the numbers mean and what to do next."
+    ],
+    "mechanism": [
+      {
+        "body": "Volume, concentration, motility and morphology measured against WHO reference ranges.",
+        "title": "Semen analysis"
+      },
+      {
+        "body": "Quantifies the proportion of sperm carrying damaged DNA, which standard analysis misses entirely.",
+        "title": "DNA fragmentation index"
+      },
+      {
+        "body": "Testosterone, LH, FSH and estradiol show whether the cause is testicular or central.",
+        "title": "Hormone panel"
+      }
+    ],
+    "benefits": [
+      "Three complementary tests in one at-home kit",
+      "Private collection with prepaid return shipping",
+      "Physician-reviewed results with a concrete next step",
+      "Identifies whether TRT is affecting fertility",
+      "Repeatable to track change after a protocol"
+    ],
+    "protocol": [
+      {
+        "phase": "Step 1",
+        "detail": "Two to five days of abstinence before collection for accurate results.",
+        "window": "Prepare"
+      },
+      {
+        "phase": "Step 2",
+        "detail": "At-home collection with the supplied materials, shipped same day in the prepaid mailer.",
+        "window": "Collect"
+      },
+      {
+        "phase": "Step 3",
+        "detail": "Results in about a week, reviewed with your physician and turned into a plan.",
+        "window": "Review"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "No physical risk — non-invasive collection"
+      ],
+      "serious": [
+        "Abstinence window must be respected or results are unreliable",
+        "A single abnormal result is usually repeated before conclusions are drawn",
+        "Abnormal results may warrant urology or reproductive endocrinology referral",
+        "Not a guarantee or prediction of fertility outcomes"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "Because count and motility can look normal while DNA integrity is poor. It is a recognized factor in unexplained infertility and recurrent pregnancy loss.",
+        "q": "Why does DNA fragmentation matter?"
+      },
+      {
+        "a": "Yes, and many men do precisely to see the effect. Expect suppressed values on exogenous testosterone.",
+        "q": "Can I do this on TRT?"
+      },
+      {
+        "a": "Yes. The kit includes everything you need plus prepaid return shipping.",
+        "q": "Is the collection really at home?"
+      },
+      {
+        "a": "Your physician explains the likely cause and next step — which may be enclomiphene, lifestyle change or a specialist referral.",
+        "q": "What if results are abnormal?"
+      }
+    ],
+    "related": [
+      "trt-therapy",
+      "enclomiphene",
+      "all-lab-tests"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  },
+  {
+    "id": 26,
+    "slug": "gut-biome",
+    "name": "Gut Biome Analysis",
+    "brands": "Comprehensive microbiome panel",
+    "category": "lab-testing",
+    "status": "published",
+    "featured": false,
+    "template": "diagnostic-kit",
+    "tagline": "Sequence what is actually living in your digestive tract.",
+    "summary": "Comprehensive microbiome analysis identifying bacterial balance, diversity and inflammatory markers to guide a targeted plan.",
+    "price": 549,
+    "quarterly_price": 483,
+    "price_note": "per test, physician review included",
+    "heally_url": null,
+    "badges": [
+      "Advanced",
+      "Microbiome"
+    ],
+    "popularity": 40,
+    "form": "At-home stool sample",
+    "cadence": "Baseline, then as indicated",
+    "fda": "Processed by CLIA-certified specialty laboratories.",
+    "fda_approved": true,
+    "image": "/images/lab-kit.jpg",
+    "key_stat": {
+      "label": "of bacterial species identified",
+      "value": "1000s",
+      "source": "Sequencing panel"
+    },
+    "overview": [
+      "Bloating, irregularity, skin changes and even mood symptoms often trace back to the composition of your gut microbiome. This panel sequences the organisms present and quantifies diversity.",
+      "It also measures functional markers — short-chain fatty acid production, inflammatory markers and digestive enzyme activity — so the plan is targeted rather than a generic probiotic recommendation."
+    ],
+    "mechanism": [
+      {
+        "body": "Identifies which species are present, in what proportion, and how your diversity compares with reference populations.",
+        "title": "Composition and diversity"
+      },
+      {
+        "body": "Measures short-chain fatty acids such as butyrate, which feed the cells lining your colon.",
+        "title": "Functional output"
+      },
+      {
+        "body": "Calprotectin and related markers indicate whether there is active intestinal inflammation to investigate.",
+        "title": "Inflammation markers"
+      }
+    ],
+    "benefits": [
+      "Species-level identification rather than genus-level guesswork",
+      "Functional markers that explain symptoms, not just a species list",
+      "Targeted food and supplement plan from your physician",
+      "Fully at-home, non-invasive collection",
+      "Pairs well with the Repair & Recovery peptide protocol"
+    ],
+    "protocol": [
+      {
+        "phase": "Day 1",
+        "detail": "At-home stool sample using the supplied kit; no dietary changes needed beforehand.",
+        "window": "Collect"
+      },
+      {
+        "phase": "Days 2–14",
+        "detail": "Ship in the prepaid mailer; the specialty lab sequences and reports.",
+        "window": "Sequencing"
+      },
+      {
+        "phase": "Follow-up",
+        "detail": "Physician-reviewed nutrition, supplement and lifestyle protocol built from your data.",
+        "window": "Action plan"
+      }
+    ],
+    "results": null,
+    "results_unit": null,
+    "results_note": null,
+    "comparison": null,
+    "safety": {
+      "note": "This page is educational and is not a substitute for medical advice. Your Heally physician reviews your history, labs and medications before deciding whether treatment is appropriate.",
+      "common": [
+        "No physical risk — non-invasive collection"
+      ],
+      "serious": [
+        "Recent antibiotics significantly alter results — usually wait four weeks",
+        "Blood in stool, unintentional weight loss or persistent pain need urgent evaluation, not a microbiome test",
+        "Results require physician interpretation",
+        "Not a diagnostic test for colorectal disease"
+      ]
+    },
+    "faqs": [
+      {
+        "a": "Consumer kits usually report genus-level composition with no clinical interpretation. This panel adds functional and inflammatory markers and a physician-built plan.",
+        "q": "How is this different from a consumer gut kit?"
+      },
+      {
+        "a": "Follow the kit instructions. Your physician will tell you whether to pause anything before collection.",
+        "q": "Should I stop probiotics first?"
+      },
+      {
+        "a": "Wait about four weeks unless your physician advises otherwise, or the picture will be distorted.",
+        "q": "What if I have taken antibiotics recently?"
+      },
+      {
+        "a": "No. The plan is built from your specific composition, diversity and functional markers, and usually leads with food.",
+        "q": "Will I just be told to take a probiotic?"
+      }
+    ],
+    "related": [
+      "all-lab-tests",
+      "repair-recovery-stack",
+      "dutch-test"
+    ],
+    "seo_title": null,
+    "seo_description": null,
+    "created_at": "2026-11-28T00:55:59.357Z",
+    "updated_at": "2026-11-28T00:55:59.357Z"
+  }
+]
